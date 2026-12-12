@@ -1,0 +1,289 @@
+﻿sku;marche;locale;attribut;valeur_globale;valeur_marche;code_pick_list;methode;confiance;statut;motif
+lrp_hyalu_b5_serum;us;en-US;types_de_peau;Tous types de peau;All Types;all_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_serum;us;en-US;preoccupation_principale;Signes de l'âge;Fine Lines & Wrinkles;fine_lines_wrinkles;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_serum;us;en-US;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+lrp_hyalu_b5_serum;us;en-US;moment_application;Matin et soir;AM/PM;am_pm;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_serum;us;en-US;actif_principal;Acide hyaluronique;Hyaluronic Acid;hyaluronic_acid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_serum;us;en-US;sans_parfum;Non;Contains Fragrance;with_fragrance;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_parfum).
+lrp_hyalu_b5_serum;us;en-US;sans_alcool;Non;Contains Alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_alcool).
+lrp_hyalu_b5_serum;us;en-US;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+lrp_hyalu_b5_serum;us;en-US;peau_sensible;Oui;Sensitive Skin Tested;yes;glossaire;1.00;auto;Entrée du glossaire v1 (us, peau_sensible).
+lrp_hyalu_b5_serum;us;en-US;contenance;30;30 ml;;regle;0.50;revue marche;Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.
+lrp_hyalu_b5_serum;us;en-US;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_hyalu_b5_serum;us;en-US;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_hyalu_b5_serum;us;en-US;nom_local;;Hyalu B5 Pure Hyaluronic Acid Serum;;source_locale;1.00;auto;Nom lu sur la page du marché.
+lrp_hyalu_b5_serum;us;en-US;accroche;;Hyaluronic Acid Serum for Hydration, Plumping & Fine Lines;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+lrp_hyalu_b5_serum;us;en-US;prix_public;;39.99 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché ($39.99).
+lrp_hyalu_b5_serum;us;en-US;contenance_locale;;30ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
+lrp_hyalu_b5_creme;us;en-US;types_de_peau;Tous types de peau;All Types;all_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_creme;us;en-US;preoccupation_principale;Signes de l'âge;Fine Lines & Wrinkles;fine_lines_wrinkles;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_creme;us;en-US;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+lrp_hyalu_b5_creme;us;en-US;moment_application;Matin et soir;AM/PM;am_pm;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_creme;us;en-US;actif_principal;Acide hyaluronique;Hyaluronic Acid;hyaluronic_acid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_creme;us;en-US;sans_parfum;Non;Contains Fragrance;with_fragrance;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_parfum).
+lrp_hyalu_b5_creme;us;en-US;sans_alcool;Non;Contains Alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_alcool).
+lrp_hyalu_b5_creme;us;en-US;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+lrp_hyalu_b5_creme;us;en-US;peau_sensible;Oui;Sensitive Skin Tested;yes;glossaire;1.00;auto;Entrée du glossaire v1 (us, peau_sensible).
+lrp_hyalu_b5_creme;us;en-US;contenance;50;50 ml;;regle;0.50;revue marche;Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.
+lrp_hyalu_b5_creme;us;en-US;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_hyalu_b5_creme;us;en-US;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_hyalu_b5_creme;us;en-US;nom_local;;Hyalu B5 Suractivated Cream with Hyaluronic Acid;;source_locale;1.00;auto;Nom lu sur la page du marché.
+lrp_hyalu_b5_creme;us;en-US;accroche;;Anti-Aging Hyaluronic Acid Face Cream;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+lrp_hyalu_b5_creme;us;en-US;prix_public;;39.99 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché ($39.99).
+lrp_hyalu_b5_creme;us;en-US;contenance_locale;;50ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
+lrp_hyalu_b5_serum_yeux;us;en-US;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+lrp_hyalu_b5_serum_yeux;us;en-US;preoccupation_principale;Contour des yeux;Dark Circles & Puffy Eyes;dark_circles_puffy_eyes;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_serum_yeux;us;en-US;texture;Gel;Gel;gel;glossaire;1.00;auto;Entrée du glossaire v1 (us, texture).
+lrp_hyalu_b5_serum_yeux;us;en-US;moment_application;Matin et soir;AM/PM;am_pm;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_serum_yeux;us;en-US;actif_principal;Acide hyaluronique;Hyaluronic Acid;hyaluronic_acid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_serum_yeux;us;en-US;sans_parfum;Oui;Fragrance Free;fragrance_free;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_parfum).
+lrp_hyalu_b5_serum_yeux;us;en-US;sans_alcool;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+lrp_hyalu_b5_serum_yeux;us;en-US;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+lrp_hyalu_b5_serum_yeux;us;en-US;peau_sensible;Oui;Sensitive Skin Tested;yes;glossaire;1.00;auto;Entrée du glossaire v1 (us, peau_sensible).
+lrp_hyalu_b5_serum_yeux;us;en-US;contenance;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+lrp_hyalu_b5_serum_yeux;us;en-US;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_hyalu_b5_serum_yeux;us;en-US;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_hyalu_b5_serum_yeux;us;en-US;nom_local;;Hyalu B5 Eye Serum with Hyaluronic Acid + 10% Complex;;source_locale;1.00;auto;Nom lu sur la page du marché.
+lrp_hyalu_b5_serum_yeux;us;en-US;accroche;;Anti-aging Hyaluronic acid eye serum. Fragrance-free. Suitable for sensitive eyes;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+lrp_hyalu_b5_serum_yeux;us;en-US;prix_public;;44.99 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché ($44.99).
+lrp_hyalu_b5_serum_yeux;us;en-US;contenance_locale;;30ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
+lrp_cicaplast_b5_serum;us;en-US;types_de_peau;Tous types de peau;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;preoccupation_principale;Hydratation;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;texture;Fluide;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;moment_application;Matin et soir;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;actif_principal;Panthénol;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;sans_parfum;Oui;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;sans_alcool;Non;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;compatible_sous_spf;Oui;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;peau_sensible;Oui;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;contenance;30;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;hypoallergenique;;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;teste_dermatologiquement;;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;nom_local;;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;accroche;;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;prix_public;;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_cicaplast_b5_serum;us;en-US;contenance_locale;;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_mela_b3_serum;us;en-US;types_de_peau;Tous types de peau;All Types;all_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_mela_b3_serum;us;en-US;preoccupation_principale;Taches;Dark Spots;dark_spots;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_mela_b3_serum;us;en-US;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+lrp_mela_b3_serum;us;en-US;moment_application;Matin et soir;AM/PM;am_pm;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_mela_b3_serum;us;en-US;actif_principal;Niacinamide;Niacinamide;niacinamide;glossaire;1.00;auto;Entrée du glossaire v1 (us, actif_principal).
+lrp_mela_b3_serum;us;en-US;sans_parfum;Non;Contains Fragrance;with_fragrance;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_parfum).
+lrp_mela_b3_serum;us;en-US;sans_alcool;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+lrp_mela_b3_serum;us;en-US;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+lrp_mela_b3_serum;us;en-US;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+lrp_mela_b3_serum;us;en-US;contenance;30;30 ml;;regle;0.50;revue marche;Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.
+lrp_mela_b3_serum;us;en-US;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_mela_b3_serum;us;en-US;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_mela_b3_serum;us;en-US;nom_local;;Mela B3 Dark Spot Serum With Melasyl™ + Niacinamide;;source_locale;1.00;auto;Nom lu sur la page du marché.
+lrp_mela_b3_serum;us;en-US;accroche;;Anti-Aging Melasyl™ and 10% Niacinamide Serum. Allergy Tested Formula;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+lrp_mela_b3_serum;us;en-US;prix_public;;44.99 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché ($44.99).
+lrp_mela_b3_serum;us;en-US;contenance_locale;;30ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
+lrp_pure_vitamin_c12_serum;us;en-US;types_de_peau;Tous types de peau;All Types;all_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_pure_vitamin_c12_serum;us;en-US;preoccupation_principale;Éclat;Dull Skin;dull_skin;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_pure_vitamin_c12_serum;us;en-US;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+lrp_pure_vitamin_c12_serum;us;en-US;moment_application;Matin ou soir;AM;am;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_pure_vitamin_c12_serum;us;en-US;actif_principal;Vitamine C;Vitamin C;vitamin_c;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_pure_vitamin_c12_serum;us;en-US;sans_parfum;Non;Contains Fragrance;with_fragrance;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_parfum).
+lrp_pure_vitamin_c12_serum;us;en-US;sans_alcool;Non;Contains Alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_alcool).
+lrp_pure_vitamin_c12_serum;us;en-US;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+lrp_pure_vitamin_c12_serum;us;en-US;peau_sensible;Oui;Sensitive Skin Tested;yes;glossaire;1.00;auto;Entrée du glossaire v1 (us, peau_sensible).
+lrp_pure_vitamin_c12_serum;us;en-US;contenance;30;30 ml;;regle;0.50;revue marche;Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.
+lrp_pure_vitamin_c12_serum;us;en-US;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_pure_vitamin_c12_serum;us;en-US;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_pure_vitamin_c12_serum;us;en-US;nom_local;;Vitamin C12 Serum;;source_locale;1.00;auto;Nom lu sur la page du marché.
+lrp_pure_vitamin_c12_serum;us;en-US;accroche;;Dermatological Anti-Aging 12% Pure Vitamin C Serum. Allergy Tested Formula;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+lrp_pure_vitamin_c12_serum;us;en-US;prix_public;;44.99 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché ($44.99).
+lrp_pure_vitamin_c12_serum;us;en-US;contenance_locale;;;;aucune;;revue marche;Contenance non affichée sur la page du marché.
+lrp_effaclar_serum;us;en-US;types_de_peau;Grasse;Acne Prone | Oily;acne_prone | oily;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_effaclar_serum;us;en-US;preoccupation_principale;Imperfections;Acne;acne;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_effaclar_serum;us;en-US;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+lrp_effaclar_serum;us;en-US;moment_application;Soir;AM/PM;am_pm;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_effaclar_serum;us;en-US;actif_principal;Acide salicylique;Salicylic Acid;salicylic_acid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_effaclar_serum;us;en-US;sans_parfum;Non;Contains Fragrance;with_fragrance;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_parfum).
+lrp_effaclar_serum;us;en-US;sans_alcool;Non;Contains Alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_alcool).
+lrp_effaclar_serum;us;en-US;compatible_sous_spf;Non;PM only;no;glossaire;1.00;auto;Entrée du glossaire v1 (us, compatible_sous_spf).
+lrp_effaclar_serum;us;en-US;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+lrp_effaclar_serum;us;en-US;contenance;30;30 ml;;regle;0.50;revue marche;Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.
+lrp_effaclar_serum;us;en-US;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_effaclar_serum;us;en-US;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_effaclar_serum;us;en-US;nom_local;;Effaclar Salicylic Acid Acne Treatment Serum;;source_locale;1.00;auto;Nom lu sur la page du marché.
+lrp_effaclar_serum;us;en-US;accroche;;1.5% Salicylic Acid Serum Treatment for Acne;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+lrp_effaclar_serum;us;en-US;prix_public;;44.99 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché ($44.99).
+lrp_effaclar_serum;us;en-US;contenance_locale;;;;aucune;;revue marche;Contenance non affichée sur la page du marché.
+lrp_retinol_b3_serum;us;en-US;types_de_peau;Tous types de peau;All Types;all_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_retinol_b3_serum;us;en-US;preoccupation_principale;Signes de l'âge;Anti-Aging;anti_aging;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_retinol_b3_serum;us;en-US;texture;Fluide;Lightweight Liquid;lightweight_liquid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_retinol_b3_serum;us;en-US;moment_application;Soir;PM;pm;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_retinol_b3_serum;us;en-US;actif_principal;Rétinol;Retinol;retinol;glossaire;1.00;auto;Entrée du glossaire v1 (us, actif_principal).
+lrp_retinol_b3_serum;us;en-US;sans_parfum;Non;Contains Fragrance;with_fragrance;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_parfum).
+lrp_retinol_b3_serum;us;en-US;sans_alcool;Non;Contains Alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_alcool).
+lrp_retinol_b3_serum;us;en-US;compatible_sous_spf;Non;PM only;no;glossaire;1.00;auto;Entrée du glossaire v1 (us, compatible_sous_spf).
+lrp_retinol_b3_serum;us;en-US;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+lrp_retinol_b3_serum;us;en-US;contenance;30;30 ml;;regle;0.50;revue marche;Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.
+lrp_retinol_b3_serum;us;en-US;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_retinol_b3_serum;us;en-US;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+lrp_retinol_b3_serum;us;en-US;nom_local;;Retinol B3 Pure Retinol Serum;;source_locale;1.00;auto;Nom lu sur la page du marché.
+lrp_retinol_b3_serum;us;en-US;accroche;;Dermatological Anti-Aging Pure Retinol Serum. Allergy Tested Formula;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+lrp_retinol_b3_serum;us;en-US;prix_public;;44.99 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché ($44.99).
+lrp_retinol_b3_serum;us;en-US;contenance_locale;;;;aucune;;revue marche;Contenance non affichée sur la page du marché.
+vichy_mineral89_serum;us;en-US;types_de_peau;Tous types de peau;All Types;all_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_mineral89_serum;us;en-US;preoccupation_principale;Hydratation;Hydration;hydration;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_mineral89_serum;us;en-US;texture;Gel;Gel;gel;glossaire;1.00;auto;Entrée du glossaire v1 (us, texture).
+vichy_mineral89_serum;us;en-US;moment_application;Matin et soir;AM/PM;am_pm;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_mineral89_serum;us;en-US;actif_principal;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_mineral89_serum;us;en-US;sans_parfum;Oui;Fragrance Free;fragrance_free;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_parfum).
+vichy_mineral89_serum;us;en-US;sans_alcool;Oui;Alcohol Free;alcohol_free;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_alcool).
+vichy_mineral89_serum;us;en-US;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_mineral89_serum;us;en-US;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+vichy_mineral89_serum;us;en-US;contenance;50;50 ml;;regle;0.50;revue marche;Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.
+vichy_mineral89_serum;us;en-US;hypoallergenique;Oui;Hypoallergenic;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_mineral89_serum;us;en-US;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+vichy_mineral89_serum;us;en-US;nom_local;;Minéral 89 Hydrating & Plumping Daily Booster;;source_locale;1.00;auto;Nom lu sur la page du marché.
+vichy_mineral89_serum;us;en-US;accroche;;Hyaluronic Acid and Polyglutamic Acid Serum;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+vichy_mineral89_serum;us;en-US;prix_public;;39.99 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché (39.99).
+vichy_mineral89_serum;us;en-US;contenance_locale;;50ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
+vichy_mineral89_serum_recharge;us;en-US;types_de_peau;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;preoccupation_principale;Hydratation;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;texture;Gel;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;moment_application;Matin et soir;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;actif_principal;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;sans_parfum;Oui;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;sans_alcool;Oui;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;compatible_sous_spf;Oui;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;peau_sensible;Oui;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;contenance;50;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;hypoallergenique;Oui;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;teste_dermatologiquement;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;nom_local;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;accroche;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;prix_public;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_mineral89_serum_recharge;us;en-US;contenance_locale;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_liftactiv_b3_serum;us;en-US;types_de_peau;Tous types de peau;All Types;all_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_b3_serum;us;en-US;preoccupation_principale;Taches;Dark Spots;dark_spots;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_b3_serum;us;en-US;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_liftactiv_b3_serum;us;en-US;moment_application;Matin et soir;AM/PM;am_pm;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_b3_serum;us;en-US;actif_principal;Niacinamide;Niacinamide;niacinamide;glossaire;1.00;auto;Entrée du glossaire v1 (us, actif_principal).
+vichy_liftactiv_b3_serum;us;en-US;sans_parfum;Oui;Fragrance Free;fragrance_free;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_parfum).
+vichy_liftactiv_b3_serum;us;en-US;sans_alcool;Oui;Alcohol Free;alcohol_free;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_alcool).
+vichy_liftactiv_b3_serum;us;en-US;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+vichy_liftactiv_b3_serum;us;en-US;peau_sensible;Oui;Sensitive Skin Tested;yes;glossaire;1.00;auto;Entrée du glossaire v1 (us, peau_sensible).
+vichy_liftactiv_b3_serum;us;en-US;contenance;30;30 ml;;regle;0.50;revue marche;Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.
+vichy_liftactiv_b3_serum;us;en-US;hypoallergenique;Oui;Hypoallergenic;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_liftactiv_b3_serum;us;en-US;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+vichy_liftactiv_b3_serum;us;en-US;nom_local;;Liftactiv B3 Serum for Dark Spots;;source_locale;1.00;auto;Nom lu sur la page du marché.
+vichy_liftactiv_b3_serum;us;en-US;accroche;;Anti-Aging Serum & Dark Spot Corrector;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+vichy_liftactiv_b3_serum;us;en-US;prix_public;;45 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché (45).
+vichy_liftactiv_b3_serum;us;en-US;contenance_locale;;;;aucune;;revue marche;Contenance non affichée sur la page du marché.
+vichy_normaderm_serum;us;en-US;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_normaderm_serum;us;en-US;preoccupation_principale;Imperfections;Acne;acne;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_normaderm_serum;us;en-US;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_normaderm_serum;us;en-US;moment_application;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_normaderm_serum;us;en-US;actif_principal;Acide salicylique;Salicylic Acid;salicylic_acid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_normaderm_serum;us;en-US;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+vichy_normaderm_serum;us;en-US;sans_alcool;Non;Contains Alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_alcool).
+vichy_normaderm_serum;us;en-US;compatible_sous_spf;Oui;Use under sunscreen (AM);yes;glossaire;1.00;auto;Entrée du glossaire v1 (us, compatible_sous_spf).
+vichy_normaderm_serum;us;en-US;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_normaderm_serum;us;en-US;contenance;30;30 ml;;regle;0.50;revue marche;Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.
+vichy_normaderm_serum;us;en-US;hypoallergenique;Oui;Hypoallergenic;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_normaderm_serum;us;en-US;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+vichy_normaderm_serum;us;en-US;nom_local;;Normaderm BHA Exfoliating Serum;;source_locale;1.00;auto;Nom lu sur la page du marché.
+vichy_normaderm_serum;us;en-US;accroche;;Salicylic Acid Acne Treatment;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+vichy_normaderm_serum;us;en-US;prix_public;;44.99 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché (44.99).
+vichy_normaderm_serum;us;en-US;contenance_locale;;;;aucune;;revue marche;Contenance non affichée sur la page du marché.
+vichy_liftactiv_ha_filler;us;en-US;types_de_peau;Tous types de peau;All Types;all_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_ha_filler;us;en-US;preoccupation_principale;Signes de l'âge;Fine Lines & Wrinkles;fine_lines_wrinkles;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_ha_filler;us;en-US;texture;Fluide;Lightweight Liquid;lightweight_liquid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_ha_filler;us;en-US;moment_application;Matin et soir;AM/PM;am_pm;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_ha_filler;us;en-US;actif_principal;Acide hyaluronique;Hyaluronic Acid;hyaluronic_acid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_ha_filler;us;en-US;sans_parfum;Oui;Fragrance Free;fragrance_free;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_parfum).
+vichy_liftactiv_ha_filler;us;en-US;sans_alcool;Oui;Alcohol Free;alcohol_free;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_alcool).
+vichy_liftactiv_ha_filler;us;en-US;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_liftactiv_ha_filler;us;en-US;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_liftactiv_ha_filler;us;en-US;contenance;30;30 ml;;regle;0.50;revue marche;Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.
+vichy_liftactiv_ha_filler;us;en-US;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+vichy_liftactiv_ha_filler;us;en-US;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+vichy_liftactiv_ha_filler;us;en-US;nom_local;;LiftActiv Supreme Hyaluronic Acid Wrinkle Corrector Serum;;source_locale;1.00;auto;Nom lu sur la page du marché.
+vichy_liftactiv_ha_filler;us;en-US;accroche;;Hyaluronic Acid Face Serum;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+vichy_liftactiv_ha_filler;us;en-US;prix_public;;44.99 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché (44.99).
+vichy_liftactiv_ha_filler;us;en-US;contenance_locale;;;;aucune;;revue marche;Contenance non affichée sur la page du marché.
+vichy_liftactiv_vitc;us;en-US;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_liftactiv_vitc;us;en-US;preoccupation_principale;Éclat;Dull Skin;dull_skin;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_vitc;us;en-US;texture;Fluide;Lightweight Liquid;lightweight_liquid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_vitc;us;en-US;moment_application;Matin;AM;am;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_vitc;us;en-US;actif_principal;Vitamine C;Vitamin C;vitamin_c;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_vitc;us;en-US;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+vichy_liftactiv_vitc;us;en-US;sans_alcool;Non;Contains Alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_alcool).
+vichy_liftactiv_vitc;us;en-US;compatible_sous_spf;Oui;Use under sunscreen (AM);yes;glossaire;1.00;auto;Entrée du glossaire v1 (us, compatible_sous_spf).
+vichy_liftactiv_vitc;us;en-US;peau_sensible;Oui;Sensitive Skin Tested;yes;glossaire;1.00;auto;Entrée du glossaire v1 (us, peau_sensible).
+vichy_liftactiv_vitc;us;en-US;contenance;20;20 ml;;regle;0.50;revue marche;Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.
+vichy_liftactiv_vitc;us;en-US;hypoallergenique;Oui;Hypoallergenic;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_liftactiv_vitc;us;en-US;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+vichy_liftactiv_vitc;us;en-US;nom_local;;Liftactiv 16% Pure Vitamin C Brightening Serum;;source_locale;1.00;auto;Nom lu sur la page du marché.
+vichy_liftactiv_vitc;us;en-US;accroche;;16% Pure Vitamin C Brightening Serum;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+vichy_liftactiv_vitc;us;en-US;prix_public;;34.99 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché (34.99).
+vichy_liftactiv_vitc;us;en-US;contenance_locale;;20ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;types_de_peau;Tous types de peau;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;preoccupation_principale;Signes de l'âge;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;texture;;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;moment_application;Matin et soir;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;actif_principal;Acide hyaluronique;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;sans_parfum;Non;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;sans_alcool;Non;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;compatible_sous_spf;Oui;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;peau_sensible;Oui;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;contenance;100;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;hypoallergenique;;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;teste_dermatologiquement;;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;nom_local;;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;accroche;;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;prix_public;;;;aucune;;absent;Produit introuvable sur le site du marché.
+lrp_hyalu_b5_creme_spf30;us;en-US;contenance_locale;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_neovadiol_meno5_biserum;us;en-US;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_neovadiol_meno5_biserum;us;en-US;preoccupation_principale;Signes de l'âge;Fine Lines & Wrinkles;fine_lines_wrinkles;agent;0.80;revue marche;"Agent : accord 2/3, citation vérifiée ; confiance 0,80 sous le seuil 0,90."
+vichy_neovadiol_meno5_biserum;us;en-US;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_neovadiol_meno5_biserum;us;en-US;moment_application;Matin et soir;AM/PM;am_pm;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_neovadiol_meno5_biserum;us;en-US;actif_principal;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_neovadiol_meno5_biserum;us;en-US;sans_parfum;Non;Contains Fragrance;with_fragrance;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_parfum).
+vichy_neovadiol_meno5_biserum;us;en-US;sans_alcool;Non;Contains Alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_alcool).
+vichy_neovadiol_meno5_biserum;us;en-US;compatible_sous_spf;Oui;Use under sunscreen (AM);yes;glossaire;1.00;auto;Entrée du glossaire v1 (us, compatible_sous_spf).
+vichy_neovadiol_meno5_biserum;us;en-US;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_neovadiol_meno5_biserum;us;en-US;contenance;30;30 ml;;regle;0.50;revue marche;Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.
+vichy_neovadiol_meno5_biserum;us;en-US;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
+vichy_neovadiol_meno5_biserum;us;en-US;teste_dermatologiquement;Oui;Dermatologically tested;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_neovadiol_meno5_biserum;us;en-US;nom_local;;Neovadiol Meno 5 Serum;;source_locale;1.00;auto;Nom lu sur la page du marché.
+vichy_neovadiol_meno5_biserum;us;en-US;accroche;;For Peri & Post Menopause;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+vichy_neovadiol_meno5_biserum;us;en-US;prix_public;;39 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché (39).
+vichy_neovadiol_meno5_biserum;us;en-US;contenance_locale;;;;aucune;;revue marche;Contenance non affichée sur la page du marché.
+vichy_liftactiv_collagen16_serum;us;en-US;types_de_peau;Tous types de peau;All Types;all_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_collagen16_serum;us;en-US;preoccupation_principale;Signes de l'âge;Fine Lines & Wrinkles;fine_lines_wrinkles;agent;0.80;revue marche;"Agent : accord 2/3, citation vérifiée ; confiance 0,80 sous le seuil 0,90."
+vichy_liftactiv_collagen16_serum;us;en-US;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_liftactiv_collagen16_serum;us;en-US;moment_application;Matin et soir;AM/PM;am_pm;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_collagen16_serum;us;en-US;actif_principal;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
+vichy_liftactiv_collagen16_serum;us;en-US;sans_parfum;Non;Contains Fragrance;with_fragrance;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_parfum).
+vichy_liftactiv_collagen16_serum;us;en-US;sans_alcool;Non;Contains Alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (us, sans_alcool).
+vichy_liftactiv_collagen16_serum;us;en-US;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+vichy_liftactiv_collagen16_serum;us;en-US;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+vichy_liftactiv_collagen16_serum;us;en-US;contenance;30;30 ml;;regle;0.50;revue marche;Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.
+vichy_liftactiv_collagen16_serum;us;en-US;hypoallergenique;Oui;Hypoallergenic;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_liftactiv_collagen16_serum;us;en-US;teste_dermatologiquement;Oui;Dermatologically tested;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_liftactiv_collagen16_serum;us;en-US;nom_local;;Liftactiv Collagen Specialist 16 Serum;;source_locale;1.00;auto;Nom lu sur la page du marché.
+vichy_liftactiv_collagen16_serum;us;en-US;accroche;;Anti-Aging Serum to Boost Collagen;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
+vichy_liftactiv_collagen16_serum;us;en-US;prix_public;;54.99 USD;;source_locale;1.00;auto;Prix affiché sur la page du marché (54.99).
+vichy_liftactiv_collagen16_serum;us;en-US;contenance_locale;;;;aucune;;revue marche;Contenance non affichée sur la page du marché.
+vichy_aqualia_thermal_serum;us;en-US;types_de_peau;Sèche;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;preoccupation_principale;Hydratation;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;texture;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;moment_application;Matin et soir;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;actif_principal;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;sans_parfum;Non;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;sans_alcool;Non;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;compatible_sous_spf;Oui;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;peau_sensible;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;contenance;30;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;hypoallergenique;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;teste_dermatologiquement;Oui;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;nom_local;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;accroche;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;prix_public;;;;aucune;;absent;Produit introuvable sur le site du marché.
+vichy_aqualia_thermal_serum;us;en-US;contenance_locale;;;;aucune;;absent;Produit introuvable sur le site du marché.

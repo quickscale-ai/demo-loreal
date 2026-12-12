@@ -1,0 +1,217 @@
+﻿sku;nom;marque;attribut;valeur_globale;statut_global
+lrp_cicaplast_b5_serum;Cicaplast B5 sérum à la Vitamine B5 Ultra-concentré;La Roche-Posay;actif_principal;Panthénol;valide
+lrp_cicaplast_b5_serum;Cicaplast B5 sérum à la Vitamine B5 Ultra-concentré;La Roche-Posay;compatible_sous_spf;Oui;en_revue
+lrp_cicaplast_b5_serum;Cicaplast B5 sérum à la Vitamine B5 Ultra-concentré;La Roche-Posay;contenance_ml;30;valide
+lrp_cicaplast_b5_serum;Cicaplast B5 sérum à la Vitamine B5 Ultra-concentré;La Roche-Posay;hypoallergenique;;abstention
+lrp_cicaplast_b5_serum;Cicaplast B5 sérum à la Vitamine B5 Ultra-concentré;La Roche-Posay;moment_application;Matin et soir;valide
+lrp_cicaplast_b5_serum;Cicaplast B5 sérum à la Vitamine B5 Ultra-concentré;La Roche-Posay;peau_sensible;Oui;valide
+lrp_cicaplast_b5_serum;Cicaplast B5 sérum à la Vitamine B5 Ultra-concentré;La Roche-Posay;preoccupation_principale;Hydratation;valide
+lrp_cicaplast_b5_serum;Cicaplast B5 sérum à la Vitamine B5 Ultra-concentré;La Roche-Posay;sans_alcool;Non;valide
+lrp_cicaplast_b5_serum;Cicaplast B5 sérum à la Vitamine B5 Ultra-concentré;La Roche-Posay;sans_parfum;Oui;en_revue
+lrp_cicaplast_b5_serum;Cicaplast B5 sérum à la Vitamine B5 Ultra-concentré;La Roche-Posay;teste_dermatologiquement;;abstention
+lrp_cicaplast_b5_serum;Cicaplast B5 sérum à la Vitamine B5 Ultra-concentré;La Roche-Posay;texture;Fluide;valide
+lrp_cicaplast_b5_serum;Cicaplast B5 sérum à la Vitamine B5 Ultra-concentré;La Roche-Posay;types_de_peau;Tous types de peau;valide
+lrp_effaclar_serum;EFFACLAR Sérum à l'Acide Salicylique Ultra Concentré;La Roche-Posay;actif_principal;Acide salicylique;valide
+lrp_effaclar_serum;EFFACLAR Sérum à l'Acide Salicylique Ultra Concentré;La Roche-Posay;compatible_sous_spf;Non;valide
+lrp_effaclar_serum;EFFACLAR Sérum à l'Acide Salicylique Ultra Concentré;La Roche-Posay;contenance_ml;30;valide
+lrp_effaclar_serum;EFFACLAR Sérum à l'Acide Salicylique Ultra Concentré;La Roche-Posay;hypoallergenique;;abstention
+lrp_effaclar_serum;EFFACLAR Sérum à l'Acide Salicylique Ultra Concentré;La Roche-Posay;moment_application;Soir;valide
+lrp_effaclar_serum;EFFACLAR Sérum à l'Acide Salicylique Ultra Concentré;La Roche-Posay;peau_sensible;;abstention
+lrp_effaclar_serum;EFFACLAR Sérum à l'Acide Salicylique Ultra Concentré;La Roche-Posay;preoccupation_principale;Imperfections;valide
+lrp_effaclar_serum;EFFACLAR Sérum à l'Acide Salicylique Ultra Concentré;La Roche-Posay;sans_alcool;Non;valide
+lrp_effaclar_serum;EFFACLAR Sérum à l'Acide Salicylique Ultra Concentré;La Roche-Posay;sans_parfum;Non;valide
+lrp_effaclar_serum;EFFACLAR Sérum à l'Acide Salicylique Ultra Concentré;La Roche-Posay;teste_dermatologiquement;;abstention
+lrp_effaclar_serum;EFFACLAR Sérum à l'Acide Salicylique Ultra Concentré;La Roche-Posay;texture;;abstention
+lrp_effaclar_serum;EFFACLAR Sérum à l'Acide Salicylique Ultra Concentré;La Roche-Posay;types_de_peau;Grasse;valide
+lrp_hyalu_b5_creme;Hyalu B5 Crème Suractivée;La Roche-Posay;actif_principal;Acide hyaluronique;valide
+lrp_hyalu_b5_creme;Hyalu B5 Crème Suractivée;La Roche-Posay;compatible_sous_spf;;abstention
+lrp_hyalu_b5_creme;Hyalu B5 Crème Suractivée;La Roche-Posay;contenance_ml;50;valide
+lrp_hyalu_b5_creme;Hyalu B5 Crème Suractivée;La Roche-Posay;hypoallergenique;;abstention
+lrp_hyalu_b5_creme;Hyalu B5 Crème Suractivée;La Roche-Posay;moment_application;Matin et soir;valide
+lrp_hyalu_b5_creme;Hyalu B5 Crème Suractivée;La Roche-Posay;peau_sensible;Oui;valide
+lrp_hyalu_b5_creme;Hyalu B5 Crème Suractivée;La Roche-Posay;preoccupation_principale;Signes de l'âge;valide
+lrp_hyalu_b5_creme;Hyalu B5 Crème Suractivée;La Roche-Posay;sans_alcool;Non;valide
+lrp_hyalu_b5_creme;Hyalu B5 Crème Suractivée;La Roche-Posay;sans_parfum;Non;valide
+lrp_hyalu_b5_creme;Hyalu B5 Crème Suractivée;La Roche-Posay;teste_dermatologiquement;;abstention
+lrp_hyalu_b5_creme;Hyalu B5 Crème Suractivée;La Roche-Posay;texture;;abstention
+lrp_hyalu_b5_creme;Hyalu B5 Crème Suractivée;La Roche-Posay;types_de_peau;Tous types de peau;valide
+lrp_hyalu_b5_creme_spf30;Hyalu B5 Crème Suractivée SPF30;La Roche-Posay;actif_principal;Acide hyaluronique;valide
+lrp_hyalu_b5_creme_spf30;Hyalu B5 Crème Suractivée SPF30;La Roche-Posay;compatible_sous_spf;Oui;en_revue
+lrp_hyalu_b5_creme_spf30;Hyalu B5 Crème Suractivée SPF30;La Roche-Posay;contenance_ml;100;valide
+lrp_hyalu_b5_creme_spf30;Hyalu B5 Crème Suractivée SPF30;La Roche-Posay;hypoallergenique;;abstention
+lrp_hyalu_b5_creme_spf30;Hyalu B5 Crème Suractivée SPF30;La Roche-Posay;moment_application;Matin et soir;valide
+lrp_hyalu_b5_creme_spf30;Hyalu B5 Crème Suractivée SPF30;La Roche-Posay;peau_sensible;Oui;valide
+lrp_hyalu_b5_creme_spf30;Hyalu B5 Crème Suractivée SPF30;La Roche-Posay;preoccupation_principale;Signes de l'âge;valide
+lrp_hyalu_b5_creme_spf30;Hyalu B5 Crème Suractivée SPF30;La Roche-Posay;sans_alcool;Non;valide
+lrp_hyalu_b5_creme_spf30;Hyalu B5 Crème Suractivée SPF30;La Roche-Posay;sans_parfum;Non;valide
+lrp_hyalu_b5_creme_spf30;Hyalu B5 Crème Suractivée SPF30;La Roche-Posay;teste_dermatologiquement;;abstention
+lrp_hyalu_b5_creme_spf30;Hyalu B5 Crème Suractivée SPF30;La Roche-Posay;texture;;abstention
+lrp_hyalu_b5_creme_spf30;Hyalu B5 Crème Suractivée SPF30;La Roche-Posay;types_de_peau;Tous types de peau;valide
+lrp_hyalu_b5_serum;Hyalu B5 Sérum Suractivé;La Roche-Posay;actif_principal;Acide hyaluronique;valide
+lrp_hyalu_b5_serum;Hyalu B5 Sérum Suractivé;La Roche-Posay;compatible_sous_spf;Oui;en_revue
+lrp_hyalu_b5_serum;Hyalu B5 Sérum Suractivé;La Roche-Posay;contenance_ml;30;valide
+lrp_hyalu_b5_serum;Hyalu B5 Sérum Suractivé;La Roche-Posay;hypoallergenique;;abstention
+lrp_hyalu_b5_serum;Hyalu B5 Sérum Suractivé;La Roche-Posay;moment_application;Matin et soir;valide
+lrp_hyalu_b5_serum;Hyalu B5 Sérum Suractivé;La Roche-Posay;peau_sensible;Oui;valide
+lrp_hyalu_b5_serum;Hyalu B5 Sérum Suractivé;La Roche-Posay;preoccupation_principale;Signes de l'âge;valide
+lrp_hyalu_b5_serum;Hyalu B5 Sérum Suractivé;La Roche-Posay;sans_alcool;Non;valide
+lrp_hyalu_b5_serum;Hyalu B5 Sérum Suractivé;La Roche-Posay;sans_parfum;Non;valide
+lrp_hyalu_b5_serum;Hyalu B5 Sérum Suractivé;La Roche-Posay;teste_dermatologiquement;;abstention
+lrp_hyalu_b5_serum;Hyalu B5 Sérum Suractivé;La Roche-Posay;texture;;abstention
+lrp_hyalu_b5_serum;Hyalu B5 Sérum Suractivé;La Roche-Posay;types_de_peau;Tous types de peau;valide
+lrp_hyalu_b5_serum_yeux;Hyalu B5 Sérum Yeux anti-rides;La Roche-Posay;actif_principal;Acide hyaluronique;valide
+lrp_hyalu_b5_serum_yeux;Hyalu B5 Sérum Yeux anti-rides;La Roche-Posay;compatible_sous_spf;;abstention
+lrp_hyalu_b5_serum_yeux;Hyalu B5 Sérum Yeux anti-rides;La Roche-Posay;contenance_ml;;abstention
+lrp_hyalu_b5_serum_yeux;Hyalu B5 Sérum Yeux anti-rides;La Roche-Posay;hypoallergenique;;abstention
+lrp_hyalu_b5_serum_yeux;Hyalu B5 Sérum Yeux anti-rides;La Roche-Posay;moment_application;Matin et soir;valide
+lrp_hyalu_b5_serum_yeux;Hyalu B5 Sérum Yeux anti-rides;La Roche-Posay;peau_sensible;Oui;valide
+lrp_hyalu_b5_serum_yeux;Hyalu B5 Sérum Yeux anti-rides;La Roche-Posay;preoccupation_principale;Contour des yeux;valide
+lrp_hyalu_b5_serum_yeux;Hyalu B5 Sérum Yeux anti-rides;La Roche-Posay;sans_alcool;Oui;en_revue
+lrp_hyalu_b5_serum_yeux;Hyalu B5 Sérum Yeux anti-rides;La Roche-Posay;sans_parfum;Oui;valide
+lrp_hyalu_b5_serum_yeux;Hyalu B5 Sérum Yeux anti-rides;La Roche-Posay;teste_dermatologiquement;;abstention
+lrp_hyalu_b5_serum_yeux;Hyalu B5 Sérum Yeux anti-rides;La Roche-Posay;texture;Gel;valide
+lrp_hyalu_b5_serum_yeux;Hyalu B5 Sérum Yeux anti-rides;La Roche-Posay;types_de_peau;;abstention
+lrp_mela_b3_serum;Mela B3 Sérum anti-taches concentré intensif;La Roche-Posay;actif_principal;Niacinamide;valide
+lrp_mela_b3_serum;Mela B3 Sérum anti-taches concentré intensif;La Roche-Posay;compatible_sous_spf;Oui;en_revue
+lrp_mela_b3_serum;Mela B3 Sérum anti-taches concentré intensif;La Roche-Posay;contenance_ml;30;valide
+lrp_mela_b3_serum;Mela B3 Sérum anti-taches concentré intensif;La Roche-Posay;hypoallergenique;;abstention
+lrp_mela_b3_serum;Mela B3 Sérum anti-taches concentré intensif;La Roche-Posay;moment_application;Matin et soir;valide
+lrp_mela_b3_serum;Mela B3 Sérum anti-taches concentré intensif;La Roche-Posay;peau_sensible;Oui;en_revue
+lrp_mela_b3_serum;Mela B3 Sérum anti-taches concentré intensif;La Roche-Posay;preoccupation_principale;Taches;valide
+lrp_mela_b3_serum;Mela B3 Sérum anti-taches concentré intensif;La Roche-Posay;sans_alcool;Oui;en_revue
+lrp_mela_b3_serum;Mela B3 Sérum anti-taches concentré intensif;La Roche-Posay;sans_parfum;Non;valide
+lrp_mela_b3_serum;Mela B3 Sérum anti-taches concentré intensif;La Roche-Posay;teste_dermatologiquement;;abstention
+lrp_mela_b3_serum;Mela B3 Sérum anti-taches concentré intensif;La Roche-Posay;texture;;abstention
+lrp_mela_b3_serum;Mela B3 Sérum anti-taches concentré intensif;La Roche-Posay;types_de_peau;Tous types de peau;valide
+lrp_pure_vitamin_c12_serum;Pure Vitamin C12 Sérum;La Roche-Posay;actif_principal;Vitamine C;valide
+lrp_pure_vitamin_c12_serum;Pure Vitamin C12 Sérum;La Roche-Posay;compatible_sous_spf;;abstention
+lrp_pure_vitamin_c12_serum;Pure Vitamin C12 Sérum;La Roche-Posay;contenance_ml;30;valide
+lrp_pure_vitamin_c12_serum;Pure Vitamin C12 Sérum;La Roche-Posay;hypoallergenique;;abstention
+lrp_pure_vitamin_c12_serum;Pure Vitamin C12 Sérum;La Roche-Posay;moment_application;Matin ou soir;valide
+lrp_pure_vitamin_c12_serum;Pure Vitamin C12 Sérum;La Roche-Posay;peau_sensible;Oui;valide
+lrp_pure_vitamin_c12_serum;Pure Vitamin C12 Sérum;La Roche-Posay;preoccupation_principale;Éclat;valide
+lrp_pure_vitamin_c12_serum;Pure Vitamin C12 Sérum;La Roche-Posay;sans_alcool;Non;valide
+lrp_pure_vitamin_c12_serum;Pure Vitamin C12 Sérum;La Roche-Posay;sans_parfum;Non;valide
+lrp_pure_vitamin_c12_serum;Pure Vitamin C12 Sérum;La Roche-Posay;teste_dermatologiquement;;abstention
+lrp_pure_vitamin_c12_serum;Pure Vitamin C12 Sérum;La Roche-Posay;texture;;abstention
+lrp_pure_vitamin_c12_serum;Pure Vitamin C12 Sérum;La Roche-Posay;types_de_peau;Tous types de peau;valide
+lrp_retinol_b3_serum;Rétinol B3 Sérum anti-rides au rétinol régénérant resurfaçant;La Roche-Posay;actif_principal;Rétinol;valide
+lrp_retinol_b3_serum;Rétinol B3 Sérum anti-rides au rétinol régénérant resurfaçant;La Roche-Posay;compatible_sous_spf;Non;valide
+lrp_retinol_b3_serum;Rétinol B3 Sérum anti-rides au rétinol régénérant resurfaçant;La Roche-Posay;contenance_ml;30;valide
+lrp_retinol_b3_serum;Rétinol B3 Sérum anti-rides au rétinol régénérant resurfaçant;La Roche-Posay;hypoallergenique;;abstention
+lrp_retinol_b3_serum;Rétinol B3 Sérum anti-rides au rétinol régénérant resurfaçant;La Roche-Posay;moment_application;Soir;valide
+lrp_retinol_b3_serum;Rétinol B3 Sérum anti-rides au rétinol régénérant resurfaçant;La Roche-Posay;peau_sensible;Oui;en_revue
+lrp_retinol_b3_serum;Rétinol B3 Sérum anti-rides au rétinol régénérant resurfaçant;La Roche-Posay;preoccupation_principale;Signes de l'âge;valide
+lrp_retinol_b3_serum;Rétinol B3 Sérum anti-rides au rétinol régénérant resurfaçant;La Roche-Posay;sans_alcool;Non;valide
+lrp_retinol_b3_serum;Rétinol B3 Sérum anti-rides au rétinol régénérant resurfaçant;La Roche-Posay;sans_parfum;Non;valide
+lrp_retinol_b3_serum;Rétinol B3 Sérum anti-rides au rétinol régénérant resurfaçant;La Roche-Posay;teste_dermatologiquement;;abstention
+lrp_retinol_b3_serum;Rétinol B3 Sérum anti-rides au rétinol régénérant resurfaçant;La Roche-Posay;texture;Fluide;valide
+lrp_retinol_b3_serum;Rétinol B3 Sérum anti-rides au rétinol régénérant resurfaçant;La Roche-Posay;types_de_peau;Tous types de peau;valide
+vichy_aqualia_thermal_serum;Aqualia SÉRUM RÉHYDRATANT;Vichy;actif_principal;;abstention
+vichy_aqualia_thermal_serum;Aqualia SÉRUM RÉHYDRATANT;Vichy;compatible_sous_spf;Oui;en_revue
+vichy_aqualia_thermal_serum;Aqualia SÉRUM RÉHYDRATANT;Vichy;contenance_ml;30;valide
+vichy_aqualia_thermal_serum;Aqualia SÉRUM RÉHYDRATANT;Vichy;hypoallergenique;;abstention
+vichy_aqualia_thermal_serum;Aqualia SÉRUM RÉHYDRATANT;Vichy;moment_application;Matin et soir;valide
+vichy_aqualia_thermal_serum;Aqualia SÉRUM RÉHYDRATANT;Vichy;peau_sensible;;abstention
+vichy_aqualia_thermal_serum;Aqualia SÉRUM RÉHYDRATANT;Vichy;preoccupation_principale;Hydratation;valide
+vichy_aqualia_thermal_serum;Aqualia SÉRUM RÉHYDRATANT;Vichy;sans_alcool;Non;valide
+vichy_aqualia_thermal_serum;Aqualia SÉRUM RÉHYDRATANT;Vichy;sans_parfum;Non;valide
+vichy_aqualia_thermal_serum;Aqualia SÉRUM RÉHYDRATANT;Vichy;teste_dermatologiquement;Oui;en_revue
+vichy_aqualia_thermal_serum;Aqualia SÉRUM RÉHYDRATANT;Vichy;texture;;abstention
+vichy_aqualia_thermal_serum;Aqualia SÉRUM RÉHYDRATANT;Vichy;types_de_peau;Sèche;valide
+vichy_liftactiv_b3_serum;LIFTACTIV SÉRUM B3 ANTI-TACHES BRUNES ET ANTI-RIDES;Vichy;actif_principal;Niacinamide;valide
+vichy_liftactiv_b3_serum;LIFTACTIV SÉRUM B3 ANTI-TACHES BRUNES ET ANTI-RIDES;Vichy;compatible_sous_spf;Oui;en_revue
+vichy_liftactiv_b3_serum;LIFTACTIV SÉRUM B3 ANTI-TACHES BRUNES ET ANTI-RIDES;Vichy;contenance_ml;30;valide
+vichy_liftactiv_b3_serum;LIFTACTIV SÉRUM B3 ANTI-TACHES BRUNES ET ANTI-RIDES;Vichy;hypoallergenique;Oui;en_revue
+vichy_liftactiv_b3_serum;LIFTACTIV SÉRUM B3 ANTI-TACHES BRUNES ET ANTI-RIDES;Vichy;moment_application;Matin et soir;valide
+vichy_liftactiv_b3_serum;LIFTACTIV SÉRUM B3 ANTI-TACHES BRUNES ET ANTI-RIDES;Vichy;peau_sensible;Oui;valide
+vichy_liftactiv_b3_serum;LIFTACTIV SÉRUM B3 ANTI-TACHES BRUNES ET ANTI-RIDES;Vichy;preoccupation_principale;Taches;valide
+vichy_liftactiv_b3_serum;LIFTACTIV SÉRUM B3 ANTI-TACHES BRUNES ET ANTI-RIDES;Vichy;sans_alcool;Oui;valide
+vichy_liftactiv_b3_serum;LIFTACTIV SÉRUM B3 ANTI-TACHES BRUNES ET ANTI-RIDES;Vichy;sans_parfum;Oui;valide
+vichy_liftactiv_b3_serum;LIFTACTIV SÉRUM B3 ANTI-TACHES BRUNES ET ANTI-RIDES;Vichy;teste_dermatologiquement;;abstention
+vichy_liftactiv_b3_serum;LIFTACTIV SÉRUM B3 ANTI-TACHES BRUNES ET ANTI-RIDES;Vichy;texture;;abstention
+vichy_liftactiv_b3_serum;LIFTACTIV SÉRUM B3 ANTI-TACHES BRUNES ET ANTI-RIDES;Vichy;types_de_peau;Tous types de peau;valide
+vichy_liftactiv_collagen16_serum;LIFTACTIV Collagen Specialist 16 Bonding Sérum;Vichy;actif_principal;;abstention
+vichy_liftactiv_collagen16_serum;LIFTACTIV Collagen Specialist 16 Bonding Sérum;Vichy;compatible_sous_spf;Oui;en_revue
+vichy_liftactiv_collagen16_serum;LIFTACTIV Collagen Specialist 16 Bonding Sérum;Vichy;contenance_ml;30;valide
+vichy_liftactiv_collagen16_serum;LIFTACTIV Collagen Specialist 16 Bonding Sérum;Vichy;hypoallergenique;Oui;en_revue
+vichy_liftactiv_collagen16_serum;LIFTACTIV Collagen Specialist 16 Bonding Sérum;Vichy;moment_application;Matin et soir;valide
+vichy_liftactiv_collagen16_serum;LIFTACTIV Collagen Specialist 16 Bonding Sérum;Vichy;peau_sensible;Oui;en_revue
+vichy_liftactiv_collagen16_serum;LIFTACTIV Collagen Specialist 16 Bonding Sérum;Vichy;preoccupation_principale;Signes de l'âge;valide
+vichy_liftactiv_collagen16_serum;LIFTACTIV Collagen Specialist 16 Bonding Sérum;Vichy;sans_alcool;Non;valide
+vichy_liftactiv_collagen16_serum;LIFTACTIV Collagen Specialist 16 Bonding Sérum;Vichy;sans_parfum;Non;valide
+vichy_liftactiv_collagen16_serum;LIFTACTIV Collagen Specialist 16 Bonding Sérum;Vichy;teste_dermatologiquement;Oui;en_revue
+vichy_liftactiv_collagen16_serum;LIFTACTIV Collagen Specialist 16 Bonding Sérum;Vichy;texture;;abstention
+vichy_liftactiv_collagen16_serum;LIFTACTIV Collagen Specialist 16 Bonding Sérum;Vichy;types_de_peau;Tous types de peau;valide
+vichy_liftactiv_ha_filler;LIFTACTIV SÉRUM H.A. EPIDERMIC FILLER – RIDES & FERMETÉ;Vichy;actif_principal;Acide hyaluronique;valide
+vichy_liftactiv_ha_filler;LIFTACTIV SÉRUM H.A. EPIDERMIC FILLER – RIDES & FERMETÉ;Vichy;compatible_sous_spf;;abstention
+vichy_liftactiv_ha_filler;LIFTACTIV SÉRUM H.A. EPIDERMIC FILLER – RIDES & FERMETÉ;Vichy;contenance_ml;30;valide
+vichy_liftactiv_ha_filler;LIFTACTIV SÉRUM H.A. EPIDERMIC FILLER – RIDES & FERMETÉ;Vichy;hypoallergenique;;abstention
+vichy_liftactiv_ha_filler;LIFTACTIV SÉRUM H.A. EPIDERMIC FILLER – RIDES & FERMETÉ;Vichy;moment_application;Matin et soir;valide
+vichy_liftactiv_ha_filler;LIFTACTIV SÉRUM H.A. EPIDERMIC FILLER – RIDES & FERMETÉ;Vichy;peau_sensible;;abstention
+vichy_liftactiv_ha_filler;LIFTACTIV SÉRUM H.A. EPIDERMIC FILLER – RIDES & FERMETÉ;Vichy;preoccupation_principale;Signes de l'âge;valide
+vichy_liftactiv_ha_filler;LIFTACTIV SÉRUM H.A. EPIDERMIC FILLER – RIDES & FERMETÉ;Vichy;sans_alcool;Oui;valide
+vichy_liftactiv_ha_filler;LIFTACTIV SÉRUM H.A. EPIDERMIC FILLER – RIDES & FERMETÉ;Vichy;sans_parfum;Oui;valide
+vichy_liftactiv_ha_filler;LIFTACTIV SÉRUM H.A. EPIDERMIC FILLER – RIDES & FERMETÉ;Vichy;teste_dermatologiquement;;abstention
+vichy_liftactiv_ha_filler;LIFTACTIV SÉRUM H.A. EPIDERMIC FILLER – RIDES & FERMETÉ;Vichy;texture;Fluide;valide
+vichy_liftactiv_ha_filler;LIFTACTIV SÉRUM H.A. EPIDERMIC FILLER – RIDES & FERMETÉ;Vichy;types_de_peau;Tous types de peau;valide
+vichy_liftactiv_vitc;LIFTACTIV Sérum antioxydant à 16% de Vitamine C Pure;Vichy;actif_principal;Vitamine C;valide
+vichy_liftactiv_vitc;LIFTACTIV Sérum antioxydant à 16% de Vitamine C Pure;Vichy;compatible_sous_spf;Oui;valide
+vichy_liftactiv_vitc;LIFTACTIV Sérum antioxydant à 16% de Vitamine C Pure;Vichy;contenance_ml;20;valide
+vichy_liftactiv_vitc;LIFTACTIV Sérum antioxydant à 16% de Vitamine C Pure;Vichy;hypoallergenique;Oui;en_revue
+vichy_liftactiv_vitc;LIFTACTIV Sérum antioxydant à 16% de Vitamine C Pure;Vichy;moment_application;Matin;valide
+vichy_liftactiv_vitc;LIFTACTIV Sérum antioxydant à 16% de Vitamine C Pure;Vichy;peau_sensible;Oui;valide
+vichy_liftactiv_vitc;LIFTACTIV Sérum antioxydant à 16% de Vitamine C Pure;Vichy;preoccupation_principale;Éclat;valide
+vichy_liftactiv_vitc;LIFTACTIV Sérum antioxydant à 16% de Vitamine C Pure;Vichy;sans_alcool;Non;valide
+vichy_liftactiv_vitc;LIFTACTIV Sérum antioxydant à 16% de Vitamine C Pure;Vichy;sans_parfum;Oui;en_revue
+vichy_liftactiv_vitc;LIFTACTIV Sérum antioxydant à 16% de Vitamine C Pure;Vichy;teste_dermatologiquement;;abstention
+vichy_liftactiv_vitc;LIFTACTIV Sérum antioxydant à 16% de Vitamine C Pure;Vichy;texture;Fluide;valide
+vichy_liftactiv_vitc;LIFTACTIV Sérum antioxydant à 16% de Vitamine C Pure;Vichy;types_de_peau;;abstention
+vichy_mineral89_serum;MINÉRAL 89 Sérum Booster quotidien fortifiant et repulpant;Vichy;actif_principal;;abstention
+vichy_mineral89_serum;MINÉRAL 89 Sérum Booster quotidien fortifiant et repulpant;Vichy;compatible_sous_spf;;abstention
+vichy_mineral89_serum;MINÉRAL 89 Sérum Booster quotidien fortifiant et repulpant;Vichy;contenance_ml;50;valide
+vichy_mineral89_serum;MINÉRAL 89 Sérum Booster quotidien fortifiant et repulpant;Vichy;hypoallergenique;Oui;en_revue
+vichy_mineral89_serum;MINÉRAL 89 Sérum Booster quotidien fortifiant et repulpant;Vichy;moment_application;Matin et soir;valide
+vichy_mineral89_serum;MINÉRAL 89 Sérum Booster quotidien fortifiant et repulpant;Vichy;peau_sensible;Oui;en_revue
+vichy_mineral89_serum;MINÉRAL 89 Sérum Booster quotidien fortifiant et repulpant;Vichy;preoccupation_principale;Hydratation;valide
+vichy_mineral89_serum;MINÉRAL 89 Sérum Booster quotidien fortifiant et repulpant;Vichy;sans_alcool;Oui;valide
+vichy_mineral89_serum;MINÉRAL 89 Sérum Booster quotidien fortifiant et repulpant;Vichy;sans_parfum;Oui;valide
+vichy_mineral89_serum;MINÉRAL 89 Sérum Booster quotidien fortifiant et repulpant;Vichy;teste_dermatologiquement;;abstention
+vichy_mineral89_serum;MINÉRAL 89 Sérum Booster quotidien fortifiant et repulpant;Vichy;texture;Gel;valide
+vichy_mineral89_serum;MINÉRAL 89 Sérum Booster quotidien fortifiant et repulpant;Vichy;types_de_peau;Tous types de peau;valide
+vichy_mineral89_serum_recharge;MINÉRAL 89 Recharge sérum booster quotidien fortifiant et repulpant;Vichy;actif_principal;;abstention
+vichy_mineral89_serum_recharge;MINÉRAL 89 Recharge sérum booster quotidien fortifiant et repulpant;Vichy;compatible_sous_spf;Oui;en_revue
+vichy_mineral89_serum_recharge;MINÉRAL 89 Recharge sérum booster quotidien fortifiant et repulpant;Vichy;contenance_ml;50;valide
+vichy_mineral89_serum_recharge;MINÉRAL 89 Recharge sérum booster quotidien fortifiant et repulpant;Vichy;hypoallergenique;Oui;en_revue
+vichy_mineral89_serum_recharge;MINÉRAL 89 Recharge sérum booster quotidien fortifiant et repulpant;Vichy;moment_application;Matin et soir;valide
+vichy_mineral89_serum_recharge;MINÉRAL 89 Recharge sérum booster quotidien fortifiant et repulpant;Vichy;peau_sensible;Oui;en_revue
+vichy_mineral89_serum_recharge;MINÉRAL 89 Recharge sérum booster quotidien fortifiant et repulpant;Vichy;preoccupation_principale;Hydratation;valide
+vichy_mineral89_serum_recharge;MINÉRAL 89 Recharge sérum booster quotidien fortifiant et repulpant;Vichy;sans_alcool;Oui;valide
+vichy_mineral89_serum_recharge;MINÉRAL 89 Recharge sérum booster quotidien fortifiant et repulpant;Vichy;sans_parfum;Oui;valide
+vichy_mineral89_serum_recharge;MINÉRAL 89 Recharge sérum booster quotidien fortifiant et repulpant;Vichy;teste_dermatologiquement;;abstention
+vichy_mineral89_serum_recharge;MINÉRAL 89 Recharge sérum booster quotidien fortifiant et repulpant;Vichy;texture;Gel;valide
+vichy_mineral89_serum_recharge;MINÉRAL 89 Recharge sérum booster quotidien fortifiant et repulpant;Vichy;types_de_peau;;abstention
+vichy_neovadiol_meno5_biserum;NEOVADIOL BI-SÉRUM MENO 5;Vichy;actif_principal;;abstention
+vichy_neovadiol_meno5_biserum;NEOVADIOL BI-SÉRUM MENO 5;Vichy;compatible_sous_spf;Oui;valide
+vichy_neovadiol_meno5_biserum;NEOVADIOL BI-SÉRUM MENO 5;Vichy;contenance_ml;30;valide
+vichy_neovadiol_meno5_biserum;NEOVADIOL BI-SÉRUM MENO 5;Vichy;hypoallergenique;;abstention
+vichy_neovadiol_meno5_biserum;NEOVADIOL BI-SÉRUM MENO 5;Vichy;moment_application;Matin et soir;valide
+vichy_neovadiol_meno5_biserum;NEOVADIOL BI-SÉRUM MENO 5;Vichy;peau_sensible;;abstention
+vichy_neovadiol_meno5_biserum;NEOVADIOL BI-SÉRUM MENO 5;Vichy;preoccupation_principale;Signes de l'âge;valide
+vichy_neovadiol_meno5_biserum;NEOVADIOL BI-SÉRUM MENO 5;Vichy;sans_alcool;Non;valide
+vichy_neovadiol_meno5_biserum;NEOVADIOL BI-SÉRUM MENO 5;Vichy;sans_parfum;Non;valide
+vichy_neovadiol_meno5_biserum;NEOVADIOL BI-SÉRUM MENO 5;Vichy;teste_dermatologiquement;Oui;en_revue
+vichy_neovadiol_meno5_biserum;NEOVADIOL BI-SÉRUM MENO 5;Vichy;texture;;abstention
+vichy_neovadiol_meno5_biserum;NEOVADIOL BI-SÉRUM MENO 5;Vichy;types_de_peau;;abstention
+vichy_normaderm_serum;NORMADERM SÉRUM ANTI-IMPERFECTIONS PROBIO-BHA;Vichy;actif_principal;Acide salicylique;valide
+vichy_normaderm_serum;NORMADERM SÉRUM ANTI-IMPERFECTIONS PROBIO-BHA;Vichy;compatible_sous_spf;Oui;valide
+vichy_normaderm_serum;NORMADERM SÉRUM ANTI-IMPERFECTIONS PROBIO-BHA;Vichy;contenance_ml;30;valide
+vichy_normaderm_serum;NORMADERM SÉRUM ANTI-IMPERFECTIONS PROBIO-BHA;Vichy;hypoallergenique;Oui;en_revue
+vichy_normaderm_serum;NORMADERM SÉRUM ANTI-IMPERFECTIONS PROBIO-BHA;Vichy;moment_application;;abstention
+vichy_normaderm_serum;NORMADERM SÉRUM ANTI-IMPERFECTIONS PROBIO-BHA;Vichy;peau_sensible;;abstention
+vichy_normaderm_serum;NORMADERM SÉRUM ANTI-IMPERFECTIONS PROBIO-BHA;Vichy;preoccupation_principale;Imperfections;valide
+vichy_normaderm_serum;NORMADERM SÉRUM ANTI-IMPERFECTIONS PROBIO-BHA;Vichy;sans_alcool;Non;valide
+vichy_normaderm_serum;NORMADERM SÉRUM ANTI-IMPERFECTIONS PROBIO-BHA;Vichy;sans_parfum;Oui;en_revue
+vichy_normaderm_serum;NORMADERM SÉRUM ANTI-IMPERFECTIONS PROBIO-BHA;Vichy;teste_dermatologiquement;;abstention
+vichy_normaderm_serum;NORMADERM SÉRUM ANTI-IMPERFECTIONS PROBIO-BHA;Vichy;texture;;abstention
+vichy_normaderm_serum;NORMADERM SÉRUM ANTI-IMPERFECTIONS PROBIO-BHA;Vichy;types_de_peau;;abstention
