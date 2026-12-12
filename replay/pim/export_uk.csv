@@ -2,12 +2,12 @@
 lrp_hyalu_b5_serum;uk;en-GB;types_de_peau;Tous types de peau;All skin types;all_skin_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_hyalu_b5_serum;uk;en-GB;preoccupation_principale;Signes de l'âge;Ageing signs;ageing_signs;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_hyalu_b5_serum;uk;en-GB;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-lrp_hyalu_b5_serum;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_serum;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;glossaire;1.00;auto;Entrée du glossaire v2 (uk, moment_application).
 lrp_hyalu_b5_serum;uk;en-GB;actif_principal;Acide hyaluronique;Hyaluronic acid;hyaluronic_acid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_hyalu_b5_serum;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_parfum).
-lrp_hyalu_b5_serum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_alcool).
+lrp_hyalu_b5_serum;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_parfum).
+lrp_hyalu_b5_serum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_alcool).
 lrp_hyalu_b5_serum;uk;en-GB;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
-lrp_hyalu_b5_serum;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v1 (uk, peau_sensible).
+lrp_hyalu_b5_serum;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v2 (uk, peau_sensible).
 lrp_hyalu_b5_serum;uk;en-GB;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_hyalu_b5_serum;uk;en-GB;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_serum;uk;en-GB;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -18,12 +18,12 @@ lrp_hyalu_b5_serum;uk;en-GB;contenance_locale;;30 ml;;source_locale;1.00;auto;Co
 lrp_hyalu_b5_creme;uk;en-GB;types_de_peau;Tous types de peau;All skin types;all_skin_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_hyalu_b5_creme;uk;en-GB;preoccupation_principale;Signes de l'âge;Ageing signs;ageing_signs;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_hyalu_b5_creme;uk;en-GB;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-lrp_hyalu_b5_creme;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_creme;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;glossaire;1.00;auto;Entrée du glossaire v2 (uk, moment_application).
 lrp_hyalu_b5_creme;uk;en-GB;actif_principal;Acide hyaluronique;Hyaluronic acid;hyaluronic_acid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_hyalu_b5_creme;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_parfum).
-lrp_hyalu_b5_creme;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_alcool).
+lrp_hyalu_b5_creme;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_parfum).
+lrp_hyalu_b5_creme;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_alcool).
 lrp_hyalu_b5_creme;uk;en-GB;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-lrp_hyalu_b5_creme;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v1 (uk, peau_sensible).
+lrp_hyalu_b5_creme;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v2 (uk, peau_sensible).
 lrp_hyalu_b5_creme;uk;en-GB;contenance;50;50 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_hyalu_b5_creme;uk;en-GB;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_creme;uk;en-GB;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -32,14 +32,14 @@ lrp_hyalu_b5_creme;uk;en-GB;accroche;;La Roche-Posay Hyalu B5 Suractivated Anti-
 lrp_hyalu_b5_creme;uk;en-GB;prix_public;;38 GBP;;source_locale;1.00;auto;Prix affiché sur la page du marché (£38.00).
 lrp_hyalu_b5_creme;uk;en-GB;contenance_locale;;50 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 lrp_hyalu_b5_serum_yeux;uk;en-GB;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-lrp_hyalu_b5_serum_yeux;uk;en-GB;preoccupation_principale;Contour des yeux;;;agent;;revue marche;L'agent s'abstient (3/3 tirages) : aucune entrée de la pick list n'est justifiée.
-lrp_hyalu_b5_serum_yeux;uk;en-GB;texture;Gel;Gel;gel;glossaire;1.00;auto;Entrée du glossaire v1 (uk, texture).
-lrp_hyalu_b5_serum_yeux;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;agent;0.40;revue marche;"Agent : accord 2/3, sans citation ; confiance 0,40 sous le seuil 0,90."
+lrp_hyalu_b5_serum_yeux;uk;en-GB;preoccupation_principale;Contour des yeux;Hydration;hydration;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_serum_yeux;uk;en-GB;texture;Gel;Gel;gel;glossaire;1.00;auto;Entrée du glossaire v2 (uk, texture).
+lrp_hyalu_b5_serum_yeux;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;glossaire;1.00;auto;Entrée du glossaire v2 (uk, moment_application).
 lrp_hyalu_b5_serum_yeux;uk;en-GB;actif_principal;Acide hyaluronique;Hyaluronic acid;hyaluronic_acid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_hyalu_b5_serum_yeux;uk;en-GB;sans_parfum;Oui;Fragrance-free;fragrance_free;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_parfum).
+lrp_hyalu_b5_serum_yeux;uk;en-GB;sans_parfum;Oui;Fragrance-free;fragrance_free;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_parfum).
 lrp_hyalu_b5_serum_yeux;uk;en-GB;sans_alcool;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_hyalu_b5_serum_yeux;uk;en-GB;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-lrp_hyalu_b5_serum_yeux;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v1 (uk, peau_sensible).
+lrp_hyalu_b5_serum_yeux;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v2 (uk, peau_sensible).
 lrp_hyalu_b5_serum_yeux;uk;en-GB;contenance;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 lrp_hyalu_b5_serum_yeux;uk;en-GB;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_serum_yeux;uk;en-GB;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -49,13 +49,13 @@ lrp_hyalu_b5_serum_yeux;uk;en-GB;prix_public;;33.5 GBP;;source_locale;1.00;auto;
 lrp_hyalu_b5_serum_yeux;uk;en-GB;contenance_locale;;;;aucune;;revue marche;Contenance absente de la page du marché.
 lrp_cicaplast_b5_serum;uk;en-GB;types_de_peau;Tous types de peau;All skin types;all_skin_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_cicaplast_b5_serum;uk;en-GB;preoccupation_principale;Hydratation;Hydration;hydration;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_cicaplast_b5_serum;uk;en-GB;texture;Fluide;Lightweight fluid;lightweight_fluid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_cicaplast_b5_serum;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_cicaplast_b5_serum;uk;en-GB;texture;Fluide;Lightweight fluid;lightweight_fluid;glossaire;1.00;auto;Entrée du glossaire v2 (uk, texture).
+lrp_cicaplast_b5_serum;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;glossaire;1.00;auto;Entrée du glossaire v2 (uk, moment_application).
 lrp_cicaplast_b5_serum;uk;en-GB;actif_principal;Panthénol;Vitamin B5;vitamin_b5;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_cicaplast_b5_serum;uk;en-GB;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
-lrp_cicaplast_b5_serum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_alcool).
+lrp_cicaplast_b5_serum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_alcool).
 lrp_cicaplast_b5_serum;uk;en-GB;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
-lrp_cicaplast_b5_serum;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v1 (uk, peau_sensible).
+lrp_cicaplast_b5_serum;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v2 (uk, peau_sensible).
 lrp_cicaplast_b5_serum;uk;en-GB;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_cicaplast_b5_serum;uk;en-GB;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_cicaplast_b5_serum;uk;en-GB;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -66,8 +66,8 @@ lrp_cicaplast_b5_serum;uk;en-GB;contenance_locale;;30 ml;;source_locale;1.00;aut
 lrp_mela_b3_serum;uk;en-GB;types_de_peau;Tous types de peau;All skin types;all_skin_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_mela_b3_serum;uk;en-GB;preoccupation_principale;Taches;Dark spots;dark_spots;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_mela_b3_serum;uk;en-GB;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-lrp_mela_b3_serum;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_mela_b3_serum;uk;en-GB;actif_principal;Niacinamide;Niacinamide;niacinamide;glossaire;1.00;auto;Entrée du glossaire v1 (uk, actif_principal).
+lrp_mela_b3_serum;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;glossaire;1.00;auto;Entrée du glossaire v2 (uk, moment_application).
+lrp_mela_b3_serum;uk;en-GB;actif_principal;Niacinamide;Niacinamide;niacinamide;glossaire;1.00;auto;Entrée du glossaire v2 (uk, actif_principal).
 lrp_mela_b3_serum;uk;en-GB;sans_parfum;Non;;;aucune;;bloque global;Bloqué par la valeur globale. INCI du marché : PARFUM ou FRAGRANCE absent. La formule de ce marché diffère de la valeur globale « Non ».
 lrp_mela_b3_serum;uk;en-GB;sans_alcool;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_mela_b3_serum;uk;en-GB;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
@@ -84,10 +84,10 @@ lrp_pure_vitamin_c12_serum;uk;en-GB;preoccupation_principale;Éclat;Dullness;dul
 lrp_pure_vitamin_c12_serum;uk;en-GB;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 lrp_pure_vitamin_c12_serum;uk;en-GB;moment_application;Matin ou soir;Morning;morning;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_pure_vitamin_c12_serum;uk;en-GB;actif_principal;Vitamine C;Vitamin C;vitamin_c;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_pure_vitamin_c12_serum;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_parfum).
-lrp_pure_vitamin_c12_serum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_alcool).
+lrp_pure_vitamin_c12_serum;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_parfum).
+lrp_pure_vitamin_c12_serum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_alcool).
 lrp_pure_vitamin_c12_serum;uk;en-GB;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-lrp_pure_vitamin_c12_serum;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v1 (uk, peau_sensible).
+lrp_pure_vitamin_c12_serum;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v2 (uk, peau_sensible).
 lrp_pure_vitamin_c12_serum;uk;en-GB;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_pure_vitamin_c12_serum;uk;en-GB;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_pure_vitamin_c12_serum;uk;en-GB;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -95,14 +95,14 @@ lrp_pure_vitamin_c12_serum;uk;en-GB;nom_local;;Vitamin C12 Serum for Ageing Skin
 lrp_pure_vitamin_c12_serum;uk;en-GB;accroche;;Anti Ageing Vitamin C Serum;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
 lrp_pure_vitamin_c12_serum;uk;en-GB;prix_public;;36 GBP;;source_locale;1.00;auto;Prix affiché sur la page du marché (£36.00).
 lrp_pure_vitamin_c12_serum;uk;en-GB;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
-lrp_effaclar_serum;uk;en-GB;types_de_peau;Grasse;;;agent;;revue marche;L'agent s'abstient (3/3 tirages) : aucune entrée de la pick list n'est justifiée.
+lrp_effaclar_serum;uk;en-GB;types_de_peau;Grasse;Blemish-prone skin;blemish_prone;glossaire;1.00;auto;Entrée du glossaire v2 (uk, types_de_peau).
 lrp_effaclar_serum;uk;en-GB;preoccupation_principale;Imperfections;Blemishes;blemishes;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_effaclar_serum;uk;en-GB;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 lrp_effaclar_serum;uk;en-GB;moment_application;Soir;Evening;evening;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_effaclar_serum;uk;en-GB;actif_principal;Acide salicylique;Salicylic acid;salicylic_acid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_effaclar_serum;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_parfum).
+lrp_effaclar_serum;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_parfum).
 lrp_effaclar_serum;uk;en-GB;sans_alcool;Non;;;aucune;;bloque global;Bloqué par la valeur globale. INCI du marché : ALCOHOL DENAT. ou ETHANOL absent. La formule de ce marché diffère de la valeur globale « Non ».
-lrp_effaclar_serum;uk;en-GB;compatible_sous_spf;Non;Evening use only;no;glossaire;1.00;auto;Entrée du glossaire v1 (uk, compatible_sous_spf).
+lrp_effaclar_serum;uk;en-GB;compatible_sous_spf;Non;Evening use only;no;glossaire;1.00;auto;Entrée du glossaire v2 (uk, compatible_sous_spf).
 lrp_effaclar_serum;uk;en-GB;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 lrp_effaclar_serum;uk;en-GB;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_effaclar_serum;uk;en-GB;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -111,14 +111,14 @@ lrp_effaclar_serum;uk;en-GB;nom_local;;Effaclar Serum;;source_locale;1.00;auto;N
 lrp_effaclar_serum;uk;en-GB;accroche;;An ultra-concentrated serum that targets breakouts and reduces the appearance of blemishes and imperfections.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
 lrp_effaclar_serum;uk;en-GB;prix_public;;42 GBP;;source_locale;1.00;auto;Prix affiché sur la page du marché (£42.00).
 lrp_effaclar_serum;uk;en-GB;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
-lrp_retinol_b3_serum;uk;en-GB;types_de_peau;Tous types de peau;Sensitive skin;sensitive;agent;0.80;revue marche;"Agent : accord 2/3, citation vérifiée ; confiance 0,80 sous le seuil 0,90."
+lrp_retinol_b3_serum;uk;en-GB;types_de_peau;Tous types de peau;Sensitive skin;sensitive;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_retinol_b3_serum;uk;en-GB;preoccupation_principale;Signes de l'âge;Ageing signs;ageing_signs;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_retinol_b3_serum;uk;en-GB;texture;Fluide;Lightweight fluid;lightweight_fluid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_retinol_b3_serum;uk;en-GB;texture;Fluide;Lightweight fluid;lightweight_fluid;glossaire;1.00;auto;Entrée du glossaire v2 (uk, texture).
 lrp_retinol_b3_serum;uk;en-GB;moment_application;Soir;Evening;evening;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_retinol_b3_serum;uk;en-GB;actif_principal;Rétinol;Retinol;retinol;glossaire;1.00;auto;Entrée du glossaire v1 (uk, actif_principal).
-lrp_retinol_b3_serum;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_parfum).
-lrp_retinol_b3_serum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_alcool).
-lrp_retinol_b3_serum;uk;en-GB;compatible_sous_spf;Non;Evening use only;no;glossaire;1.00;auto;Entrée du glossaire v1 (uk, compatible_sous_spf).
+lrp_retinol_b3_serum;uk;en-GB;actif_principal;Rétinol;Retinol;retinol;glossaire;1.00;auto;Entrée du glossaire v2 (uk, actif_principal).
+lrp_retinol_b3_serum;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_parfum).
+lrp_retinol_b3_serum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_alcool).
+lrp_retinol_b3_serum;uk;en-GB;compatible_sous_spf;Non;Evening use only;no;glossaire;1.00;auto;Entrée du glossaire v2 (uk, compatible_sous_spf).
 lrp_retinol_b3_serum;uk;en-GB;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_retinol_b3_serum;uk;en-GB;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_retinol_b3_serum;uk;en-GB;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -129,11 +129,11 @@ lrp_retinol_b3_serum;uk;en-GB;prix_public;;48 GBP;;source_locale;1.00;auto;Prix 
 lrp_retinol_b3_serum;uk;en-GB;contenance_locale;;30ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 vichy_mineral89_serum;uk;en-GB;types_de_peau;Tous types de peau;All skin types;all_skin_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_mineral89_serum;uk;en-GB;preoccupation_principale;Hydratation;Hydration;hydration;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-vichy_mineral89_serum;uk;en-GB;texture;Gel;Gel;gel;glossaire;1.00;auto;Entrée du glossaire v1 (uk, texture).
-vichy_mineral89_serum;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;agent;0.40;revue marche;"Agent : accord 2/3, sans citation ; confiance 0,40 sous le seuil 0,90."
+vichy_mineral89_serum;uk;en-GB;texture;Gel;Gel;gel;glossaire;1.00;auto;Entrée du glossaire v2 (uk, texture).
+vichy_mineral89_serum;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;glossaire;1.00;auto;Entrée du glossaire v2 (uk, moment_application).
 vichy_mineral89_serum;uk;en-GB;actif_principal;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-vichy_mineral89_serum;uk;en-GB;sans_parfum;Oui;Fragrance-free;fragrance_free;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_parfum).
-vichy_mineral89_serum;uk;en-GB;sans_alcool;Oui;Alcohol-free;alcohol_free;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_alcool).
+vichy_mineral89_serum;uk;en-GB;sans_parfum;Oui;Fragrance-free;fragrance_free;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_parfum).
+vichy_mineral89_serum;uk;en-GB;sans_alcool;Oui;Alcohol-free;alcohol_free;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_alcool).
 vichy_mineral89_serum;uk;en-GB;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_mineral89_serum;uk;en-GB;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_mineral89_serum;uk;en-GB;contenance;50;50 ml;;regle;1.00;auto;Règle R-UNITE-ML.
@@ -145,11 +145,11 @@ vichy_mineral89_serum;uk;en-GB;prix_public;;;;aucune;;revue marche;Prix absent d
 vichy_mineral89_serum;uk;en-GB;contenance_locale;;50 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 vichy_mineral89_serum_recharge;uk;en-GB;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_mineral89_serum_recharge;uk;en-GB;preoccupation_principale;Hydratation;Hydration;hydration;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-vichy_mineral89_serum_recharge;uk;en-GB;texture;Gel;Gel;gel;glossaire;1.00;auto;Entrée du glossaire v1 (uk, texture).
-vichy_mineral89_serum_recharge;uk;en-GB;moment_application;Matin et soir;;;agent;;revue marche;L'agent s'abstient (3/3 tirages) : aucune entrée de la pick list n'est justifiée.
+vichy_mineral89_serum_recharge;uk;en-GB;texture;Gel;Gel;gel;glossaire;1.00;auto;Entrée du glossaire v2 (uk, texture).
+vichy_mineral89_serum_recharge;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;glossaire;1.00;auto;Entrée du glossaire v2 (uk, moment_application).
 vichy_mineral89_serum_recharge;uk;en-GB;actif_principal;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-vichy_mineral89_serum_recharge;uk;en-GB;sans_parfum;Oui;Fragrance-free;fragrance_free;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_parfum).
-vichy_mineral89_serum_recharge;uk;en-GB;sans_alcool;Oui;Alcohol-free;alcohol_free;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_alcool).
+vichy_mineral89_serum_recharge;uk;en-GB;sans_parfum;Oui;Fragrance-free;fragrance_free;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_parfum).
+vichy_mineral89_serum_recharge;uk;en-GB;sans_alcool;Oui;Alcohol-free;alcohol_free;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_alcool).
 vichy_mineral89_serum_recharge;uk;en-GB;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_mineral89_serum_recharge;uk;en-GB;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_mineral89_serum_recharge;uk;en-GB;contenance;50;50 ml;;regle;1.00;auto;Règle R-UNITE-ML.
@@ -162,12 +162,12 @@ vichy_mineral89_serum_recharge;uk;en-GB;contenance_locale;;50 ML;;source_locale;
 vichy_liftactiv_b3_serum;uk;en-GB;types_de_peau;Tous types de peau;All skin types;all_skin_types;agent;0.60;revue marche;"Agent : accord 3/3, sans citation ; confiance 0,60 sous le seuil 0,90."
 vichy_liftactiv_b3_serum;uk;en-GB;preoccupation_principale;Taches;Dark spots;dark_spots;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_liftactiv_b3_serum;uk;en-GB;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-vichy_liftactiv_b3_serum;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;agent;0.60;revue marche;"Agent : accord 3/3, sans citation ; confiance 0,60 sous le seuil 0,90."
-vichy_liftactiv_b3_serum;uk;en-GB;actif_principal;Niacinamide;Niacinamide;niacinamide;glossaire;1.00;auto;Entrée du glossaire v1 (uk, actif_principal).
+vichy_liftactiv_b3_serum;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;glossaire;1.00;auto;Entrée du glossaire v2 (uk, moment_application).
+vichy_liftactiv_b3_serum;uk;en-GB;actif_principal;Niacinamide;Niacinamide;niacinamide;glossaire;1.00;auto;Entrée du glossaire v2 (uk, actif_principal).
 vichy_liftactiv_b3_serum;uk;en-GB;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. INCI du marché : PARFUM ou FRAGRANCE présent. La formule de ce marché diffère de la valeur globale « Oui ».
 vichy_liftactiv_b3_serum;uk;en-GB;sans_alcool;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. INCI du marché : ALCOHOL DENAT. ou ETHANOL présent. La formule de ce marché diffère de la valeur globale « Oui ».
 vichy_liftactiv_b3_serum;uk;en-GB;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
-vichy_liftactiv_b3_serum;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v1 (uk, peau_sensible).
+vichy_liftactiv_b3_serum;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v2 (uk, peau_sensible).
 vichy_liftactiv_b3_serum;uk;en-GB;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 vichy_liftactiv_b3_serum;uk;en-GB;hypoallergenique;Oui;Hypoallergenic;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
 vichy_liftactiv_b3_serum;uk;en-GB;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -181,8 +181,8 @@ vichy_normaderm_serum;uk;en-GB;texture;;;;aucune;;bloque global;Bloqué par la v
 vichy_normaderm_serum;uk;en-GB;moment_application;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_normaderm_serum;uk;en-GB;actif_principal;Acide salicylique;Salicylic acid;salicylic_acid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_normaderm_serum;uk;en-GB;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
-vichy_normaderm_serum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_alcool).
-vichy_normaderm_serum;uk;en-GB;compatible_sous_spf;Oui;Suitable under SPF;yes;glossaire;1.00;auto;Entrée du glossaire v1 (uk, compatible_sous_spf).
+vichy_normaderm_serum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_alcool).
+vichy_normaderm_serum;uk;en-GB;compatible_sous_spf;Oui;Suitable under SPF;yes;glossaire;1.00;auto;Entrée du glossaire v2 (uk, compatible_sous_spf).
 vichy_normaderm_serum;uk;en-GB;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_normaderm_serum;uk;en-GB;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 vichy_normaderm_serum;uk;en-GB;hypoallergenique;Oui;Hypoallergenic;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
@@ -193,11 +193,11 @@ vichy_normaderm_serum;uk;en-GB;prix_public;;;;aucune;;revue marche;Prix absent d
 vichy_normaderm_serum;uk;en-GB;contenance_locale;;30 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 vichy_liftactiv_ha_filler;uk;en-GB;types_de_peau;Tous types de peau;All skin types;all_skin_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_liftactiv_ha_filler;uk;en-GB;preoccupation_principale;Signes de l'âge;Ageing signs;ageing_signs;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-vichy_liftactiv_ha_filler;uk;en-GB;texture;Fluide;Lightweight fluid;lightweight_fluid;agent;0.60;revue marche;"Agent : accord 3/3, sans citation ; confiance 0,60 sous le seuil 0,90."
-vichy_liftactiv_ha_filler;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_ha_filler;uk;en-GB;texture;Fluide;Lightweight fluid;lightweight_fluid;glossaire;1.00;auto;Entrée du glossaire v2 (uk, texture).
+vichy_liftactiv_ha_filler;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;glossaire;1.00;auto;Entrée du glossaire v2 (uk, moment_application).
 vichy_liftactiv_ha_filler;uk;en-GB;actif_principal;Acide hyaluronique;Hyaluronic acid;hyaluronic_acid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-vichy_liftactiv_ha_filler;uk;en-GB;sans_parfum;Oui;Fragrance-free;fragrance_free;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_parfum).
-vichy_liftactiv_ha_filler;uk;en-GB;sans_alcool;Oui;Alcohol-free;alcohol_free;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_alcool).
+vichy_liftactiv_ha_filler;uk;en-GB;sans_parfum;Oui;Fragrance-free;fragrance_free;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_parfum).
+vichy_liftactiv_ha_filler;uk;en-GB;sans_alcool;Oui;Alcohol-free;alcohol_free;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_alcool).
 vichy_liftactiv_ha_filler;uk;en-GB;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_liftactiv_ha_filler;uk;en-GB;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_liftactiv_ha_filler;uk;en-GB;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
@@ -209,13 +209,13 @@ vichy_liftactiv_ha_filler;uk;en-GB;prix_public;;;;aucune;;revue marche;Prix abse
 vichy_liftactiv_ha_filler;uk;en-GB;contenance_locale;;30 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 vichy_liftactiv_vitc;uk;en-GB;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_liftactiv_vitc;uk;en-GB;preoccupation_principale;Éclat;Dullness;dullness;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-vichy_liftactiv_vitc;uk;en-GB;texture;Fluide;Lightweight fluid;lightweight_fluid;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-vichy_liftactiv_vitc;uk;en-GB;moment_application;Matin;Morning;morning;agent;0.40;revue marche;"Agent : accord 2/3, sans citation ; confiance 0,40 sous le seuil 0,90."
+vichy_liftactiv_vitc;uk;en-GB;texture;Fluide;Lightweight fluid;lightweight_fluid;glossaire;1.00;auto;Entrée du glossaire v2 (uk, texture).
+vichy_liftactiv_vitc;uk;en-GB;moment_application;Matin;Morning;morning;glossaire;1.00;auto;Entrée du glossaire v2 (uk, moment_application).
 vichy_liftactiv_vitc;uk;en-GB;actif_principal;Vitamine C;Vitamin C;vitamin_c;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_liftactiv_vitc;uk;en-GB;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_liftactiv_vitc;uk;en-GB;sans_alcool;Non;;;aucune;;bloque global;Bloqué par la valeur globale. INCI du marché : ALCOHOL DENAT. ou ETHANOL absent. La formule de ce marché diffère de la valeur globale « Non ».
-vichy_liftactiv_vitc;uk;en-GB;compatible_sous_spf;Oui;Suitable under SPF;yes;glossaire;1.00;auto;Entrée du glossaire v1 (uk, compatible_sous_spf).
-vichy_liftactiv_vitc;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v1 (uk, peau_sensible).
+vichy_liftactiv_vitc;uk;en-GB;compatible_sous_spf;Oui;Suitable under SPF;yes;glossaire;1.00;auto;Entrée du glossaire v2 (uk, compatible_sous_spf).
+vichy_liftactiv_vitc;uk;en-GB;peau_sensible;Oui;Suitable for sensitive skin;yes;glossaire;1.00;auto;Entrée du glossaire v2 (uk, peau_sensible).
 vichy_liftactiv_vitc;uk;en-GB;contenance;20;20 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 vichy_liftactiv_vitc;uk;en-GB;hypoallergenique;Oui;Hypoallergenic;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
 vichy_liftactiv_vitc;uk;en-GB;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -242,11 +242,11 @@ lrp_hyalu_b5_creme_spf30;uk;en-GB;contenance_locale;;;;aucune;;absent;Produit in
 vichy_neovadiol_meno5_biserum;uk;en-GB;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_neovadiol_meno5_biserum;uk;en-GB;preoccupation_principale;Signes de l'âge;Ageing signs;ageing_signs;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_neovadiol_meno5_biserum;uk;en-GB;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-vichy_neovadiol_meno5_biserum;uk;en-GB;moment_application;Matin et soir;;;agent;;revue marche;L'agent s'abstient (2/3 tirages) : aucune entrée de la pick list n'est justifiée.
+vichy_neovadiol_meno5_biserum;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;glossaire;1.00;auto;Entrée du glossaire v2 (uk, moment_application).
 vichy_neovadiol_meno5_biserum;uk;en-GB;actif_principal;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-vichy_neovadiol_meno5_biserum;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_parfum).
-vichy_neovadiol_meno5_biserum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_alcool).
-vichy_neovadiol_meno5_biserum;uk;en-GB;compatible_sous_spf;Oui;Suitable under SPF;yes;glossaire;1.00;auto;Entrée du glossaire v1 (uk, compatible_sous_spf).
+vichy_neovadiol_meno5_biserum;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_parfum).
+vichy_neovadiol_meno5_biserum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_alcool).
+vichy_neovadiol_meno5_biserum;uk;en-GB;compatible_sous_spf;Oui;Suitable under SPF;yes;glossaire;1.00;auto;Entrée du glossaire v2 (uk, compatible_sous_spf).
 vichy_neovadiol_meno5_biserum;uk;en-GB;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_neovadiol_meno5_biserum;uk;en-GB;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 vichy_neovadiol_meno5_biserum;uk;en-GB;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -258,10 +258,10 @@ vichy_neovadiol_meno5_biserum;uk;en-GB;contenance_locale;;30 ML;;source_locale;1
 vichy_liftactiv_collagen16_serum;uk;en-GB;types_de_peau;Tous types de peau;All skin types;all_skin_types;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_liftactiv_collagen16_serum;uk;en-GB;preoccupation_principale;Signes de l'âge;Ageing signs;ageing_signs;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_liftactiv_collagen16_serum;uk;en-GB;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-vichy_liftactiv_collagen16_serum;uk;en-GB;moment_application;Matin et soir;;;agent;;revue marche;L'agent s'abstient (2/3 tirages) : aucune entrée de la pick list n'est justifiée.
+vichy_liftactiv_collagen16_serum;uk;en-GB;moment_application;Matin et soir;Morning and evening;morning_and_evening;glossaire;1.00;auto;Entrée du glossaire v2 (uk, moment_application).
 vichy_liftactiv_collagen16_serum;uk;en-GB;actif_principal;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-vichy_liftactiv_collagen16_serum;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_parfum).
-vichy_liftactiv_collagen16_serum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (uk, sans_alcool).
+vichy_liftactiv_collagen16_serum;uk;en-GB;sans_parfum;Non;Contains fragrance;fragranced;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_parfum).
+vichy_liftactiv_collagen16_serum;uk;en-GB;sans_alcool;Non;Contains alcohol;contains_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (uk, sans_alcool).
 vichy_liftactiv_collagen16_serum;uk;en-GB;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_liftactiv_collagen16_serum;uk;en-GB;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_liftactiv_collagen16_serum;uk;en-GB;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.

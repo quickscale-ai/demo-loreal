@@ -1,13 +1,13 @@
 ﻿sku;marche;locale;attribut;valeur_globale;valeur_marche;code_pick_list;methode;confiance;statut;motif
-lrp_hyalu_b5_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;glossaire;1.00;auto;Entrée du glossaire v2 (es, types_de_peau).
 lrp_hyalu_b5_serum;es;es-ES;preoccupation_principale;Signes de l'âge;Signos de envejecimiento;signos_de_envejecimiento;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_hyalu_b5_serum;es;es-ES;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 lrp_hyalu_b5_serum;es;es-ES;moment_application;Matin et soir;Mañana y noche;manana_y_noche;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_hyalu_b5_serum;es;es-ES;actif_principal;Acide hyaluronique;Ácido hialurónico;acido_hialuronico;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_hyalu_b5_serum;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_parfum).
-lrp_hyalu_b5_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_alcool).
+lrp_hyalu_b5_serum;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_parfum).
+lrp_hyalu_b5_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_alcool).
 lrp_hyalu_b5_serum;es;es-ES;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
-lrp_hyalu_b5_serum;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v1 (es, peau_sensible).
+lrp_hyalu_b5_serum;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v2 (es, peau_sensible).
 lrp_hyalu_b5_serum;es;es-ES;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_hyalu_b5_serum;es;es-ES;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_serum;es;es-ES;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -15,15 +15,15 @@ lrp_hyalu_b5_serum;es;es-ES;nom_local;;HYALU B5 SÉRUM ANTIARRUGAS DE ÁCIDO HIA
 lrp_hyalu_b5_serum;es;es-ES;accroche;;Sérum antiarrugas rellenador. Rellena la piel y corrige las arrugas. Ayuda a mejorar la firmeza, volumen y elasticidad de la piel. 27X más ácido hialurónico en la piel.* Repara y rellena en 1 hora.** Corrige visiblemente las arrugas en 1 semana.*** * Mediciones de ácido hialurónico en el estrato córneo, 24 sujetos, 7 días. ** Test instrumental, 24 sujetos. Estudio clínico, 40 sujetos. *** Estudio clínico, 62 sujetos.;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
 lrp_hyalu_b5_serum;es;es-ES;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 lrp_hyalu_b5_serum;es;es-ES;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
-lrp_hyalu_b5_creme;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_creme;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;glossaire;1.00;auto;Entrée du glossaire v2 (es, types_de_peau).
 lrp_hyalu_b5_creme;es;es-ES;preoccupation_principale;Signes de l'âge;Signos de envejecimiento;signos_de_envejecimiento;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_hyalu_b5_creme;es;es-ES;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 lrp_hyalu_b5_creme;es;es-ES;moment_application;Matin et soir;Mañana y noche;manana_y_noche;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_hyalu_b5_creme;es;es-ES;actif_principal;Acide hyaluronique;Ácido hialurónico;acido_hialuronico;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_hyalu_b5_creme;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_parfum).
-lrp_hyalu_b5_creme;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_alcool).
+lrp_hyalu_b5_creme;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_parfum).
+lrp_hyalu_b5_creme;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_alcool).
 lrp_hyalu_b5_creme;es;es-ES;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-lrp_hyalu_b5_creme;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v1 (es, peau_sensible).
+lrp_hyalu_b5_creme;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v2 (es, peau_sensible).
 lrp_hyalu_b5_creme;es;es-ES;contenance;50;50 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_hyalu_b5_creme;es;es-ES;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_creme;es;es-ES;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -36,10 +36,10 @@ lrp_hyalu_b5_serum_yeux;es;es-ES;preoccupation_principale;Contour des yeux;;;age
 lrp_hyalu_b5_serum_yeux;es;es-ES;texture;Gel;;;agent;;revue marche;L'agent s'abstient (3/3 tirages) : aucune entrée de la pick list n'est justifiée.
 lrp_hyalu_b5_serum_yeux;es;es-ES;moment_application;Matin et soir;Mañana y noche;manana_y_noche;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_hyalu_b5_serum_yeux;es;es-ES;actif_principal;Acide hyaluronique;Ácido hialurónico;acido_hialuronico;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_hyalu_b5_serum_yeux;es;es-ES;sans_parfum;Oui;Sin perfume;sin_perfume;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_parfum).
+lrp_hyalu_b5_serum_yeux;es;es-ES;sans_parfum;Oui;Sin perfume;sin_perfume;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_parfum).
 lrp_hyalu_b5_serum_yeux;es;es-ES;sans_alcool;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_hyalu_b5_serum_yeux;es;es-ES;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-lrp_hyalu_b5_serum_yeux;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v1 (es, peau_sensible).
+lrp_hyalu_b5_serum_yeux;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v2 (es, peau_sensible).
 lrp_hyalu_b5_serum_yeux;es;es-ES;contenance;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 lrp_hyalu_b5_serum_yeux;es;es-ES;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_serum_yeux;es;es-ES;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -47,15 +47,15 @@ lrp_hyalu_b5_serum_yeux;es;es-ES;nom_local;;HYALU B5 SÉRUM DE OJOS;;source_loca
 lrp_hyalu_b5_serum_yeux;es;es-ES;accroche;;Sérum dermatológico para ojos. Corrige y rellena ojeras y arrugas en 2 semanas*. Con Ácido Hialurónico, Vitamina B5 y Complejo dermatológico intensivo para ojeras.;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
 lrp_hyalu_b5_serum_yeux;es;es-ES;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 lrp_hyalu_b5_serum_yeux;es;es-ES;contenance_locale;;15 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
-lrp_cicaplast_b5_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_cicaplast_b5_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;glossaire;1.00;auto;Entrée du glossaire v2 (es, types_de_peau).
 lrp_cicaplast_b5_serum;es;es-ES;preoccupation_principale;Hydratation;Hidratación;hidratacion;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_cicaplast_b5_serum;es;es-ES;texture;Fluide;;;agent;;revue marche;L'agent s'abstient (3/3 tirages) : aucune entrée de la pick list n'est justifiée.
+lrp_cicaplast_b5_serum;es;es-ES;texture;Fluide;Textura líquida ligera;liquida_ligera;glossaire;1.00;auto;Entrée du glossaire v2 (es, texture).
 lrp_cicaplast_b5_serum;es;es-ES;moment_application;Matin et soir;Mañana y noche;manana_y_noche;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_cicaplast_b5_serum;es;es-ES;actif_principal;Panthénol;Vitamina B5;vitamina_b5;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_cicaplast_b5_serum;es;es-ES;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
-lrp_cicaplast_b5_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_alcool).
+lrp_cicaplast_b5_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_alcool).
 lrp_cicaplast_b5_serum;es;es-ES;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
-lrp_cicaplast_b5_serum;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v1 (es, peau_sensible).
+lrp_cicaplast_b5_serum;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v2 (es, peau_sensible).
 lrp_cicaplast_b5_serum;es;es-ES;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_cicaplast_b5_serum;es;es-ES;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_cicaplast_b5_serum;es;es-ES;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -63,12 +63,12 @@ lrp_cicaplast_b5_serum;es;es-ES;nom_local;;CICAPLAST B5 SÉRUM;;source_locale;1.
 lrp_cicaplast_b5_serum;es;es-ES;accroche;;Ultrarreparador. Ultrahidratante. Sérum protector diário.;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
 lrp_cicaplast_b5_serum;es;es-ES;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 lrp_cicaplast_b5_serum;es;es-ES;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
-lrp_mela_b3_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_mela_b3_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;glossaire;1.00;auto;Entrée du glossaire v2 (es, types_de_peau).
 lrp_mela_b3_serum;es;es-ES;preoccupation_principale;Taches;Hiperpigmentación;hiperpigmentacion;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_mela_b3_serum;es;es-ES;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 lrp_mela_b3_serum;es;es-ES;moment_application;Matin et soir;Mañana y/o noche;manana_o_noche;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_mela_b3_serum;es;es-ES;actif_principal;Niacinamide;Niacinamida;niacinamida;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_mela_b3_serum;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_parfum).
+lrp_mela_b3_serum;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_parfum).
 lrp_mela_b3_serum;es;es-ES;sans_alcool;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_mela_b3_serum;es;es-ES;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_mela_b3_serum;es;es-ES;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
@@ -79,15 +79,15 @@ lrp_mela_b3_serum;es;es-ES;nom_local;;MELA B3 SÉRUM ANTIMANCHAS FACIAL;;source_
 lrp_mela_b3_serum;es;es-ES;accroche;;Sérum antiedad intensivo antimanchas, anti-reaparición.;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
 lrp_mela_b3_serum;es;es-ES;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 lrp_mela_b3_serum;es;es-ES;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
-lrp_pure_vitamin_c12_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_pure_vitamin_c12_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;glossaire;1.00;auto;Entrée du glossaire v2 (es, types_de_peau).
 lrp_pure_vitamin_c12_serum;es;es-ES;preoccupation_principale;Éclat;;;agent;;revue marche;L'agent s'abstient (3/3 tirages) : aucune entrée de la pick list n'est justifiée.
 lrp_pure_vitamin_c12_serum;es;es-ES;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-lrp_pure_vitamin_c12_serum;es;es-ES;moment_application;Matin ou soir;Mañana;manana;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_pure_vitamin_c12_serum;es;es-ES;moment_application;Matin ou soir;Mañana;manana;agent;0.80;revue marche;"Agent : accord 2/3, citation vérifiée ; confiance 0,80 sous le seuil 0,90."
 lrp_pure_vitamin_c12_serum;es;es-ES;actif_principal;Vitamine C;Vitamina C;vitamina_c;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_pure_vitamin_c12_serum;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_parfum).
-lrp_pure_vitamin_c12_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_alcool).
+lrp_pure_vitamin_c12_serum;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_parfum).
+lrp_pure_vitamin_c12_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_alcool).
 lrp_pure_vitamin_c12_serum;es;es-ES;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-lrp_pure_vitamin_c12_serum;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v1 (es, peau_sensible).
+lrp_pure_vitamin_c12_serum;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v2 (es, peau_sensible).
 lrp_pure_vitamin_c12_serum;es;es-ES;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_pure_vitamin_c12_serum;es;es-ES;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_pure_vitamin_c12_serum;es;es-ES;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -95,14 +95,14 @@ lrp_pure_vitamin_c12_serum;es;es-ES;nom_local;;PURE VITAMIN C12 SÉRUM ANTIARRUG
 lrp_pure_vitamin_c12_serum;es;es-ES;accroche;;Sérum con 12% de Vitamina C pura antiarrugas, antioxidante e iluminador.;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
 lrp_pure_vitamin_c12_serum;es;es-ES;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 lrp_pure_vitamin_c12_serum;es;es-ES;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
-lrp_effaclar_serum;es;es-ES;types_de_peau;Grasse;Piel con imperfecciones;piel_con_imperfecciones;agent;0.80;revue marche;"Agent : accord 2/3, citation vérifiée ; confiance 0,80 sous le seuil 0,90."
+lrp_effaclar_serum;es;es-ES;types_de_peau;Grasse;Piel con imperfecciones;piel_con_imperfecciones;glossaire;1.00;auto;Entrée du glossaire v2 (es, types_de_peau).
 lrp_effaclar_serum;es;es-ES;preoccupation_principale;Imperfections;Acné;acne;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_effaclar_serum;es;es-ES;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 lrp_effaclar_serum;es;es-ES;moment_application;Soir;Noche;noche;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_effaclar_serum;es;es-ES;actif_principal;Acide salicylique;Ácido salicílico;acido_salicilico;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_effaclar_serum;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_parfum).
-lrp_effaclar_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_alcool).
-lrp_effaclar_serum;es;es-ES;compatible_sous_spf;Non;Solo por la noche;no;glossaire;1.00;auto;Entrée du glossaire v1 (es, compatible_sous_spf).
+lrp_effaclar_serum;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_parfum).
+lrp_effaclar_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_alcool).
+lrp_effaclar_serum;es;es-ES;compatible_sous_spf;Non;Solo por la noche;no;glossaire;1.00;auto;Entrée du glossaire v2 (es, compatible_sous_spf).
 lrp_effaclar_serum;es;es-ES;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 lrp_effaclar_serum;es;es-ES;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_effaclar_serum;es;es-ES;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -111,14 +111,14 @@ lrp_effaclar_serum;es;es-ES;nom_local;;EFFACLAR SÉRUM PEELING DIARIO CON ÁCIDO
 lrp_effaclar_serum;es;es-ES;accroche;;Anti-granos. Anti-marcas. Peeling diario.;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
 lrp_effaclar_serum;es;es-ES;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 lrp_effaclar_serum;es;es-ES;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
-lrp_retinol_b3_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;agent;0.60;revue marche;"Agent : accord 3/3, sans citation ; confiance 0,60 sous le seuil 0,90."
+lrp_retinol_b3_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;glossaire;1.00;auto;Entrée du glossaire v2 (es, types_de_peau).
 lrp_retinol_b3_serum;es;es-ES;preoccupation_principale;Signes de l'âge;Antiedad;antiedad;agent;0.80;revue marche;"Agent : accord 2/3, citation vérifiée ; confiance 0,80 sous le seuil 0,90."
-lrp_retinol_b3_serum;es;es-ES;texture;Fluide;Textura líquida ligera;liquida_ligera;agent;0.60;revue marche;"Agent : accord 3/3, sans citation ; confiance 0,60 sous le seuil 0,90."
+lrp_retinol_b3_serum;es;es-ES;texture;Fluide;Textura líquida ligera;liquida_ligera;glossaire;1.00;auto;Entrée du glossaire v2 (es, texture).
 lrp_retinol_b3_serum;es;es-ES;moment_application;Soir;Noche;noche;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_retinol_b3_serum;es;es-ES;actif_principal;Rétinol;Retinol;retinol;glossaire;1.00;auto;Entrée du glossaire v1 (es, actif_principal).
-lrp_retinol_b3_serum;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_parfum).
-lrp_retinol_b3_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_alcool).
-lrp_retinol_b3_serum;es;es-ES;compatible_sous_spf;Non;Solo por la noche;no;glossaire;1.00;auto;Entrée du glossaire v1 (es, compatible_sous_spf).
+lrp_retinol_b3_serum;es;es-ES;actif_principal;Rétinol;Retinol;retinol;glossaire;1.00;auto;Entrée du glossaire v2 (es, actif_principal).
+lrp_retinol_b3_serum;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_parfum).
+lrp_retinol_b3_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_alcool).
+lrp_retinol_b3_serum;es;es-ES;compatible_sous_spf;Non;Solo por la noche;no;glossaire;1.00;auto;Entrée du glossaire v2 (es, compatible_sous_spf).
 lrp_retinol_b3_serum;es;es-ES;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_retinol_b3_serum;es;es-ES;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_retinol_b3_serum;es;es-ES;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -127,13 +127,13 @@ lrp_retinol_b3_serum;es;es-ES;nom_local;;RETINOL B3 SÉRUM;;source_locale;1.00;a
 lrp_retinol_b3_serum;es;es-ES;accroche;;Sérum dermatológico renovador y rejuvenecedor.;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
 lrp_retinol_b3_serum;es;es-ES;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 lrp_retinol_b3_serum;es;es-ES;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
-vichy_mineral89_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_mineral89_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;glossaire;1.00;auto;Entrée du glossaire v2 (es, types_de_peau).
 vichy_mineral89_serum;es;es-ES;preoccupation_principale;Hydratation;Hidratación;hidratacion;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_mineral89_serum;es;es-ES;texture;Gel;Textura ligera, fresca y acuosa;ligera_fresca_acuosa;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_mineral89_serum;es;es-ES;moment_application;Matin et soir;Mañana y noche;manana_y_noche;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_mineral89_serum;es;es-ES;actif_principal;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-vichy_mineral89_serum;es;es-ES;sans_parfum;Oui;Sin perfume;sin_perfume;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_parfum).
-vichy_mineral89_serum;es;es-ES;sans_alcool;Oui;Sin alcohol;sin_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_alcool).
+vichy_mineral89_serum;es;es-ES;sans_parfum;Oui;Sin perfume;sin_perfume;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_parfum).
+vichy_mineral89_serum;es;es-ES;sans_alcool;Oui;Sin alcohol;sin_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_alcool).
 vichy_mineral89_serum;es;es-ES;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_mineral89_serum;es;es-ES;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_mineral89_serum;es;es-ES;contenance;50;50 ml;;regle;1.00;auto;Règle R-UNITE-ML.
@@ -159,15 +159,15 @@ vichy_mineral89_serum_recharge;es;es-ES;nom_local;;;;aucune;;absent;Produit intr
 vichy_mineral89_serum_recharge;es;es-ES;accroche;;;;aucune;;absent;Produit introuvable sur le site du marché.
 vichy_mineral89_serum_recharge;es;es-ES;prix_public;;;;aucune;;absent;Produit introuvable sur le site du marché.
 vichy_mineral89_serum_recharge;es;es-ES;contenance_locale;;;;aucune;;absent;Produit introuvable sur le site du marché.
-vichy_liftactiv_b3_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_b3_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;glossaire;1.00;auto;Entrée du glossaire v2 (es, types_de_peau).
 vichy_liftactiv_b3_serum;es;es-ES;preoccupation_principale;Taches;Hiperpigmentación;hiperpigmentacion;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_liftactiv_b3_serum;es;es-ES;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_liftactiv_b3_serum;es;es-ES;moment_application;Matin et soir;Mañana y noche;manana_y_noche;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_liftactiv_b3_serum;es;es-ES;actif_principal;Niacinamide;Niacinamida;niacinamida;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-vichy_liftactiv_b3_serum;es;es-ES;sans_parfum;Oui;Sin perfume;sin_perfume;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_parfum).
-vichy_liftactiv_b3_serum;es;es-ES;sans_alcool;Oui;Sin alcohol;sin_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_alcool).
+vichy_liftactiv_b3_serum;es;es-ES;sans_parfum;Oui;Sin perfume;sin_perfume;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_parfum).
+vichy_liftactiv_b3_serum;es;es-ES;sans_alcool;Oui;Sin alcohol;sin_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_alcool).
 vichy_liftactiv_b3_serum;es;es-ES;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
-vichy_liftactiv_b3_serum;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v1 (es, peau_sensible).
+vichy_liftactiv_b3_serum;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v2 (es, peau_sensible).
 vichy_liftactiv_b3_serum;es;es-ES;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 vichy_liftactiv_b3_serum;es;es-ES;hypoallergenique;Oui;Hipoalergénico;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
 vichy_liftactiv_b3_serum;es;es-ES;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -181,8 +181,8 @@ vichy_normaderm_serum;es;es-ES;texture;;;;aucune;;bloque global;Bloqué par la v
 vichy_normaderm_serum;es;es-ES;moment_application;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_normaderm_serum;es;es-ES;actif_principal;Acide salicylique;Ácido salicílico;acido_salicilico;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_normaderm_serum;es;es-ES;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
-vichy_normaderm_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_alcool).
-vichy_normaderm_serum;es;es-ES;compatible_sous_spf;Oui;Aplicar un producto con SPF justo después;si;glossaire;1.00;auto;Entrée du glossaire v1 (es, compatible_sous_spf).
+vichy_normaderm_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_alcool).
+vichy_normaderm_serum;es;es-ES;compatible_sous_spf;Oui;Aplicar un producto con SPF justo después;si;glossaire;1.00;auto;Entrée du glossaire v2 (es, compatible_sous_spf).
 vichy_normaderm_serum;es;es-ES;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_normaderm_serum;es;es-ES;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 vichy_normaderm_serum;es;es-ES;hypoallergenique;Oui;Hipoalergénico;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
@@ -191,13 +191,13 @@ vichy_normaderm_serum;es;es-ES;nom_local;;NORMADERM Sérum Antimperfecciones Pro
 vichy_normaderm_serum;es;es-ES;accroche;;Corrige imperfecciones inducidas por acne hormonal.;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
 vichy_normaderm_serum;es;es-ES;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 vichy_normaderm_serum;es;es-ES;contenance_locale;;30 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
-vichy_liftactiv_ha_filler;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-vichy_liftactiv_ha_filler;es;es-ES;preoccupation_principale;Signes de l'âge;Signos de envejecimiento;signos_de_envejecimiento;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-vichy_liftactiv_ha_filler;es;es-ES;texture;Fluide;Textura líquida ligera;liquida_ligera;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+vichy_liftactiv_ha_filler;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;glossaire;1.00;auto;Entrée du glossaire v2 (es, types_de_peau).
+vichy_liftactiv_ha_filler;es;es-ES;preoccupation_principale;Signes de l'âge;Signos de envejecimiento;signos_de_envejecimiento;agent;0.80;revue marche;"Agent : accord 2/3, citation vérifiée ; confiance 0,80 sous le seuil 0,90."
+vichy_liftactiv_ha_filler;es;es-ES;texture;Fluide;Textura líquida ligera;liquida_ligera;glossaire;1.00;auto;Entrée du glossaire v2 (es, texture).
 vichy_liftactiv_ha_filler;es;es-ES;moment_application;Matin et soir;Mañana y noche;manana_y_noche;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_liftactiv_ha_filler;es;es-ES;actif_principal;Acide hyaluronique;Ácido hialurónico;acido_hialuronico;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-vichy_liftactiv_ha_filler;es;es-ES;sans_parfum;Oui;Sin perfume;sin_perfume;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_parfum).
-vichy_liftactiv_ha_filler;es;es-ES;sans_alcool;Oui;Sin alcohol;sin_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_alcool).
+vichy_liftactiv_ha_filler;es;es-ES;sans_parfum;Oui;Sin perfume;sin_perfume;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_parfum).
+vichy_liftactiv_ha_filler;es;es-ES;sans_alcool;Oui;Sin alcohol;sin_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_alcool).
 vichy_liftactiv_ha_filler;es;es-ES;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_liftactiv_ha_filler;es;es-ES;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_liftactiv_ha_filler;es;es-ES;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
@@ -208,14 +208,14 @@ vichy_liftactiv_ha_filler;es;es-ES;accroche;;Restaura la hidratación de la piel
 vichy_liftactiv_ha_filler;es;es-ES;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 vichy_liftactiv_ha_filler;es;es-ES;contenance_locale;;30 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 vichy_liftactiv_vitc;es;es-ES;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-vichy_liftactiv_vitc;es;es-ES;preoccupation_principale;Éclat;Antiedad;antiedad;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-vichy_liftactiv_vitc;es;es-ES;texture;Fluide;Textura líquida ligera;liquida_ligera;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-vichy_liftactiv_vitc;es;es-ES;moment_application;Matin;;;agent;;revue marche;L'agent s'abstient (2/3 tirages) : aucune entrée de la pick list n'est justifiée.
+vichy_liftactiv_vitc;es;es-ES;preoccupation_principale;Éclat;Signos de envejecimiento;signos_de_envejecimiento;agent;0.80;revue marche;"Agent : accord 2/3, citation vérifiée ; confiance 0,80 sous le seuil 0,90."
+vichy_liftactiv_vitc;es;es-ES;texture;Fluide;Textura líquida ligera;liquida_ligera;glossaire;1.00;auto;Entrée du glossaire v2 (es, texture).
+vichy_liftactiv_vitc;es;es-ES;moment_application;Matin;Mañana;manana;glossaire;1.00;auto;Entrée du glossaire v2 (es, moment_application).
 vichy_liftactiv_vitc;es;es-ES;actif_principal;Vitamine C;Vitamina C;vitamina_c;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_liftactiv_vitc;es;es-ES;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_liftactiv_vitc;es;es-ES;sans_alcool;Non;;;aucune;;bloque global;Bloqué par la valeur globale. INCI du marché : ALCOHOL DENAT. ou ETHANOL absent. La formule de ce marché diffère de la valeur globale « Non ».
-vichy_liftactiv_vitc;es;es-ES;compatible_sous_spf;Oui;Aplicar un producto con SPF justo después;si;glossaire;1.00;auto;Entrée du glossaire v1 (es, compatible_sous_spf).
-vichy_liftactiv_vitc;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v1 (es, peau_sensible).
+vichy_liftactiv_vitc;es;es-ES;compatible_sous_spf;Oui;Aplicar un producto con SPF justo después;si;glossaire;1.00;auto;Entrée du glossaire v2 (es, compatible_sous_spf).
+vichy_liftactiv_vitc;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v2 (es, peau_sensible).
 vichy_liftactiv_vitc;es;es-ES;contenance;20;20 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 vichy_liftactiv_vitc;es;es-ES;hypoallergenique;Oui;Hipoalergénico;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
 vichy_liftactiv_vitc;es;es-ES;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -223,15 +223,15 @@ vichy_liftactiv_vitc;es;es-ES;nom_local;;LIFTACTIV SÉRUM ILUMINADOR 16% VITAMIN
 vichy_liftactiv_vitc;es;es-ES;accroche;;Combate los primeros signos de la edad provocados por los agresores externos cotidianos.;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
 vichy_liftactiv_vitc;es;es-ES;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 vichy_liftactiv_vitc;es;es-ES;contenance_locale;;20 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
-lrp_hyalu_b5_creme_spf30;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
+lrp_hyalu_b5_creme_spf30;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;glossaire;1.00;auto;Entrée du glossaire v2 (es, types_de_peau).
 lrp_hyalu_b5_creme_spf30;es;es-ES;preoccupation_principale;Signes de l'âge;Signos de envejecimiento;signos_de_envejecimiento;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_hyalu_b5_creme_spf30;es;es-ES;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 lrp_hyalu_b5_creme_spf30;es;es-ES;moment_application;Matin et soir;Mañana y noche;manana_y_noche;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 lrp_hyalu_b5_creme_spf30;es;es-ES;actif_principal;Acide hyaluronique;Ácido hialurónico;acido_hialuronico;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_hyalu_b5_creme_spf30;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_parfum).
-lrp_hyalu_b5_creme_spf30;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_alcool).
+lrp_hyalu_b5_creme_spf30;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_parfum).
+lrp_hyalu_b5_creme_spf30;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_alcool).
 lrp_hyalu_b5_creme_spf30;es;es-ES;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
-lrp_hyalu_b5_creme_spf30;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v1 (es, peau_sensible).
+lrp_hyalu_b5_creme_spf30;es;es-ES;peau_sensible;Oui;Apto para pieles sensibles;si;glossaire;1.00;auto;Entrée du glossaire v2 (es, peau_sensible).
 lrp_hyalu_b5_creme_spf30;es;es-ES;contenance;100;100 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_hyalu_b5_creme_spf30;es;es-ES;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_creme_spf30;es;es-ES;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -244,9 +244,9 @@ vichy_neovadiol_meno5_biserum;es;es-ES;preoccupation_principale;Signes de l'âge
 vichy_neovadiol_meno5_biserum;es;es-ES;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_neovadiol_meno5_biserum;es;es-ES;moment_application;Matin et soir;Mañana y noche;manana_y_noche;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_neovadiol_meno5_biserum;es;es-ES;actif_principal;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-vichy_neovadiol_meno5_biserum;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_parfum).
-vichy_neovadiol_meno5_biserum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_alcool).
-vichy_neovadiol_meno5_biserum;es;es-ES;compatible_sous_spf;Oui;Aplicar un producto con SPF justo después;si;glossaire;1.00;auto;Entrée du glossaire v1 (es, compatible_sous_spf).
+vichy_neovadiol_meno5_biserum;es;es-ES;sans_parfum;Non;Con perfume;con_perfume;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_parfum).
+vichy_neovadiol_meno5_biserum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_alcool).
+vichy_neovadiol_meno5_biserum;es;es-ES;compatible_sous_spf;Oui;Aplicar un producto con SPF justo después;si;glossaire;1.00;auto;Entrée du glossaire v2 (es, compatible_sous_spf).
 vichy_neovadiol_meno5_biserum;es;es-ES;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_neovadiol_meno5_biserum;es;es-ES;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 vichy_neovadiol_meno5_biserum;es;es-ES;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
@@ -255,13 +255,13 @@ vichy_neovadiol_meno5_biserum;es;es-ES;nom_local;;NEOVADIOL MENO 5 BI-SERUM PERI
 vichy_neovadiol_meno5_biserum;es;es-ES;accroche;;Neovadiol Meno 5 Bi-Serum reactiva visiblemente los mecanismos antiedad de la piel durante la menopausia: manchas de la edad, flacidez, densidad, arrugas, opacidad.;;source_locale;1.00;auto;Accroche lue mot pour mot sur la page du marché.
 vichy_neovadiol_meno5_biserum;es;es-ES;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 vichy_neovadiol_meno5_biserum;es;es-ES;contenance_locale;;30 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
-vichy_liftactiv_collagen16_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;agent;0.60;revue marche;"Agent : accord 3/3, sans citation ; confiance 0,60 sous le seuil 0,90."
+vichy_liftactiv_collagen16_serum;es;es-ES;types_de_peau;Tous types de peau;Todo tipo de piel;todo_tipo_de_piel;glossaire;1.00;auto;Entrée du glossaire v2 (es, types_de_peau).
 vichy_liftactiv_collagen16_serum;es;es-ES;preoccupation_principale;Signes de l'âge;Signos de envejecimiento;signos_de_envejecimiento;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_liftactiv_collagen16_serum;es;es-ES;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-vichy_liftactiv_collagen16_serum;es;es-ES;moment_application;Matin et soir;;;agent;;revue marche;L'agent s'abstient (2/3 tirages) : aucune entrée de la pick list n'est justifiée.
+vichy_liftactiv_collagen16_serum;es;es-ES;moment_application;Matin et soir;;;agent;;revue marche;L'agent s'abstient (3/3 tirages) : aucune entrée de la pick list n'est justifiée.
 vichy_liftactiv_collagen16_serum;es;es-ES;actif_principal;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_liftactiv_collagen16_serum;es;es-ES;sans_parfum;Non;;;aucune;;bloque global;Bloqué par la valeur globale. INCI du marché : PARFUM ou FRAGRANCE absent. La formule de ce marché diffère de la valeur globale « Non ».
-vichy_liftactiv_collagen16_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v1 (es, sans_alcool).
+vichy_liftactiv_collagen16_serum;es;es-ES;sans_alcool;Non;Contiene alcohol;con_alcohol;glossaire;1.00;auto;Entrée du glossaire v2 (es, sans_alcool).
 vichy_liftactiv_collagen16_serum;es;es-ES;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_liftactiv_collagen16_serum;es;es-ES;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_liftactiv_collagen16_serum;es;es-ES;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
