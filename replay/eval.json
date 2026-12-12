@@ -621,7 +621,7 @@
     "explanation": "La Génération directe donne la valeur de référence. L'Atelier s'abstient (route : revue rapide)."
    }
   ],
-  "sentence": "Sur 20 fiches publiques annotées (validation humaine en attente), l'Atelier atteint 100,0 % de précision sur les valeurs auto-validées, là où le génération directe plafonne à 99,2 %, sans valeur inventée ni d'un côté ni de l'autre, et 60,0 % des valeurs écrites sans revue.",
+  "sentence": "Sur 20 fiches publiques annotées (validation humaine en attente), l'Agent atteint 100,0 % de précision sur les valeurs auto-validées, là où la génération directe plafonne à 99,2 %, sans valeur inventée ni d'un côté ni de l'autre, et 60,0 % des valeurs écrites sans revue.",
   "stress": [
    {
     "case": "sans_inci",
@@ -1029,7 +1029,7 @@
     {
      "id": "enrichi_auto",
      "label": "Enrichi, publiable sans revue",
-     "description": "Champs publics + valeurs de l'Atelier validées automatiquement."
+     "description": "Champs publics + valeurs de l'Agent validées automatiquement."
     },
     {
      "id": "enrichi_revue",

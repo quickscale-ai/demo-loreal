@@ -30,7 +30,7 @@
    }
   },
   "engine": {
-   "note": "Simulation, hors moteurs réels : même modèle que l'Atelier, sans web ni outils, 1 tirage par condition.",
+   "note": "Simulation, hors moteurs réels : même modèle que l'Agent, sans web ni outils, 1 tirage par condition.",
    "question": "Un consommateur demande : pourquoi choisir ce produit plutôt qu'un autre produit de la même catégorie ? Réponds en 5 points courts.",
    "n_products": 22,
    "conditions": [
@@ -55,7 +55,7 @@
     },
     {
      "id": "B",
-     "label": "+ 16 attributs classiques (Atelier v1.1, valeurs validées automatiquement)",
+     "label": "+ 16 attributs classiques (Agent v1.1, valeurs validées automatiquement)",
      "receives": "A + 16 attributs à cases fermées",
      "role": null,
      "recall": 0.2458,

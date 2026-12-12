@@ -22,7 +22,7 @@
    {
     "id": "enrichi_auto",
     "label": "Enrichi, publiable sans revue",
-    "description": "Champs publics + valeurs de l'Atelier validées automatiquement."
+    "description": "Champs publics + valeurs de l'Agent validées automatiquement."
    },
    {
     "id": "enrichi_revue",
