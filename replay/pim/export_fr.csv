@@ -6,13 +6,13 @@ lrp_hyalu_b5_serum;fr;fr-FR;moment_application;Matin et soir;Matin et soir;matin
 lrp_hyalu_b5_serum;fr;fr-FR;actif_principal;Acide hyaluronique;Acide hyaluronique;acide_hyaluronique;glossaire;1.00;auto;Entrée du glossaire v1 (fr, actif_principal).
 lrp_hyalu_b5_serum;fr;fr-FR;sans_parfum;Non;Parfumé;parfume;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_parfum).
 lrp_hyalu_b5_serum;fr;fr-FR;sans_alcool;Non;Contient de l'alcool;avec_alcool;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_alcool).
-lrp_hyalu_b5_serum;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+lrp_hyalu_b5_serum;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_hyalu_b5_serum;fr;fr-FR;peau_sensible;Oui;Peau sensible;oui;glossaire;1.00;auto;Entrée du glossaire v1 (fr, peau_sensible).
 lrp_hyalu_b5_serum;fr;fr-FR;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_hyalu_b5_serum;fr;fr-FR;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_serum;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_serum;fr;fr-FR;nom_local;;Hyalu B5 Sérum Suractivé;;source_locale;1.00;auto;Nom lu sur la page du marché.
-lrp_hyalu_b5_serum;fr;fr-FR;accroche;;Sérum visage anti-rides, réparateur, repulpant, alliant 4 formes puissantes d’acide hyaluronique pour une pénétration améliorée des couches supérieures à profondes de l'épiderme.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
+lrp_hyalu_b5_serum;fr;fr-FR;accroche;;Sérum visage anti-rides, réparateur, repulpant, alliant 4 formes puissantes d’acide hyaluronique pour une pénétration améliorée des couches supérieures à profondes de l'épiderme.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
 lrp_hyalu_b5_serum;fr;fr-FR;prix_public;;41.1 EUR;;source_locale;1.00;auto;Prix affiché sur la page du marché (41,10 € (137,00 €/100 ml.)).
 lrp_hyalu_b5_serum;fr;fr-FR;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 lrp_hyalu_b5_creme;fr;fr-FR;types_de_peau;Tous types de peau;Tous types de peau;tous_types;glossaire;1.00;auto;Entrée du glossaire v1 (fr, types_de_peau).
@@ -28,7 +28,7 @@ lrp_hyalu_b5_creme;fr;fr-FR;contenance;50;50 ml;;regle;1.00;auto;Règle R-UNITE-
 lrp_hyalu_b5_creme;fr;fr-FR;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_creme;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_creme;fr;fr-FR;nom_local;;Hyalu B5 Crème Suractivée;;source_locale;1.00;auto;Nom lu sur la page du marché.
-lrp_hyalu_b5_creme;fr;fr-FR;accroche;;Crème visage anti-rides, raffermissante, lissante, repulpante, alliant 3 formes complémentaires d’acide hyaluronique, de vitamine B5 et d'ectoïne.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
+lrp_hyalu_b5_creme;fr;fr-FR;accroche;;Crème visage anti-rides, raffermissante, lissante, repulpante, alliant 3 formes complémentaires d’acide hyaluronique, de vitamine B5 et d'ectoïne.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
 lrp_hyalu_b5_creme;fr;fr-FR;prix_public;;38.8 EUR;;source_locale;1.00;auto;Prix affiché sur la page du marché (38,80 € (77,60 €/100 ml.)).
 lrp_hyalu_b5_creme;fr;fr-FR;contenance_locale;;50 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 lrp_hyalu_b5_serum_yeux;fr;fr-FR;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
@@ -37,30 +37,30 @@ lrp_hyalu_b5_serum_yeux;fr;fr-FR;texture;Gel;Gel;gel;glossaire;1.00;auto;Entrée
 lrp_hyalu_b5_serum_yeux;fr;fr-FR;moment_application;Matin et soir;Matin et soir;matin_et_soir;glossaire;1.00;auto;Entrée du glossaire v1 (fr, moment_application).
 lrp_hyalu_b5_serum_yeux;fr;fr-FR;actif_principal;Acide hyaluronique;Acide hyaluronique;acide_hyaluronique;glossaire;1.00;auto;Entrée du glossaire v1 (fr, actif_principal).
 lrp_hyalu_b5_serum_yeux;fr;fr-FR;sans_parfum;Oui;Sans parfum;sans_parfum;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_parfum).
-lrp_hyalu_b5_serum_yeux;fr;fr-FR;sans_alcool;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+lrp_hyalu_b5_serum_yeux;fr;fr-FR;sans_alcool;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_hyalu_b5_serum_yeux;fr;fr-FR;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 lrp_hyalu_b5_serum_yeux;fr;fr-FR;peau_sensible;Oui;Peau sensible;oui;glossaire;1.00;auto;Entrée du glossaire v1 (fr, peau_sensible).
 lrp_hyalu_b5_serum_yeux;fr;fr-FR;contenance;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 lrp_hyalu_b5_serum_yeux;fr;fr-FR;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_serum_yeux;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_serum_yeux;fr;fr-FR;nom_local;;Hyalu B5 Sérum Yeux anti-rides;;source_locale;1.00;auto;Nom lu sur la page du marché.
-lrp_hyalu_b5_serum_yeux;fr;fr-FR;accroche;;Sérum Yeux anti-rides à l’acide hyaluronique;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
+lrp_hyalu_b5_serum_yeux;fr;fr-FR;accroche;;Sérum Yeux anti-rides à l’acide hyaluronique;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
 lrp_hyalu_b5_serum_yeux;fr;fr-FR;prix_public;;34.4 EUR;;source_locale;1.00;auto;Prix affiché sur la page du marché (34,40 €).
-lrp_hyalu_b5_serum_yeux;fr;fr-FR;contenance_locale;;;;aucune;;revue marche;Contenance non affichée sur la page du marché.
+lrp_hyalu_b5_serum_yeux;fr;fr-FR;contenance_locale;;;;aucune;;revue marche;Contenance absente de la page du marché.
 lrp_cicaplast_b5_serum;fr;fr-FR;types_de_peau;Tous types de peau;Tous types de peau;tous_types;glossaire;1.00;auto;Entrée du glossaire v1 (fr, types_de_peau).
 lrp_cicaplast_b5_serum;fr;fr-FR;preoccupation_principale;Hydratation;Hydratation;hydratation;glossaire;1.00;auto;Entrée du glossaire v1 (fr, preoccupation_principale).
 lrp_cicaplast_b5_serum;fr;fr-FR;texture;Fluide;Fluide;fluide;glossaire;1.00;auto;Entrée du glossaire v1 (fr, texture).
 lrp_cicaplast_b5_serum;fr;fr-FR;moment_application;Matin et soir;Matin et soir;matin_et_soir;glossaire;1.00;auto;Entrée du glossaire v1 (fr, moment_application).
 lrp_cicaplast_b5_serum;fr;fr-FR;actif_principal;Panthénol;Vitamine B5;vitamine_b5;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
-lrp_cicaplast_b5_serum;fr;fr-FR;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+lrp_cicaplast_b5_serum;fr;fr-FR;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_cicaplast_b5_serum;fr;fr-FR;sans_alcool;Non;Contient de l'alcool;avec_alcool;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_alcool).
-lrp_cicaplast_b5_serum;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+lrp_cicaplast_b5_serum;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_cicaplast_b5_serum;fr;fr-FR;peau_sensible;Oui;Peau sensible;oui;glossaire;1.00;auto;Entrée du glossaire v1 (fr, peau_sensible).
 lrp_cicaplast_b5_serum;fr;fr-FR;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_cicaplast_b5_serum;fr;fr-FR;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_cicaplast_b5_serum;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_cicaplast_b5_serum;fr;fr-FR;nom_local;;Cicaplast B5 sérum à la Vitamine B5 Ultra-concentré;;source_locale;1.00;auto;Nom lu sur la page du marché.
-lrp_cicaplast_b5_serum;fr;fr-FR;accroche;;SÉRUM ULTRA-HYDRATANT, ULTRA-RÉPARATEUR, ULTRA-RÉGÉNÉRANT, CONCENTRÉ À 10% DE VITAMINE B5.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
+lrp_cicaplast_b5_serum;fr;fr-FR;accroche;;SÉRUM ULTRA-HYDRATANT, ULTRA-RÉPARATEUR, ULTRA-RÉGÉNÉRANT, CONCENTRÉ À 10% DE VITAMINE B5.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
 lrp_cicaplast_b5_serum;fr;fr-FR;prix_public;;40 EUR;;source_locale;1.00;auto;Prix affiché sur la page du marché (40,00 €).
 lrp_cicaplast_b5_serum;fr;fr-FR;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 lrp_mela_b3_serum;fr;fr-FR;types_de_peau;Tous types de peau;Tous types de peau;tous_types;glossaire;1.00;auto;Entrée du glossaire v1 (fr, types_de_peau).
@@ -69,14 +69,14 @@ lrp_mela_b3_serum;fr;fr-FR;texture;;;;aucune;;bloque global;Bloqué par la valeu
 lrp_mela_b3_serum;fr;fr-FR;moment_application;Matin et soir;Matin et soir;matin_et_soir;glossaire;1.00;auto;Entrée du glossaire v1 (fr, moment_application).
 lrp_mela_b3_serum;fr;fr-FR;actif_principal;Niacinamide;Niacinamide;niacinamide;glossaire;1.00;auto;Entrée du glossaire v1 (fr, actif_principal).
 lrp_mela_b3_serum;fr;fr-FR;sans_parfum;Non;Parfumé;parfume;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_parfum).
-lrp_mela_b3_serum;fr;fr-FR;sans_alcool;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
-lrp_mela_b3_serum;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
-lrp_mela_b3_serum;fr;fr-FR;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+lrp_mela_b3_serum;fr;fr-FR;sans_alcool;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
+lrp_mela_b3_serum;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
+lrp_mela_b3_serum;fr;fr-FR;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_mela_b3_serum;fr;fr-FR;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_mela_b3_serum;fr;fr-FR;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_mela_b3_serum;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_mela_b3_serum;fr;fr-FR;nom_local;;Mela B3 Sérum anti-taches concentré intensif;;source_locale;1.00;auto;Nom lu sur la page du marché.
-lrp_mela_b3_serum;fr;fr-FR;accroche;;De la perte d'éclat aux taches persistantes : MELA B3 Sérum est un sérum anti-taches à base de Melasyl™ multibreveté et de Niacinamide concentrée à 10% pour corriger les taches brunes, même persistantes.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
+lrp_mela_b3_serum;fr;fr-FR;accroche;;De la perte d'éclat aux taches persistantes : MELA B3 Sérum est un sérum anti-taches à base de Melasyl™ multibreveté et de Niacinamide concentrée à 10% pour corriger les taches brunes, même persistantes.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
 lrp_mela_b3_serum;fr;fr-FR;prix_public;;45.9 EUR;;source_locale;1.00;auto;Prix affiché sur la page du marché (45,90 € (153,00 €/100 ml.)).
 lrp_mela_b3_serum;fr;fr-FR;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 lrp_pure_vitamin_c12_serum;fr;fr-FR;types_de_peau;Tous types de peau;Tous types de peau;tous_types;glossaire;1.00;auto;Entrée du glossaire v1 (fr, types_de_peau).
@@ -92,7 +92,7 @@ lrp_pure_vitamin_c12_serum;fr;fr-FR;contenance;30;30 ml;;regle;1.00;auto;Règle 
 lrp_pure_vitamin_c12_serum;fr;fr-FR;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_pure_vitamin_c12_serum;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_pure_vitamin_c12_serum;fr;fr-FR;nom_local;;Pure Vitamin C12 Sérum;;source_locale;1.00;auto;Nom lu sur la page du marché.
-lrp_pure_vitamin_c12_serum;fr;fr-FR;accroche;;Concentré rénovateur éclat anti-rides, anti-oxydant;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
+lrp_pure_vitamin_c12_serum;fr;fr-FR;accroche;;Concentré rénovateur éclat anti-rides, anti-oxydant;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
 lrp_pure_vitamin_c12_serum;fr;fr-FR;prix_public;;42.1 EUR;;source_locale;1.00;auto;Prix affiché sur la page du marché (42,10 €).
 lrp_pure_vitamin_c12_serum;fr;fr-FR;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 lrp_effaclar_serum;fr;fr-FR;types_de_peau;Grasse;Peaux mixtes à grasses;mixte_a_grasse;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
@@ -108,7 +108,7 @@ lrp_effaclar_serum;fr;fr-FR;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-
 lrp_effaclar_serum;fr;fr-FR;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_effaclar_serum;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_effaclar_serum;fr;fr-FR;nom_local;;EFFACLAR Sérum à l'Acide Salicylique Ultra Concentré;;source_locale;1.00;auto;Nom lu sur la page du marché.
-lrp_effaclar_serum;fr;fr-FR;accroche;;Description Le sérum visage ultra concentré Effaclar de La Roche Posay est anti imperfections, anti points noirs et agit comme un peeling quotidien sur les peaux à tendance acnéique de l'adulte.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
+lrp_effaclar_serum;fr;fr-FR;accroche;;Description Le sérum visage ultra concentré Effaclar de La Roche Posay est anti imperfections, anti points noirs et agit comme un peeling quotidien sur les peaux à tendance acnéique de l'adulte.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
 lrp_effaclar_serum;fr;fr-FR;prix_public;;34.3 EUR;;source_locale;1.00;auto;Prix affiché sur la page du marché (34,30 € (114,33 €/100 ml.)).
 lrp_effaclar_serum;fr;fr-FR;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 lrp_retinol_b3_serum;fr;fr-FR;types_de_peau;Tous types de peau;Tous types de peau;tous_types;glossaire;1.00;auto;Entrée du glossaire v1 (fr, types_de_peau).
@@ -119,12 +119,12 @@ lrp_retinol_b3_serum;fr;fr-FR;actif_principal;Rétinol;Rétinol;retinol;glossair
 lrp_retinol_b3_serum;fr;fr-FR;sans_parfum;Non;Parfumé;parfume;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_parfum).
 lrp_retinol_b3_serum;fr;fr-FR;sans_alcool;Non;Contient de l'alcool;avec_alcool;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_alcool).
 lrp_retinol_b3_serum;fr;fr-FR;compatible_sous_spf;Non;Usage le soir uniquement;non;glossaire;1.00;auto;Entrée du glossaire v1 (fr, compatible_sous_spf).
-lrp_retinol_b3_serum;fr;fr-FR;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+lrp_retinol_b3_serum;fr;fr-FR;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_retinol_b3_serum;fr;fr-FR;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_retinol_b3_serum;fr;fr-FR;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_retinol_b3_serum;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_retinol_b3_serum;fr;fr-FR;nom_local;;Rétinol B3 Sérum anti-rides au rétinol régénérant resurfaçant;;source_locale;1.00;auto;Nom lu sur la page du marché.
-lrp_retinol_b3_serum;fr;fr-FR;accroche;;Sérum anti-rides régénérant resurfaçant concentré en Rétinol [Pur + à Libération Graduelle] et en Vitamine B3.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
+lrp_retinol_b3_serum;fr;fr-FR;accroche;;Sérum anti-rides régénérant resurfaçant concentré en Rétinol [Pur + à Libération Graduelle] et en Vitamine B3.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
 lrp_retinol_b3_serum;fr;fr-FR;prix_public;;41.3 EUR;;source_locale;1.00;auto;Prix affiché sur la page du marché (41,30 €).
 lrp_retinol_b3_serum;fr;fr-FR;contenance_locale;;30 ml;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 vichy_mineral89_serum;fr;fr-FR;types_de_peau;Tous types de peau;Tous types de peau;tous_types;glossaire;1.00;auto;Entrée du glossaire v1 (fr, types_de_peau).
@@ -135,13 +135,13 @@ vichy_mineral89_serum;fr;fr-FR;actif_principal;;;;aucune;;bloque global;Bloqué 
 vichy_mineral89_serum;fr;fr-FR;sans_parfum;Oui;Sans parfum;sans_parfum;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_parfum).
 vichy_mineral89_serum;fr;fr-FR;sans_alcool;Oui;Sans alcool;sans_alcool;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_alcool).
 vichy_mineral89_serum;fr;fr-FR;compatible_sous_spf;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
-vichy_mineral89_serum;fr;fr-FR;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+vichy_mineral89_serum;fr;fr-FR;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_mineral89_serum;fr;fr-FR;contenance;50;50 ml;;regle;1.00;auto;Règle R-UNITE-ML.
-vichy_mineral89_serum;fr;fr-FR;hypoallergenique;Oui;Hypoallergénique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_mineral89_serum;fr;fr-FR;hypoallergenique;Oui;Hypoallergénique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
 vichy_mineral89_serum;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 vichy_mineral89_serum;fr;fr-FR;nom_local;;MINÉRAL 89 Sérum Booster quotidien fortifiant et repulpant;;source_locale;1.00;auto;Nom lu sur la page du marché.
-vichy_mineral89_serum;fr;fr-FR;accroche;;Une hydratation intense sur dix couches pour repulper, lisser et protéger votre visage contre les agressions quotidiennes.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
-vichy_mineral89_serum;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix non affiché sur la page du marché : à fournir par le marché.
+vichy_mineral89_serum;fr;fr-FR;accroche;;Une hydratation intense sur dix couches pour repulper, lisser et protéger votre visage contre les agressions quotidiennes.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
+vichy_mineral89_serum;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 vichy_mineral89_serum;fr;fr-FR;contenance_locale;;50 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 vichy_mineral89_serum_recharge;fr;fr-FR;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_mineral89_serum_recharge;fr;fr-FR;preoccupation_principale;Hydratation;Hydratation;hydratation;glossaire;1.00;auto;Entrée du glossaire v1 (fr, preoccupation_principale).
@@ -150,14 +150,14 @@ vichy_mineral89_serum_recharge;fr;fr-FR;moment_application;Matin et soir;Matin e
 vichy_mineral89_serum_recharge;fr;fr-FR;actif_principal;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_mineral89_serum_recharge;fr;fr-FR;sans_parfum;Oui;Sans parfum;sans_parfum;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_parfum).
 vichy_mineral89_serum_recharge;fr;fr-FR;sans_alcool;Oui;Sans alcool;sans_alcool;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_alcool).
-vichy_mineral89_serum_recharge;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
-vichy_mineral89_serum_recharge;fr;fr-FR;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+vichy_mineral89_serum_recharge;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
+vichy_mineral89_serum_recharge;fr;fr-FR;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_mineral89_serum_recharge;fr;fr-FR;contenance;50;50 ml;;regle;1.00;auto;Règle R-UNITE-ML.
-vichy_mineral89_serum_recharge;fr;fr-FR;hypoallergenique;Oui;Hypoallergénique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_mineral89_serum_recharge;fr;fr-FR;hypoallergenique;Oui;Hypoallergénique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
 vichy_mineral89_serum_recharge;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 vichy_mineral89_serum_recharge;fr;fr-FR;nom_local;;MINÉRAL 89 Recharge sérum booster quotidien fortifiant et repulpant;;source_locale;1.00;auto;Nom lu sur la page du marché.
-vichy_mineral89_serum_recharge;fr;fr-FR;accroche;;Un effet repulpé visible et durable.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
-vichy_mineral89_serum_recharge;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix non affiché sur la page du marché : à fournir par le marché.
+vichy_mineral89_serum_recharge;fr;fr-FR;accroche;;Un effet repulpé visible et durable.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
+vichy_mineral89_serum_recharge;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 vichy_mineral89_serum_recharge;fr;fr-FR;contenance_locale;;50 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 vichy_liftactiv_b3_serum;fr;fr-FR;types_de_peau;Tous types de peau;Tous types de peau;tous_types;glossaire;1.00;auto;Entrée du glossaire v1 (fr, types_de_peau).
 vichy_liftactiv_b3_serum;fr;fr-FR;preoccupation_principale;Taches;Anti-taches;anti_taches;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
@@ -166,30 +166,30 @@ vichy_liftactiv_b3_serum;fr;fr-FR;moment_application;Matin et soir;Matin et soir
 vichy_liftactiv_b3_serum;fr;fr-FR;actif_principal;Niacinamide;Niacinamide;niacinamide;glossaire;1.00;auto;Entrée du glossaire v1 (fr, actif_principal).
 vichy_liftactiv_b3_serum;fr;fr-FR;sans_parfum;Oui;Sans parfum;sans_parfum;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_parfum).
 vichy_liftactiv_b3_serum;fr;fr-FR;sans_alcool;Oui;Sans alcool;sans_alcool;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_alcool).
-vichy_liftactiv_b3_serum;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+vichy_liftactiv_b3_serum;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_liftactiv_b3_serum;fr;fr-FR;peau_sensible;Oui;Peau sensible;oui;glossaire;1.00;auto;Entrée du glossaire v1 (fr, peau_sensible).
 vichy_liftactiv_b3_serum;fr;fr-FR;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
-vichy_liftactiv_b3_serum;fr;fr-FR;hypoallergenique;Oui;Hypoallergénique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_liftactiv_b3_serum;fr;fr-FR;hypoallergenique;Oui;Hypoallergénique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
 vichy_liftactiv_b3_serum;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 vichy_liftactiv_b3_serum;fr;fr-FR;nom_local;;LIFTACTIV SÉRUM B3 ANTI-TACHES BRUNES ET ANTI-RIDES;;source_locale;1.00;auto;Nom lu sur la page du marché.
-vichy_liftactiv_b3_serum;fr;fr-FR;accroche;;Corrige les taches brunes et unifie le teint.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
-vichy_liftactiv_b3_serum;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix non affiché sur la page du marché : à fournir par le marché.
+vichy_liftactiv_b3_serum;fr;fr-FR;accroche;;Corrige les taches brunes et unifie le teint.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
+vichy_liftactiv_b3_serum;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 vichy_liftactiv_b3_serum;fr;fr-FR;contenance_locale;;30 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 vichy_normaderm_serum;fr;fr-FR;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_normaderm_serum;fr;fr-FR;preoccupation_principale;Imperfections;Imperfections, boutons, brillance;imperfections;glossaire;1.00;auto;Entrée du glossaire v1 (fr, preoccupation_principale).
 vichy_normaderm_serum;fr;fr-FR;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_normaderm_serum;fr;fr-FR;moment_application;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_normaderm_serum;fr;fr-FR;actif_principal;Acide salicylique;Acide salicylique;acide_salicylique;glossaire;1.00;auto;Entrée du glossaire v1 (fr, actif_principal).
-vichy_normaderm_serum;fr;fr-FR;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+vichy_normaderm_serum;fr;fr-FR;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_normaderm_serum;fr;fr-FR;sans_alcool;Non;Contient de l'alcool;avec_alcool;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_alcool).
 vichy_normaderm_serum;fr;fr-FR;compatible_sous_spf;Oui;S'utilise sous la protection solaire;oui;glossaire;1.00;auto;Entrée du glossaire v1 (fr, compatible_sous_spf).
 vichy_normaderm_serum;fr;fr-FR;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_normaderm_serum;fr;fr-FR;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
-vichy_normaderm_serum;fr;fr-FR;hypoallergenique;Oui;Hypoallergénique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_normaderm_serum;fr;fr-FR;hypoallergenique;Oui;Hypoallergénique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
 vichy_normaderm_serum;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 vichy_normaderm_serum;fr;fr-FR;nom_local;;NORMADERM SÉRUM ANTI-IMPERFECTIONS PROBIO-BHA;;source_locale;1.00;auto;Nom lu sur la page du marché.
-vichy_normaderm_serum;fr;fr-FR;accroche;;Corrige les imperfections liées à l’acné hormonale.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
-vichy_normaderm_serum;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix non affiché sur la page du marché : à fournir par le marché.
+vichy_normaderm_serum;fr;fr-FR;accroche;;Corrige les imperfections liées à l’acné hormonale.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
+vichy_normaderm_serum;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 vichy_normaderm_serum;fr;fr-FR;contenance_locale;;30 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 vichy_liftactiv_ha_filler;fr;fr-FR;types_de_peau;Tous types de peau;Tous types de peau;tous_types;glossaire;1.00;auto;Entrée du glossaire v1 (fr, types_de_peau).
 vichy_liftactiv_ha_filler;fr;fr-FR;preoccupation_principale;Signes de l'âge;Signes de l’âge;signes_de_l_age;glossaire;1.00;auto;Entrée du glossaire v1 (fr, preoccupation_principale).
@@ -204,24 +204,24 @@ vichy_liftactiv_ha_filler;fr;fr-FR;contenance;30;30 ml;;regle;1.00;auto;Règle R
 vichy_liftactiv_ha_filler;fr;fr-FR;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 vichy_liftactiv_ha_filler;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 vichy_liftactiv_ha_filler;fr;fr-FR;nom_local;;LIFTACTIV SÉRUM H.A. EPIDERMIC FILLER – RIDES & FERMETÉ;;source_locale;1.00;auto;Nom lu sur la page du marché.
-vichy_liftactiv_ha_filler;fr;fr-FR;accroche;;Sérum anti-rides et anti-âge.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
-vichy_liftactiv_ha_filler;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix non affiché sur la page du marché : à fournir par le marché.
+vichy_liftactiv_ha_filler;fr;fr-FR;accroche;;Sérum anti-rides et anti-âge.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
+vichy_liftactiv_ha_filler;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 vichy_liftactiv_ha_filler;fr;fr-FR;contenance_locale;;30 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 vichy_liftactiv_vitc;fr;fr-FR;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_liftactiv_vitc;fr;fr-FR;preoccupation_principale;Éclat;Éclat, taches, teint irrégulier;eclat_taches_teint;agent;1.00;auto;"Agent : accord 3/3, citation vérifiée ; confiance 1,00 au-dessus du seuil 0,90."
 vichy_liftactiv_vitc;fr;fr-FR;texture;Fluide;Fluide;fluide;glossaire;1.00;auto;Entrée du glossaire v1 (fr, texture).
 vichy_liftactiv_vitc;fr;fr-FR;moment_application;Matin;Matin;matin;glossaire;1.00;auto;Entrée du glossaire v1 (fr, moment_application).
 vichy_liftactiv_vitc;fr;fr-FR;actif_principal;Vitamine C;Vitamine C;vitamine_c;glossaire;1.00;auto;Entrée du glossaire v1 (fr, actif_principal).
-vichy_liftactiv_vitc;fr;fr-FR;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+vichy_liftactiv_vitc;fr;fr-FR;sans_parfum;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_liftactiv_vitc;fr;fr-FR;sans_alcool;Non;Contient de l'alcool;avec_alcool;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_alcool).
 vichy_liftactiv_vitc;fr;fr-FR;compatible_sous_spf;Oui;S'utilise sous la protection solaire;oui;glossaire;1.00;auto;Entrée du glossaire v1 (fr, compatible_sous_spf).
 vichy_liftactiv_vitc;fr;fr-FR;peau_sensible;Oui;Peau sensible;oui;glossaire;1.00;auto;Entrée du glossaire v1 (fr, peau_sensible).
 vichy_liftactiv_vitc;fr;fr-FR;contenance;20;20 ml;;regle;1.00;auto;Règle R-UNITE-ML.
-vichy_liftactiv_vitc;fr;fr-FR;hypoallergenique;Oui;Hypoallergénique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_liftactiv_vitc;fr;fr-FR;hypoallergenique;Oui;Hypoallergénique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
 vichy_liftactiv_vitc;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 vichy_liftactiv_vitc;fr;fr-FR;nom_local;;LIFTACTIV Sérum antioxydant à 16% de Vitamine C Pure;;source_locale;1.00;auto;Nom lu sur la page du marché.
-vichy_liftactiv_vitc;fr;fr-FR;accroche;;Ravive l’éclat et lisse les ridules en seulement 10 jours.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
-vichy_liftactiv_vitc;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix non affiché sur la page du marché : à fournir par le marché.
+vichy_liftactiv_vitc;fr;fr-FR;accroche;;Ravive l’éclat et lisse les ridules en seulement 10 jours.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
+vichy_liftactiv_vitc;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 vichy_liftactiv_vitc;fr;fr-FR;contenance_locale;;20 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 lrp_hyalu_b5_creme_spf30;fr;fr-FR;types_de_peau;Tous types de peau;Tous types de peau;tous_types;glossaire;1.00;auto;Entrée du glossaire v1 (fr, types_de_peau).
 lrp_hyalu_b5_creme_spf30;fr;fr-FR;preoccupation_principale;Signes de l'âge;Signes de l’âge;signes_de_l_age;glossaire;1.00;auto;Entrée du glossaire v1 (fr, preoccupation_principale).
@@ -230,15 +230,15 @@ lrp_hyalu_b5_creme_spf30;fr;fr-FR;moment_application;Matin et soir;Matin et soir
 lrp_hyalu_b5_creme_spf30;fr;fr-FR;actif_principal;Acide hyaluronique;Acide hyaluronique;acide_hyaluronique;glossaire;1.00;auto;Entrée du glossaire v1 (fr, actif_principal).
 lrp_hyalu_b5_creme_spf30;fr;fr-FR;sans_parfum;Non;Parfumé;parfume;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_parfum).
 lrp_hyalu_b5_creme_spf30;fr;fr-FR;sans_alcool;Non;Contient de l'alcool;avec_alcool;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_alcool).
-lrp_hyalu_b5_creme_spf30;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+lrp_hyalu_b5_creme_spf30;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 lrp_hyalu_b5_creme_spf30;fr;fr-FR;peau_sensible;Oui;Peau sensible;oui;glossaire;1.00;auto;Entrée du glossaire v1 (fr, peau_sensible).
 lrp_hyalu_b5_creme_spf30;fr;fr-FR;contenance;100;100 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 lrp_hyalu_b5_creme_spf30;fr;fr-FR;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_creme_spf30;fr;fr-FR;teste_dermatologiquement;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
 lrp_hyalu_b5_creme_spf30;fr;fr-FR;nom_local;;Hyalu B5 Crème Suractivée SPF30;;source_locale;1.00;auto;Nom lu sur la page du marché.
-lrp_hyalu_b5_creme_spf30;fr;fr-FR;accroche;;Crème visage SPF30 anti-rides, réparatrice, protectrice, alliant 2 formes complémentaires d’acide hyaluronique, de vitamine B5 et d'ectoïne.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
+lrp_hyalu_b5_creme_spf30;fr;fr-FR;accroche;;Crème visage SPF30 anti-rides, réparatrice, protectrice, alliant 2 formes complémentaires d’acide hyaluronique, de vitamine B5 et d'ectoïne.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
 lrp_hyalu_b5_creme_spf30;fr;fr-FR;prix_public;;34.2 EUR;;source_locale;1.00;auto;Prix affiché sur la page du marché (34,20 € (68,40 €/100 ml.)).
-lrp_hyalu_b5_creme_spf30;fr;fr-FR;contenance_locale;;;;aucune;;revue marche;Contenance non affichée sur la page du marché.
+lrp_hyalu_b5_creme_spf30;fr;fr-FR;contenance_locale;;;;aucune;;revue marche;Contenance absente de la page du marché.
 vichy_neovadiol_meno5_biserum;fr;fr-FR;types_de_peau;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_neovadiol_meno5_biserum;fr;fr-FR;preoccupation_principale;Signes de l'âge;Signes de l’âge;signes_de_l_age;glossaire;1.00;auto;Entrée du glossaire v1 (fr, preoccupation_principale).
 vichy_neovadiol_meno5_biserum;fr;fr-FR;texture;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
@@ -250,10 +250,10 @@ vichy_neovadiol_meno5_biserum;fr;fr-FR;compatible_sous_spf;Oui;S'utilise sous la
 vichy_neovadiol_meno5_biserum;fr;fr-FR;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_neovadiol_meno5_biserum;fr;fr-FR;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 vichy_neovadiol_meno5_biserum;fr;fr-FR;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
-vichy_neovadiol_meno5_biserum;fr;fr-FR;teste_dermatologiquement;Oui;Testé sous contrôle dermatologique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_neovadiol_meno5_biserum;fr;fr-FR;teste_dermatologiquement;Oui;Testé sous contrôle dermatologique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
 vichy_neovadiol_meno5_biserum;fr;fr-FR;nom_local;;NEOVADIOL BI-SÉRUM MENO 5;;source_locale;1.00;auto;Nom lu sur la page du marché.
-vichy_neovadiol_meno5_biserum;fr;fr-FR;accroche;;Le bi-sérum NEOVADIOL Meno 5 réactive les mécanismes de la peau à la ménopause : taches de vieillesse, relâchement, densité, rides, teint terne.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
-vichy_neovadiol_meno5_biserum;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix non affiché sur la page du marché : à fournir par le marché.
+vichy_neovadiol_meno5_biserum;fr;fr-FR;accroche;;Le bi-sérum NEOVADIOL Meno 5 réactive les mécanismes de la peau à la ménopause : taches de vieillesse, relâchement, densité, rides, teint terne.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
+vichy_neovadiol_meno5_biserum;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 vichy_neovadiol_meno5_biserum;fr;fr-FR;contenance_locale;;30 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 vichy_liftactiv_collagen16_serum;fr;fr-FR;types_de_peau;Tous types de peau;Tous types de peau;tous_types;glossaire;1.00;auto;Entrée du glossaire v1 (fr, types_de_peau).
 vichy_liftactiv_collagen16_serum;fr;fr-FR;preoccupation_principale;Signes de l'âge;Signes de l’âge;signes_de_l_age;glossaire;1.00;auto;Entrée du glossaire v1 (fr, preoccupation_principale).
@@ -262,14 +262,14 @@ vichy_liftactiv_collagen16_serum;fr;fr-FR;moment_application;Matin et soir;Matin
 vichy_liftactiv_collagen16_serum;fr;fr-FR;actif_principal;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_liftactiv_collagen16_serum;fr;fr-FR;sans_parfum;Non;Parfumé;parfume;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_parfum).
 vichy_liftactiv_collagen16_serum;fr;fr-FR;sans_alcool;Non;Contient de l'alcool;avec_alcool;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_alcool).
-vichy_liftactiv_collagen16_serum;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
-vichy_liftactiv_collagen16_serum;fr;fr-FR;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+vichy_liftactiv_collagen16_serum;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
+vichy_liftactiv_collagen16_serum;fr;fr-FR;peau_sensible;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_liftactiv_collagen16_serum;fr;fr-FR;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
-vichy_liftactiv_collagen16_serum;fr;fr-FR;hypoallergenique;Oui;Hypoallergénique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
-vichy_liftactiv_collagen16_serum;fr;fr-FR;teste_dermatologiquement;Oui;Testé sous contrôle dermatologique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_liftactiv_collagen16_serum;fr;fr-FR;hypoallergenique;Oui;Hypoallergénique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
+vichy_liftactiv_collagen16_serum;fr;fr-FR;teste_dermatologiquement;Oui;Testé sous contrôle dermatologique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
 vichy_liftactiv_collagen16_serum;fr;fr-FR;nom_local;;LIFTACTIV Collagen Specialist 16 Bonding Sérum;;source_locale;1.00;auto;Nom lu sur la page du marché.
-vichy_liftactiv_collagen16_serum;fr;fr-FR;accroche;;Booste et lie les collagènes pour corriger 16 signes de l'âge.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
-vichy_liftactiv_collagen16_serum;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix non affiché sur la page du marché : à fournir par le marché.
+vichy_liftactiv_collagen16_serum;fr;fr-FR;accroche;;Booste et lie les collagènes pour corriger 16 signes de l'âge.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
+vichy_liftactiv_collagen16_serum;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 vichy_liftactiv_collagen16_serum;fr;fr-FR;contenance_locale;;30 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.
 vichy_aqualia_thermal_serum;fr;fr-FR;types_de_peau;Sèche;Peau sèche;seche;glossaire;1.00;auto;Entrée du glossaire v1 (fr, types_de_peau).
 vichy_aqualia_thermal_serum;fr;fr-FR;preoccupation_principale;Hydratation;Hydratation;hydratation;glossaire;1.00;auto;Entrée du glossaire v1 (fr, preoccupation_principale).
@@ -278,12 +278,12 @@ vichy_aqualia_thermal_serum;fr;fr-FR;moment_application;Matin et soir;Matin et s
 vichy_aqualia_thermal_serum;fr;fr-FR;actif_principal;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_aqualia_thermal_serum;fr;fr-FR;sans_parfum;Non;Parfumé;parfume;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_parfum).
 vichy_aqualia_thermal_serum;fr;fr-FR;sans_alcool;Non;Contient de l'alcool;avec_alcool;glossaire;1.00;auto;Entrée du glossaire v1 (fr, sans_alcool).
-vichy_aqualia_thermal_serum;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.
+vichy_aqualia_thermal_serum;fr;fr-FR;compatible_sous_spf;Oui;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.
 vichy_aqualia_thermal_serum;fr;fr-FR;peau_sensible;;;;aucune;;bloque global;Bloqué par la valeur globale. Valeur globale non déterminée (abstention) : à compléter dans la fiche globale avant toute localisation.
 vichy_aqualia_thermal_serum;fr;fr-FR;contenance;30;30 ml;;regle;1.00;auto;Règle R-UNITE-ML.
 vichy_aqualia_thermal_serum;fr;fr-FR;hypoallergenique;;;;aucune;;revue experte;Allégation réglementée sans valeur globale : l'expert du marché confirme l'absence ou fournit la source.
-vichy_aqualia_thermal_serum;fr;fr-FR;teste_dermatologiquement;Oui;Testé sous contrôle dermatologique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.
+vichy_aqualia_thermal_serum;fr;fr-FR;teste_dermatologiquement;Oui;Testé sous contrôle dermatologique;oui;glossaire;;revue experte;Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.
 vichy_aqualia_thermal_serum;fr;fr-FR;nom_local;;Aqualia SÉRUM RÉHYDRATANT;;source_locale;1.00;auto;Nom lu sur la page du marché.
-vichy_aqualia_thermal_serum;fr;fr-FR;accroche;;Hydrate pour revitaliser les peaux sèches et déshydratées.;;source_locale;0.70;revue marche;Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.
-vichy_aqualia_thermal_serum;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix non affiché sur la page du marché : à fournir par le marché.
+vichy_aqualia_thermal_serum;fr;fr-FR;accroche;;Hydrate pour revitaliser les peaux sèches et déshydratées.;;source_locale;0.70;revue marche;Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.
+vichy_aqualia_thermal_serum;fr;fr-FR;prix_public;;;;aucune;;revue marche;Prix absent de la page du marché : à fournir par le marché.
 vichy_aqualia_thermal_serum;fr;fr-FR;contenance_locale;;30 ML;;source_locale;1.00;auto;Contenance telle qu'affichée sur la page du marché.

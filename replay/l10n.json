@@ -4121,7 +4121,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -4267,7 +4267,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -4677,7 +4677,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -4922,7 +4922,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Sans alcool"
    },
@@ -5091,7 +5091,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "Sérum Yeux anti-rides à l’acide hyaluronique"
    },
@@ -5132,7 +5132,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -5317,7 +5317,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Sans parfum"
    },
@@ -5369,7 +5369,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "S'utilise sous la protection solaire"
    },
@@ -5521,7 +5521,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "SÉRUM ULTRA-HYDRATANT, ULTRA-RÉPARATEUR, ULTRA-RÉGÉNÉRANT, CONCENTRÉ À 10% DE VITAMINE B5."
    },
@@ -5777,7 +5777,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Sans alcool"
    },
@@ -5800,7 +5800,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "S'utilise sous la protection solaire"
    },
@@ -5823,7 +5823,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Peau sensible"
    },
@@ -5946,7 +5946,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "De la perte d'éclat aux taches persistantes : MELA B3 Sérum est un sérum anti-taches à base de Melasyl™ multibreveté et de Niacinamide concentrée à 10% pour corriger les taches brunes, même persistantes."
    },
@@ -6366,7 +6366,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -6785,7 +6785,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -7083,7 +7083,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -7201,7 +7201,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -7487,7 +7487,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -7543,7 +7543,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -7611,7 +7611,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -7627,7 +7627,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -7856,7 +7856,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -7878,7 +7878,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -7934,7 +7934,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -8002,7 +8002,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -8018,7 +8018,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -8277,7 +8277,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "S'utilise sous la protection solaire"
    },
@@ -8364,7 +8364,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": "Hypoallergénique"
    },
@@ -8435,7 +8435,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "Corrige les taches brunes et unifie le teint."
    },
@@ -8452,7 +8452,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -8621,7 +8621,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -8755,7 +8755,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -8823,7 +8823,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -8839,7 +8839,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -9226,7 +9226,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -9242,7 +9242,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -9430,7 +9430,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -9570,7 +9570,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -9638,7 +9638,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -9654,7 +9654,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -9904,7 +9904,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "S'utilise sous la protection solaire"
    },
@@ -10056,7 +10056,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "Crème visage SPF30 anti-rides, réparatrice, protectrice, alliant 2 formes complémentaires d’acide hyaluronique, de vitamine B5 et d'ectoïne."
    },
@@ -10097,7 +10097,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -10415,7 +10415,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": "Testé sous contrôle dermatologique"
    },
@@ -10463,7 +10463,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "Le bi-sérum NEOVADIOL Meno 5 réactive les mécanismes de la peau à la ménopause : taches de vieillesse, relâchement, densité, rides, teint terne."
    },
@@ -10480,7 +10480,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -10726,7 +10726,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "S'utilise sous la protection solaire"
    },
@@ -10749,7 +10749,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Peau sensible"
    },
@@ -10807,7 +10807,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": "Hypoallergénique"
    },
@@ -10836,7 +10836,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": "Testé sous contrôle dermatologique"
    },
@@ -10884,7 +10884,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "Booste et lie les collagènes pour corriger 16 signes de l'âge."
    },
@@ -10901,7 +10901,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -11148,7 +11148,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "S'utilise sous la protection solaire"
    },
@@ -11252,7 +11252,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": "Testé sous contrôle dermatologique"
    },
@@ -11300,7 +11300,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "Hydrate pour revitaliser les peaux sèches et déshydratées."
    },
@@ -11317,7 +11317,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -11596,7 +11596,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -11742,7 +11742,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -12188,7 +12188,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -12436,7 +12436,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Alcohol-free"
    },
@@ -12605,7 +12605,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "NEW Hyalu B5 Eye Serum."
    },
@@ -12646,7 +12646,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -12867,7 +12867,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Fragrance-free"
    },
@@ -12919,7 +12919,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Suitable under SPF"
    },
@@ -13071,7 +13071,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "La Roche-Posay's Cicaplast B5 Serum is our NEW repairing & hydrating serum to be used daily on the face, clinically proven to hydrate and help the skin barrier repair in 1 hour.*"
    },
@@ -13316,7 +13316,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. INCI du marché : PARFUM ou FRAGRANCE absent, la valeur globale « Non » ne vaut pas pour la formule de ce marché.",
+    "reason": "Bloqué par la valeur globale. INCI du marché : PARFUM ou FRAGRANCE absent. La formule de ce marché diffère de la valeur globale « Non ».",
     "call_ids": [],
     "reference": "Contains fragrance"
    },
@@ -13339,7 +13339,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Alcohol-free"
    },
@@ -13362,7 +13362,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Suitable under SPF"
    },
@@ -13385,7 +13385,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Suitable for sensitive skin"
    },
@@ -14214,7 +14214,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. INCI du marché : ALCOHOL DENAT. ou ETHANOL absent, la valeur globale « Non » ne vaut pas pour la formule de ce marché.",
+    "reason": "Bloqué par la valeur globale. INCI du marché : ALCOHOL DENAT. ou ETHANOL absent. La formule de ce marché diffère de la valeur globale « Non ».",
     "call_ids": []
    },
    {
@@ -14382,7 +14382,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -14716,7 +14716,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -15141,7 +15141,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -15197,7 +15197,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -15281,7 +15281,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -15517,7 +15517,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -15539,7 +15539,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -15595,7 +15595,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -15663,7 +15663,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -15679,7 +15679,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -15886,7 +15886,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. INCI du marché : PARFUM ou FRAGRANCE présent, la valeur globale « Oui » ne vaut pas pour la formule de ce marché.",
+    "reason": "Bloqué par la valeur globale. INCI du marché : PARFUM ou FRAGRANCE présent. La formule de ce marché diffère de la valeur globale « Oui ».",
     "call_ids": [],
     "reference": "Fragrance-free"
    },
@@ -15909,7 +15909,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. INCI du marché : ALCOHOL DENAT. ou ETHANOL présent, la valeur globale « Oui » ne vaut pas pour la formule de ce marché.",
+    "reason": "Bloqué par la valeur globale. INCI du marché : ALCOHOL DENAT. ou ETHANOL présent. La formule de ce marché diffère de la valeur globale « Oui ».",
     "call_ids": [],
     "reference": "Alcohol-free"
    },
@@ -15932,7 +15932,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Suitable under SPF"
    },
@@ -16019,7 +16019,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -16090,7 +16090,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "Liftactiv Pigment Specialist B3 Anti Dark Spots Serum combats the appearance of all types of dark spots, as well as wrinkles."
    },
@@ -16107,7 +16107,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -16294,7 +16294,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -16428,7 +16428,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -16496,7 +16496,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -16512,7 +16512,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -16938,7 +16938,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -16954,7 +16954,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -17163,7 +17163,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -17185,7 +17185,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. INCI du marché : ALCOHOL DENAT. ou ETHANOL absent, la valeur globale « Non » ne vaut pas pour la formule de ce marché.",
+    "reason": "Bloqué par la valeur globale. INCI du marché : ALCOHOL DENAT. ou ETHANOL absent. La formule de ce marché diffère de la valeur globale « Non ».",
     "call_ids": []
    },
    {
@@ -17297,7 +17297,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -17365,7 +17365,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -17381,7 +17381,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -17988,7 +17988,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": "Dermatologically tested"
    },
@@ -18036,7 +18036,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "•At menopause hormonal imbalances visibly impact your skin."
    },
@@ -18053,7 +18053,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -18315,7 +18315,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Suitable under SPF"
    },
@@ -18338,7 +18338,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Suitable for sensitive skin"
    },
@@ -18396,7 +18396,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -18425,7 +18425,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -18490,7 +18490,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -19027,7 +19027,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -19083,7 +19083,7 @@
     ],
     "confidence": 0.5,
     "route": "revue_marche",
-    "reason": "Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.",
+    "reason": "Unité du marché (fl oz) : contenance recopiée en ml en attendant une règle de conversion, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -19529,7 +19529,7 @@
     ],
     "confidence": 0.5,
     "route": "revue_marche",
-    "reason": "Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.",
+    "reason": "Unité du marché (fl oz) : contenance recopiée en ml en attendant une règle de conversion, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -19884,7 +19884,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Alcohol Free"
    },
@@ -20585,7 +20585,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Alcohol Free"
    },
@@ -20608,7 +20608,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Use under sunscreen (AM)"
    },
@@ -20631,7 +20631,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Sensitive Skin Tested"
    },
@@ -20660,7 +20660,7 @@
     ],
     "confidence": 0.5,
     "route": "revue_marche",
-    "reason": "Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.",
+    "reason": "Unité du marché (fl oz) : contenance recopiée en ml en attendant une règle de conversion, à confirmer par le marché.",
     "call_ids": [],
     "reference": 1.0
    },
@@ -21113,7 +21113,7 @@
     ],
     "confidence": 0.5,
     "route": "revue_marche",
-    "reason": "Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.",
+    "reason": "Unité du marché (fl oz) : contenance recopiée en ml en attendant une règle de conversion, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -21242,7 +21242,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": []
    },
    {
@@ -21554,7 +21554,7 @@
     ],
     "confidence": 0.5,
     "route": "revue_marche",
-    "reason": "Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.",
+    "reason": "Unité du marché (fl oz) : contenance recopiée en ml en attendant une règle de conversion, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -21683,7 +21683,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": []
    },
    {
@@ -21971,7 +21971,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -21999,7 +21999,7 @@
     ],
     "confidence": 0.5,
     "route": "revue_marche",
-    "reason": "Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.",
+    "reason": "Unité du marché (fl oz) : contenance recopiée en ml en attendant une règle de conversion, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -22128,7 +22128,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": []
    },
    {
@@ -22395,7 +22395,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -22423,7 +22423,7 @@
     ],
     "confidence": 0.5,
     "route": "revue_marche",
-    "reason": "Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.",
+    "reason": "Unité du marché (fl oz) : contenance recopiée en ml en attendant une règle de conversion, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -22451,7 +22451,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -23075,7 +23075,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Use under sunscreen (AM)"
    },
@@ -23133,7 +23133,7 @@
     ],
     "confidence": 0.5,
     "route": "revue_marche",
-    "reason": "Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.",
+    "reason": "Unité du marché (fl oz) : contenance recopiée en ml en attendant une règle de conversion, à confirmer par le marché.",
     "call_ids": [],
     "reference": 1.0
    },
@@ -23162,7 +23162,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -23274,7 +23274,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -23437,7 +23437,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -23543,7 +23543,7 @@
     ],
     "confidence": 0.5,
     "route": "revue_marche",
-    "reason": "Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.",
+    "reason": "Unité du marché (fl oz) : contenance recopiée en ml en attendant une règle de conversion, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -23571,7 +23571,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -23678,7 +23678,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": []
    },
    {
@@ -23997,7 +23997,7 @@
     ],
     "confidence": 0.5,
     "route": "revue_marche",
-    "reason": "Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.",
+    "reason": "Unité du marché (fl oz) : contenance recopiée en ml en attendant une règle de conversion, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -24126,7 +24126,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": []
    },
    {
@@ -24318,7 +24318,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -24430,7 +24430,7 @@
     ],
     "confidence": 0.5,
     "route": "revue_marche",
-    "reason": "Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.",
+    "reason": "Unité du marché (fl oz) : contenance recopiée en ml en attendant une règle de conversion, à confirmer par le marché.",
     "call_ids": []
    },
    {
@@ -24458,7 +24458,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -25116,7 +25116,7 @@
     ],
     "confidence": 0.5,
     "route": "revue_marche",
-    "reason": "Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.",
+    "reason": "Unité du marché (fl oz) : contenance recopiée en ml en attendant une règle de conversion, à confirmer par le marché.",
     "call_ids": [],
     "reference": 1.0
    },
@@ -25168,7 +25168,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": "Dermatologically tested"
    },
@@ -25257,7 +25257,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -25506,7 +25506,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Use under sunscreen (AM)"
    },
@@ -25529,7 +25529,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Sensitive Skin Tested"
    },
@@ -25558,7 +25558,7 @@
     ],
     "confidence": 0.5,
     "route": "revue_marche",
-    "reason": "Unité du marché (fl oz) sans règle de conversion : contenance recopiée en ml, à confirmer par le marché.",
+    "reason": "Unité du marché (fl oz) : contenance recopiée en ml en attendant une règle de conversion, à confirmer par le marché.",
     "call_ids": [],
     "reference": 1.0
    },
@@ -25587,7 +25587,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -25616,7 +25616,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": "Dermatologically tested"
    },
@@ -25705,7 +25705,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -26218,7 +26218,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -26380,7 +26380,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -26819,7 +26819,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -27048,7 +27048,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Alkoholfrei"
    },
@@ -27234,7 +27234,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -27467,7 +27467,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Ohne Duftstoffe"
    },
@@ -27519,7 +27519,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Als Basis unter Sonnenschutz und Make-up geeignet"
    },
@@ -27688,7 +27688,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -27951,7 +27951,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Alkoholfrei"
    },
@@ -27974,7 +27974,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Als Basis unter Sonnenschutz und Make-up geeignet"
    },
@@ -27997,7 +27997,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Auch für empfindliche Haut geeignet"
    },
@@ -28137,7 +28137,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -28567,7 +28567,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -29008,7 +29008,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -29311,7 +29311,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -29445,7 +29445,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -29747,7 +29747,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -29803,7 +29803,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -29887,7 +29887,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -30146,7 +30146,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -30168,7 +30168,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -30224,7 +30224,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -30308,7 +30308,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -30324,7 +30324,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": []
    },
    {
@@ -30579,7 +30579,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Als Basis unter Sonnenschutz und Make-up geeignet"
    },
@@ -30666,7 +30666,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -30754,7 +30754,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -30771,7 +30771,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -30934,7 +30934,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -31068,7 +31068,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -31152,7 +31152,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -31168,7 +31168,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": []
    },
    {
@@ -31596,7 +31596,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -31612,7 +31612,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": []
    },
    {
@@ -31771,7 +31771,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -31911,7 +31911,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -31995,7 +31995,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -32011,7 +32011,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": []
    },
    {
@@ -32274,7 +32274,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Als Basis unter Sonnenschutz und Make-up geeignet"
    },
@@ -32443,7 +32443,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -32805,7 +32805,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": "Dermatologisch getestet"
    },
@@ -32870,7 +32870,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -32887,7 +32887,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -33136,7 +33136,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Als Basis unter Sonnenschutz und Make-up geeignet"
    },
@@ -33159,7 +33159,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Auch für empfindliche Haut geeignet"
    },
@@ -33217,7 +33217,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -33246,7 +33246,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -33311,7 +33311,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -33328,7 +33328,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -33841,7 +33841,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -34003,7 +34003,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -34442,7 +34442,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -34669,7 +34669,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Sin alcohol"
    },
@@ -34855,7 +34855,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -35089,7 +35089,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Sin perfume"
    },
@@ -35141,7 +35141,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Aplicar un producto con SPF justo después"
    },
@@ -35310,7 +35310,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -35569,7 +35569,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Sin alcohol"
    },
@@ -35592,7 +35592,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Aplicar un producto con SPF justo después"
    },
@@ -35615,7 +35615,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Apto para pieles sensibles"
    },
@@ -35755,7 +35755,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -36185,7 +36185,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -36624,7 +36624,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -36923,7 +36923,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -37057,7 +37057,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -37356,7 +37356,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -37412,7 +37412,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -37496,7 +37496,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -38038,7 +38038,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Aplicar un producto con SPF justo después"
    },
@@ -38125,7 +38125,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": "Hipoalergénico"
    },
@@ -38213,7 +38213,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -38400,7 +38400,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -38534,7 +38534,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -38618,7 +38618,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -39066,7 +39066,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -39270,7 +39270,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -39292,7 +39292,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. INCI du marché : ALCOHOL DENAT. ou ETHANOL absent, la valeur globale « Non » ne vaut pas pour la formule de ce marché.",
+    "reason": "Bloqué par la valeur globale. INCI du marché : ALCOHOL DENAT. ou ETHANOL absent. La formule de ce marché diffère de la valeur globale « Non ».",
     "call_ids": []
    },
    {
@@ -39404,7 +39404,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -39488,7 +39488,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -39774,7 +39774,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Aplicar un producto con SPF justo después"
    },
@@ -39943,7 +39943,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -40305,7 +40305,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": "Testado dermatológicamente"
    },
@@ -40370,7 +40370,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -40568,7 +40568,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. INCI du marché : PARFUM ou FRAGRANCE absent, la valeur globale « Non » ne vaut pas pour la formule de ce marché.",
+    "reason": "Bloqué par la valeur globale. INCI du marché : PARFUM ou FRAGRANCE absent. La formule de ce marché diffère de la valeur globale « Non ».",
     "call_ids": [],
     "reference": "Sin perfume"
    },
@@ -40620,7 +40620,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Aplicar un producto con SPF justo después"
    },
@@ -40643,7 +40643,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Apto para pieles sensibles"
    },
@@ -40701,7 +40701,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": "Hipoalergénico"
    },
@@ -40730,7 +40730,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -40795,7 +40795,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -41332,7 +41332,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -41494,7 +41494,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -41933,7 +41933,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -42184,7 +42184,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Sem álcool"
    },
@@ -42353,7 +42353,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "2039097 03 - INGREDIENTS :"
    },
@@ -42370,7 +42370,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -42615,7 +42615,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Sem fragrância"
    },
@@ -42667,7 +42667,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": null
    },
@@ -42836,7 +42836,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -43089,7 +43089,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Sem álcool"
    },
@@ -43112,7 +43112,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Usar com protetor solar FPS ≥ 30"
    },
@@ -43135,7 +43135,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": null
    },
@@ -43275,7 +43275,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -43710,7 +43710,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -44151,7 +44151,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -44465,7 +44465,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -44599,7 +44599,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -44892,7 +44892,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -44948,7 +44948,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -45032,7 +45032,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -45568,7 +45568,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Usar com protetor solar FPS ≥ 30"
    },
@@ -45655,7 +45655,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": "Hipoalergênico"
    },
@@ -45743,7 +45743,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -45930,7 +45930,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -46064,7 +46064,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -46148,7 +46148,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -46584,7 +46584,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -46787,7 +46787,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": []
    },
    {
@@ -46927,7 +46927,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": []
    },
    {
@@ -47011,7 +47011,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": []
    },
    {
@@ -47629,7 +47629,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -47677,7 +47677,7 @@
     ],
     "confidence": 0.7,
     "route": "revue_marche",
-    "reason": "Pas d'accroche identifiée : première phrase de la description proposée, à confirmer par le marché.",
+    "reason": "Accroche absente de la page : première phrase de la description proposée, à confirmer par le marché.",
     "call_ids": [],
     "reference": "O envelhecimento da pele acelera na menopausa, uma fase da vida marcada por variações hormonais, que intensificam os 5 sinais de envelhecimento visíveis nessa fase: rugas, flacidez, perda de densidade, tom irregular e pele seca.Desenvolvido para reduzir os impactos da menopausa na pele, a linha Vichy Neovadiol Menopausa é a Nº1 skincare para menopausa¹."
    },
@@ -47694,7 +47694,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -47950,7 +47950,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Usar com protetor solar FPS ≥ 30"
    },
@@ -47973,7 +47973,7 @@
     ],
     "confidence": null,
     "route": "bloque_global",
-    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "reason": "Bloqué par la valeur globale. Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "call_ids": [],
     "reference": "Testado em peles sensíveis"
    },
@@ -48031,7 +48031,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -48060,7 +48060,7 @@
     ],
     "confidence": null,
     "route": "revue_experte",
-    "reason": "Allégation réglementée : libellé local proposé, validé par un expert du marché, jamais automatiquement.",
+    "reason": "Allégation réglementée : libellé local proposé, toujours validé par un expert du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -48125,7 +48125,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Prix non affiché sur la page du marché : à fournir par le marché.",
+    "reason": "Prix absent de la page du marché : à fournir par le marché.",
     "call_ids": [],
     "reference": null
    },
@@ -48142,7 +48142,7 @@
     "evidence": [],
     "confidence": null,
     "route": "revue_marche",
-    "reason": "Contenance non affichée sur la page du marché.",
+    "reason": "Contenance absente de la page du marché.",
     "call_ids": [],
     "reference": null
    },
@@ -55463,7 +55463,7 @@
     "sku": "lrp_cicaplast_b5_serum",
     "attribute": "sans_parfum",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -55476,7 +55476,7 @@
     "sku": "lrp_cicaplast_b5_serum",
     "attribute": "compatible_sous_spf",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -55503,7 +55503,7 @@
     "sku": "lrp_effaclar_serum",
     "attribute": "sans_alcool",
     "issue": "inci_local_different",
-    "detail": "INCI du marché : ALCOHOL DENAT. ou ETHANOL absent, la valeur globale « Non » ne vaut pas pour la formule de ce marché.",
+    "detail": "INCI du marché : ALCOHOL DENAT. ou ETHANOL absent. La formule de ce marché diffère de la valeur globale « Non ».",
     "markets": [
      "uk"
     ]
@@ -55565,7 +55565,7 @@
     "sku": "lrp_hyalu_b5_creme_spf30",
     "attribute": "compatible_sous_spf",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "de",
@@ -55590,7 +55590,7 @@
     "sku": "lrp_hyalu_b5_serum",
     "attribute": "compatible_sous_spf",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -55618,7 +55618,7 @@
     "sku": "lrp_hyalu_b5_serum_yeux",
     "attribute": "sans_alcool",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -55674,7 +55674,7 @@
     "sku": "lrp_mela_b3_serum",
     "attribute": "sans_parfum",
     "issue": "inci_local_different",
-    "detail": "INCI du marché : PARFUM ou FRAGRANCE absent, la valeur globale « Non » ne vaut pas pour la formule de ce marché.",
+    "detail": "INCI du marché : PARFUM ou FRAGRANCE absent. La formule de ce marché diffère de la valeur globale « Non ».",
     "markets": [
      "uk"
     ]
@@ -55683,7 +55683,7 @@
     "sku": "lrp_mela_b3_serum",
     "attribute": "sans_alcool",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -55697,7 +55697,7 @@
     "sku": "lrp_mela_b3_serum",
     "attribute": "compatible_sous_spf",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -55711,7 +55711,7 @@
     "sku": "lrp_mela_b3_serum",
     "attribute": "peau_sensible",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -55753,7 +55753,7 @@
     "sku": "lrp_retinol_b3_serum",
     "attribute": "peau_sensible",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -55785,7 +55785,7 @@
     "sku": "vichy_aqualia_thermal_serum",
     "attribute": "compatible_sous_spf",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr"
     ]
@@ -55817,7 +55817,7 @@
     "sku": "vichy_liftactiv_b3_serum",
     "attribute": "sans_parfum",
     "issue": "inci_local_different",
-    "detail": "INCI du marché : PARFUM ou FRAGRANCE présent, la valeur globale « Oui » ne vaut pas pour la formule de ce marché.",
+    "detail": "INCI du marché : PARFUM ou FRAGRANCE présent. La formule de ce marché diffère de la valeur globale « Oui ».",
     "markets": [
      "uk"
     ]
@@ -55826,7 +55826,7 @@
     "sku": "vichy_liftactiv_b3_serum",
     "attribute": "sans_alcool",
     "issue": "inci_local_different",
-    "detail": "INCI du marché : ALCOHOL DENAT. ou ETHANOL présent, la valeur globale « Oui » ne vaut pas pour la formule de ce marché.",
+    "detail": "INCI du marché : ALCOHOL DENAT. ou ETHANOL présent. La formule de ce marché diffère de la valeur globale « Oui ».",
     "markets": [
      "uk"
     ]
@@ -55835,7 +55835,7 @@
     "sku": "vichy_liftactiv_b3_serum",
     "attribute": "compatible_sous_spf",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -55877,7 +55877,7 @@
     "sku": "vichy_liftactiv_collagen16_serum",
     "attribute": "sans_parfum",
     "issue": "inci_local_different",
-    "detail": "INCI du marché : PARFUM ou FRAGRANCE absent, la valeur globale « Non » ne vaut pas pour la formule de ce marché.",
+    "detail": "INCI du marché : PARFUM ou FRAGRANCE absent. La formule de ce marché diffère de la valeur globale « Non ».",
     "markets": [
      "es"
     ]
@@ -55886,7 +55886,7 @@
     "sku": "vichy_liftactiv_collagen16_serum",
     "attribute": "compatible_sous_spf",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -55900,7 +55900,7 @@
     "sku": "vichy_liftactiv_collagen16_serum",
     "attribute": "peau_sensible",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -55956,7 +55956,7 @@
     "sku": "vichy_liftactiv_vitc",
     "attribute": "sans_parfum",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -55970,7 +55970,7 @@
     "sku": "vichy_liftactiv_vitc",
     "attribute": "sans_alcool",
     "issue": "inci_local_different",
-    "detail": "INCI du marché : ALCOHOL DENAT. ou ETHANOL absent, la valeur globale « Non » ne vaut pas pour la formule de ce marché.",
+    "detail": "INCI du marché : ALCOHOL DENAT. ou ETHANOL absent. La formule de ce marché diffère de la valeur globale « Non ».",
     "markets": [
      "uk",
      "es"
@@ -56008,7 +56008,7 @@
     "sku": "vichy_mineral89_serum",
     "attribute": "peau_sensible",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -56044,7 +56044,7 @@
     "sku": "vichy_mineral89_serum_recharge",
     "attribute": "compatible_sous_spf",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -56055,7 +56055,7 @@
     "sku": "vichy_mineral89_serum_recharge",
     "attribute": "peau_sensible",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
@@ -56164,7 +56164,7 @@
     "sku": "vichy_normaderm_serum",
     "attribute": "sans_parfum",
     "issue": "en_revue",
-    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, pas dans chaque marché.",
+    "detail": "Valeur globale « Oui » en revue rapide : à valider une fois dans la fiche globale, puis déclinée dans tous les marchés.",
     "markets": [
      "fr",
      "uk",
