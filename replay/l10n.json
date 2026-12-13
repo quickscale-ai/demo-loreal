@@ -1,7 +1,6 @@
 {
  "format": "geoenrich-replay/1",
  "mock": false,
- "generated_at": "2026-10-05T22:14:01+00:00",
  "data": {
   "note": "Pages et pick lists publiques capturées par marché ; référence annotée par un second modèle, plus grand que le moteur, sur la même page : illustratif.",
   "illustrative": {
@@ -7223,7 +7222,13 @@
      "c_81c48ce7ae0ccc1e",
      "c_0c04665797fc3dbb"
     ],
-    "reference": "Contours yeux"
+    "reference": "Contours yeux",
+    "draws": [
+     {
+      "label": "Contours yeux",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -7734,7 +7739,13 @@
      "c_48ae179219d2f089",
      "c_3b54bd2d71e518ca"
     ],
-    "reference": "Vitamine B5"
+    "reference": "Vitamine B5",
+    "draws": [
+     {
+      "label": "Vitamine B5",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_cicaplast_b5_serum",
@@ -8084,7 +8095,13 @@
      "c_c4903771e2e36ba9",
      "c_1e48903b8d63cf1a"
     ],
-    "reference": "Anti-taches"
+    "reference": "Anti-taches",
+    "draws": [
+     {
+      "label": "Anti-taches",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_mela_b3_serum",
@@ -8505,6 +8522,12 @@
      "c_252de05b9805c7da",
      "c_7d6276e9f5362573",
      "c_f9811a193a6cb17b"
+    ],
+    "draws": [
+     {
+      "label": "Éclat, taches, teint irrégulier",
+      "n": 3
+     }
     ]
    },
    {
@@ -8553,6 +8576,12 @@
      "c_252de05b9805c7da",
      "c_7d6276e9f5362573",
      "c_f9811a193a6cb17b"
+    ],
+    "draws": [
+     {
+      "label": "Abstention",
+      "n": 3
+     }
     ]
    },
    {
@@ -8894,6 +8923,12 @@
      "c_76a76218799535b8",
      "c_1235b1b9db3e628e",
      "c_2b6f582f18811346"
+    ],
+    "draws": [
+     {
+      "label": "Peaux mixtes à grasses",
+      "n": 3
+     }
     ]
    },
    {
@@ -10555,7 +10590,13 @@
      "c_929fda4fa7c9ecc8",
      "c_ec184e7f8c1277ef"
     ],
-    "reference": "Anti-taches"
+    "reference": "Anti-taches",
+    "draws": [
+     {
+      "label": "Anti-taches",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_b3_serum",
@@ -11763,6 +11804,12 @@
      "c_db11069b3078e6b6",
      "c_64c7b1fff09963f2",
      "c_edcbd7d2d157ba9b"
+    ],
+    "draws": [
+     {
+      "label": "Éclat, taches, teint irrégulier",
+      "n": 3
+     }
     ]
    },
    {
@@ -13824,6 +13871,12 @@
      "c_93fe7cd9b7d196c3",
      "c_0246fd38c2070043",
      "c_53422c7d4f46536c"
+    ],
+    "draws": [
+     {
+      "label": "All skin types",
+      "n": 3
+     }
     ]
    },
    {
@@ -13861,6 +13914,12 @@
      "c_93fe7cd9b7d196c3",
      "c_0246fd38c2070043",
      "c_53422c7d4f46536c"
+    ],
+    "draws": [
+     {
+      "label": "Ageing signs",
+      "n": 3
+     }
     ]
    },
    {
@@ -13948,6 +14007,12 @@
      "c_93fe7cd9b7d196c3",
      "c_0246fd38c2070043",
      "c_53422c7d4f46536c"
+    ],
+    "draws": [
+     {
+      "label": "Hyaluronic acid",
+      "n": 3
+     }
     ]
    },
    {
@@ -14261,6 +14326,12 @@
      "c_ce84d022612d88a9",
      "c_9e2c9e3584844377",
      "c_5da8067a21caf717"
+    ],
+    "draws": [
+     {
+      "label": "All skin types",
+      "n": 3
+     }
     ]
    },
    {
@@ -14298,6 +14369,12 @@
      "c_ce84d022612d88a9",
      "c_9e2c9e3584844377",
      "c_5da8067a21caf717"
+    ],
+    "draws": [
+     {
+      "label": "Ageing signs",
+      "n": 3
+     }
     ]
    },
    {
@@ -14385,6 +14462,12 @@
      "c_ce84d022612d88a9",
      "c_9e2c9e3584844377",
      "c_5da8067a21caf717"
+    ],
+    "draws": [
+     {
+      "label": "Hyaluronic acid",
+      "n": 3
+     }
     ]
    },
    {
@@ -14718,7 +14801,13 @@
      "c_b6e9d2dbc197c7d2",
      "c_0c3b13fd5c07ee43"
     ],
-    "reference": "Hydration"
+    "reference": "Hydration",
+    "draws": [
+     {
+      "label": "Hydration",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -14814,7 +14903,13 @@
      "c_b6e9d2dbc197c7d2",
      "c_0c3b13fd5c07ee43"
     ],
-    "reference": "Hyaluronic acid"
+    "reference": "Hyaluronic acid",
+    "draws": [
+     {
+      "label": "Hyaluronic acid",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -15122,6 +15217,12 @@
     ],
     "reference": [
      "All skin types"
+    ],
+    "draws": [
+     {
+      "label": "All skin types",
+      "n": 3
+     }
     ]
    },
    {
@@ -15160,7 +15261,13 @@
      "c_55dc33ec1eeafdbf",
      "c_9db8657fd6a2aaa2"
     ],
-    "reference": "Hydration"
+    "reference": "Hydration",
+    "draws": [
+     {
+      "label": "Hydration",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_cicaplast_b5_serum",
@@ -15256,7 +15363,13 @@
      "c_55dc33ec1eeafdbf",
      "c_9db8657fd6a2aaa2"
     ],
-    "reference": "Vitamin B5"
+    "reference": "Vitamin B5",
+    "draws": [
+     {
+      "label": "Vitamin B5",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_cicaplast_b5_serum",
@@ -15577,6 +15690,12 @@
     ],
     "reference": [
      "All skin types"
+    ],
+    "draws": [
+     {
+      "label": "All skin types",
+      "n": 3
+     }
     ]
    },
    {
@@ -15615,7 +15734,13 @@
      "c_69e0056d89f49e6e",
      "c_b5e28d1896c68678"
     ],
-    "reference": "Dark spots"
+    "reference": "Dark spots",
+    "draws": [
+     {
+      "label": "Dark spots",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_mela_b3_serum",
@@ -16002,6 +16127,12 @@
      "c_9c50cf96329d3142",
      "c_692bd86cf920165f",
      "c_4d52d14a5a5dc66a"
+    ],
+    "draws": [
+     {
+      "label": "All skin types",
+      "n": 3
+     }
     ]
    },
    {
@@ -16039,6 +16170,12 @@
      "c_9c50cf96329d3142",
      "c_692bd86cf920165f",
      "c_4d52d14a5a5dc66a"
+    ],
+    "draws": [
+     {
+      "label": "Dullness",
+      "n": 3
+     }
     ]
    },
    {
@@ -16098,6 +16235,12 @@
      "c_9c50cf96329d3142",
      "c_692bd86cf920165f",
      "c_4d52d14a5a5dc66a"
+    ],
+    "draws": [
+     {
+      "label": "Morning",
+      "n": 3
+     }
     ]
    },
    {
@@ -16135,6 +16278,12 @@
      "c_9c50cf96329d3142",
      "c_692bd86cf920165f",
      "c_4d52d14a5a5dc66a"
+    ],
+    "draws": [
+     {
+      "label": "Vitamin C",
+      "n": 3
+     }
     ]
    },
    {
@@ -16476,6 +16625,12 @@
      "c_c552bfc85f96ce76",
      "c_734651a85059a1e8",
      "c_9eb76a017d666279"
+    ],
+    "draws": [
+     {
+      "label": "Blemishes",
+      "n": 3
+     }
     ]
    },
    {
@@ -16535,6 +16690,12 @@
      "c_c552bfc85f96ce76",
      "c_734651a85059a1e8",
      "c_9eb76a017d666279"
+    ],
+    "draws": [
+     {
+      "label": "Evening",
+      "n": 3
+     }
     ]
    },
    {
@@ -16572,6 +16733,12 @@
      "c_c552bfc85f96ce76",
      "c_734651a85059a1e8",
      "c_9eb76a017d666279"
+    ],
+    "draws": [
+     {
+      "label": "Salicylic acid",
+      "n": 3
+     }
     ]
    },
    {
@@ -16879,6 +17046,12 @@
      "c_d2e589d740e924bf",
      "c_49a325618b6f90f4",
      "c_99f2272715bd7c2e"
+    ],
+    "draws": [
+     {
+      "label": "Sensitive skin",
+      "n": 3
+     }
     ]
    },
    {
@@ -16916,6 +17089,12 @@
      "c_d2e589d740e924bf",
      "c_49a325618b6f90f4",
      "c_99f2272715bd7c2e"
+    ],
+    "draws": [
+     {
+      "label": "Ageing signs",
+      "n": 3
+     }
     ]
    },
    {
@@ -16981,6 +17160,12 @@
      "c_d2e589d740e924bf",
      "c_49a325618b6f90f4",
      "c_99f2272715bd7c2e"
+    ],
+    "draws": [
+     {
+      "label": "Evening",
+      "n": 3
+     }
     ]
    },
    {
@@ -17322,6 +17507,12 @@
      "c_4a297cb01ee01da3",
      "c_374b29a0d17b3930",
      "c_31fce56c08253f61"
+    ],
+    "draws": [
+     {
+      "label": "All skin types",
+      "n": 3
+     }
     ]
    },
    {
@@ -17359,6 +17550,12 @@
      "c_4a297cb01ee01da3",
      "c_374b29a0d17b3930",
      "c_31fce56c08253f61"
+    ],
+    "draws": [
+     {
+      "label": "Hydration",
+      "n": 3
+     }
     ]
    },
    {
@@ -17759,6 +17956,12 @@
      "c_9f5acfcfbf73ad14",
      "c_62fb12050716e186",
      "c_993da3117e881a90"
+    ],
+    "draws": [
+     {
+      "label": "Hydration",
+      "n": 3
+     }
     ]
    },
    {
@@ -18140,6 +18343,12 @@
     ],
     "reference": [
      "All skin types"
+    ],
+    "draws": [
+     {
+      "label": "All skin types",
+      "n": 3
+     }
     ]
    },
    {
@@ -18178,7 +18387,13 @@
      "c_f76c73f4b10e62bb",
      "c_d8d7b7d4683e97c5"
     ],
-    "reference": "Dark spots"
+    "reference": "Dark spots",
+    "draws": [
+     {
+      "label": "Dark spots",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_b3_serum",
@@ -18586,6 +18801,12 @@
      "c_b7b12154dcdc81c0",
      "c_aaf38a9efdc573eb",
      "c_ebb7b7dae473e23b"
+    ],
+    "draws": [
+     {
+      "label": "Blemishes",
+      "n": 3
+     }
     ]
    },
    {
@@ -18667,6 +18888,12 @@
      "c_b7b12154dcdc81c0",
      "c_aaf38a9efdc573eb",
      "c_ebb7b7dae473e23b"
+    ],
+    "draws": [
+     {
+      "label": "Salicylic acid",
+      "n": 3
+     }
     ]
    },
    {
@@ -18973,6 +19200,12 @@
      "c_68b55087238827bf",
      "c_a55c33eba9b6512a",
      "c_3aa777e21d7b688f"
+    ],
+    "draws": [
+     {
+      "label": "All skin types",
+      "n": 3
+     }
     ]
    },
    {
@@ -19010,6 +19243,12 @@
      "c_68b55087238827bf",
      "c_a55c33eba9b6512a",
      "c_3aa777e21d7b688f"
+    ],
+    "draws": [
+     {
+      "label": "Ageing signs",
+      "n": 3
+     }
     ]
    },
    {
@@ -19103,6 +19342,12 @@
      "c_68b55087238827bf",
      "c_a55c33eba9b6512a",
      "c_3aa777e21d7b688f"
+    ],
+    "draws": [
+     {
+      "label": "Hyaluronic acid",
+      "n": 3
+     }
     ]
    },
    {
@@ -19419,6 +19664,12 @@
      "c_85a05e260833329c",
      "c_54da9c3b9abc2869",
      "c_e04fc952cce7b4d0"
+    ],
+    "draws": [
+     {
+      "label": "Dullness",
+      "n": 3
+     }
     ]
    },
    {
@@ -19512,6 +19763,12 @@
      "c_85a05e260833329c",
      "c_54da9c3b9abc2869",
      "c_e04fc952cce7b4d0"
+    ],
+    "draws": [
+     {
+      "label": "Vitamin C",
+      "n": 3
+     }
     ]
    },
    {
@@ -20096,7 +20353,13 @@
      "c_851f464ff2224f44",
      "c_8c5c0f06f6cb6f0d"
     ],
-    "reference": "Menopause"
+    "reference": "Menopause",
+    "draws": [
+     {
+      "label": "Ageing signs",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_neovadiol_meno5_biserum",
@@ -20497,6 +20760,12 @@
     ],
     "reference": [
      "All skin types"
+    ],
+    "draws": [
+     {
+      "label": "All skin types",
+      "n": 3
+     }
     ]
    },
    {
@@ -20535,7 +20804,13 @@
      "c_4ecea26a93a549f1",
      "c_ac7da8d8f5fa3396"
     ],
-    "reference": "Ageing signs"
+    "reference": "Ageing signs",
+    "draws": [
+     {
+      "label": "Ageing signs",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_collagen16_serum",
@@ -21191,6 +21466,12 @@
      "c_dd87d205483fdeaf",
      "c_aa42df7a1fb844d8",
      "c_f0853cebea275743"
+    ],
+    "draws": [
+     {
+      "label": "All Types",
+      "n": 3
+     }
     ]
    },
    {
@@ -21228,6 +21509,12 @@
      "c_dd87d205483fdeaf",
      "c_aa42df7a1fb844d8",
      "c_f0853cebea275743"
+    ],
+    "draws": [
+     {
+      "label": "Fine Lines & Wrinkles",
+      "n": 3
+     }
     ]
    },
    {
@@ -21287,6 +21574,12 @@
      "c_dd87d205483fdeaf",
      "c_aa42df7a1fb844d8",
      "c_f0853cebea275743"
+    ],
+    "draws": [
+     {
+      "label": "AM/PM",
+      "n": 3
+     }
     ]
    },
    {
@@ -21324,6 +21617,12 @@
      "c_dd87d205483fdeaf",
      "c_aa42df7a1fb844d8",
      "c_f0853cebea275743"
+    ],
+    "draws": [
+     {
+      "label": "Hyaluronic Acid",
+      "n": 3
+     }
     ]
    },
    {
@@ -21637,6 +21936,12 @@
      "c_c9a891c37f7b108e",
      "c_0971dfb3fbed62d4",
      "c_589884c072204363"
+    ],
+    "draws": [
+     {
+      "label": "All Types",
+      "n": 3
+     }
     ]
    },
    {
@@ -21674,6 +21979,12 @@
      "c_c9a891c37f7b108e",
      "c_0971dfb3fbed62d4",
      "c_589884c072204363"
+    ],
+    "draws": [
+     {
+      "label": "Fine Lines & Wrinkles",
+      "n": 3
+     }
     ]
    },
    {
@@ -21733,6 +22044,12 @@
      "c_c9a891c37f7b108e",
      "c_0971dfb3fbed62d4",
      "c_589884c072204363"
+    ],
+    "draws": [
+     {
+      "label": "AM/PM",
+      "n": 3
+     }
     ]
    },
    {
@@ -21770,6 +22087,12 @@
      "c_c9a891c37f7b108e",
      "c_0971dfb3fbed62d4",
      "c_589884c072204363"
+    ],
+    "draws": [
+     {
+      "label": "Hyaluronic Acid",
+      "n": 3
+     }
     ]
    },
    {
@@ -22103,7 +22426,13 @@
      "c_546df71e864155e9",
      "c_b1a4f45003cdc429"
     ],
-    "reference": "Dark Circles & Puffy Eyes"
+    "reference": "Dark Circles & Puffy Eyes",
+    "draws": [
+     {
+      "label": "Dark Circles & Puffy Eyes",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -22170,7 +22499,13 @@
      "c_546df71e864155e9",
      "c_b1a4f45003cdc429"
     ],
-    "reference": "AM/PM"
+    "reference": "AM/PM",
+    "draws": [
+     {
+      "label": "AM/PM",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -22208,7 +22543,13 @@
      "c_546df71e864155e9",
      "c_b1a4f45003cdc429"
     ],
-    "reference": "Hyaluronic Acid"
+    "reference": "Hyaluronic Acid",
+    "draws": [
+     {
+      "label": "Hyaluronic Acid",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -22781,6 +23122,12 @@
     ],
     "reference": [
      "All Types"
+    ],
+    "draws": [
+     {
+      "label": "All Types",
+      "n": 3
+     }
     ]
    },
    {
@@ -22819,7 +23166,13 @@
      "c_0376c7c6747b319c",
      "c_06f6de6460918f37"
     ],
-    "reference": "Dark Spots"
+    "reference": "Dark Spots",
+    "draws": [
+     {
+      "label": "Dark Spots",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_mela_b3_serum",
@@ -22880,7 +23233,13 @@
      "c_0376c7c6747b319c",
      "c_06f6de6460918f37"
     ],
-    "reference": "AM/PM"
+    "reference": "AM/PM",
+    "draws": [
+     {
+      "label": "AM/PM",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_mela_b3_serum",
@@ -23221,6 +23580,12 @@
      "c_c7a6eab154a16478",
      "c_93330bb19a6230b0",
      "c_1a6e1820f522bb9e"
+    ],
+    "draws": [
+     {
+      "label": "All Types",
+      "n": 3
+     }
     ]
    },
    {
@@ -23258,6 +23623,12 @@
      "c_c7a6eab154a16478",
      "c_93330bb19a6230b0",
      "c_1a6e1820f522bb9e"
+    ],
+    "draws": [
+     {
+      "label": "Dull Skin",
+      "n": 3
+     }
     ]
    },
    {
@@ -23317,6 +23688,12 @@
      "c_c7a6eab154a16478",
      "c_93330bb19a6230b0",
      "c_1a6e1820f522bb9e"
+    ],
+    "draws": [
+     {
+      "label": "AM",
+      "n": 3
+     }
     ]
    },
    {
@@ -23354,6 +23731,12 @@
      "c_c7a6eab154a16478",
      "c_93330bb19a6230b0",
      "c_1a6e1820f522bb9e"
+    ],
+    "draws": [
+     {
+      "label": "Vitamin C",
+      "n": 3
+     }
     ]
    },
    {
@@ -23662,6 +24045,12 @@
      "c_0815d802c8e110e8",
      "c_0e4d66f74f5dcfaf",
      "c_f685a22dde175cfe"
+    ],
+    "draws": [
+     {
+      "label": "Oily, Acne Prone",
+      "n": 3
+     }
     ]
    },
    {
@@ -23699,6 +24088,12 @@
      "c_0815d802c8e110e8",
      "c_0e4d66f74f5dcfaf",
      "c_f685a22dde175cfe"
+    ],
+    "draws": [
+     {
+      "label": "Acne",
+      "n": 3
+     }
     ]
    },
    {
@@ -23758,6 +24153,12 @@
      "c_0815d802c8e110e8",
      "c_0e4d66f74f5dcfaf",
      "c_f685a22dde175cfe"
+    ],
+    "draws": [
+     {
+      "label": "AM/PM",
+      "n": 3
+     }
     ]
    },
    {
@@ -23795,6 +24196,12 @@
      "c_0815d802c8e110e8",
      "c_0e4d66f74f5dcfaf",
      "c_f685a22dde175cfe"
+    ],
+    "draws": [
+     {
+      "label": "Salicylic Acid",
+      "n": 3
+     }
     ]
    },
    {
@@ -24101,6 +24508,12 @@
      "c_3c7410345a170d38",
      "c_425d670056e01e56",
      "c_8b7aae11722e6eb8"
+    ],
+    "draws": [
+     {
+      "label": "All Types",
+      "n": 3
+     }
     ]
    },
    {
@@ -24138,6 +24551,12 @@
      "c_3c7410345a170d38",
      "c_425d670056e01e56",
      "c_8b7aae11722e6eb8"
+    ],
+    "draws": [
+     {
+      "label": "Anti-Aging",
+      "n": 3
+     }
     ]
    },
    {
@@ -24175,6 +24594,12 @@
      "c_3c7410345a170d38",
      "c_425d670056e01e56",
      "c_8b7aae11722e6eb8"
+    ],
+    "draws": [
+     {
+      "label": "Lightweight Liquid",
+      "n": 3
+     }
     ]
    },
    {
@@ -24212,6 +24637,12 @@
      "c_3c7410345a170d38",
      "c_425d670056e01e56",
      "c_8b7aae11722e6eb8"
+    ],
+    "draws": [
+     {
+      "label": "PM",
+      "n": 3
+     }
     ]
    },
    {
@@ -24546,6 +24977,12 @@
      "c_faf7df842dd752b1",
      "c_912d52d492dd2799",
      "c_da446cea93e03765"
+    ],
+    "draws": [
+     {
+      "label": "All Types",
+      "n": 3
+     }
     ]
    },
    {
@@ -24583,6 +25020,12 @@
      "c_faf7df842dd752b1",
      "c_912d52d492dd2799",
      "c_da446cea93e03765"
+    ],
+    "draws": [
+     {
+      "label": "Hydration",
+      "n": 3
+     }
     ]
    },
    {
@@ -24648,6 +25091,12 @@
      "c_faf7df842dd752b1",
      "c_912d52d492dd2799",
      "c_da446cea93e03765"
+    ],
+    "draws": [
+     {
+      "label": "AM/PM",
+      "n": 3
+     }
     ]
    },
    {
@@ -25242,6 +25691,12 @@
     ],
     "reference": [
      "All Types"
+    ],
+    "draws": [
+     {
+      "label": "All Types",
+      "n": 3
+     }
     ]
    },
    {
@@ -25280,7 +25735,13 @@
      "c_78abaa364292a2c2",
      "c_243aa8555b06c02c"
     ],
-    "reference": "Dark Spots"
+    "reference": "Dark Spots",
+    "draws": [
+     {
+      "label": "Dark Spots",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_b3_serum",
@@ -25341,7 +25802,13 @@
      "c_78abaa364292a2c2",
      "c_243aa8555b06c02c"
     ],
-    "reference": "AM/PM"
+    "reference": "AM/PM",
+    "draws": [
+     {
+      "label": "AM/PM",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_b3_serum",
@@ -25709,6 +26176,12 @@
      "c_e1340282bbe89c01",
      "c_a5d7440e7fa61ba5",
      "c_34ed31771d23dd7d"
+    ],
+    "draws": [
+     {
+      "label": "Acne",
+      "n": 3
+     }
     ]
    },
    {
@@ -25790,6 +26263,12 @@
      "c_e1340282bbe89c01",
      "c_a5d7440e7fa61ba5",
      "c_34ed31771d23dd7d"
+    ],
+    "draws": [
+     {
+      "label": "Salicylic Acid",
+      "n": 3
+     }
     ]
    },
    {
@@ -26096,6 +26575,12 @@
      "c_df3cd30e01bfd0b6",
      "c_c4e5878b37d3bdaa",
      "c_cedd44202225ed1a"
+    ],
+    "draws": [
+     {
+      "label": "All Types",
+      "n": 3
+     }
     ]
    },
    {
@@ -26133,6 +26618,12 @@
      "c_df3cd30e01bfd0b6",
      "c_c4e5878b37d3bdaa",
      "c_cedd44202225ed1a"
+    ],
+    "draws": [
+     {
+      "label": "Fine Lines & Wrinkles",
+      "n": 3
+     }
     ]
    },
    {
@@ -26170,6 +26661,12 @@
      "c_df3cd30e01bfd0b6",
      "c_c4e5878b37d3bdaa",
      "c_cedd44202225ed1a"
+    ],
+    "draws": [
+     {
+      "label": "Lightweight Liquid",
+      "n": 3
+     }
     ]
    },
    {
@@ -26207,6 +26704,12 @@
      "c_df3cd30e01bfd0b6",
      "c_c4e5878b37d3bdaa",
      "c_cedd44202225ed1a"
+    ],
+    "draws": [
+     {
+      "label": "AM/PM",
+      "n": 3
+     }
     ]
    },
    {
@@ -26244,6 +26747,12 @@
      "c_df3cd30e01bfd0b6",
      "c_c4e5878b37d3bdaa",
      "c_cedd44202225ed1a"
+    ],
+    "draws": [
+     {
+      "label": "Hyaluronic Acid",
+      "n": 3
+     }
     ]
    },
    {
@@ -26560,6 +27069,12 @@
      "c_f7a6bbb56742acc3",
      "c_3ba3a875915ad01c",
      "c_16c39431016d732c"
+    ],
+    "draws": [
+     {
+      "label": "Dull Skin",
+      "n": 3
+     }
     ]
    },
    {
@@ -26597,6 +27112,12 @@
      "c_f7a6bbb56742acc3",
      "c_3ba3a875915ad01c",
      "c_16c39431016d732c"
+    ],
+    "draws": [
+     {
+      "label": "Lightweight Liquid",
+      "n": 3
+     }
     ]
    },
    {
@@ -26634,6 +27155,12 @@
      "c_f7a6bbb56742acc3",
      "c_3ba3a875915ad01c",
      "c_16c39431016d732c"
+    ],
+    "draws": [
+     {
+      "label": "AM",
+      "n": 3
+     }
     ]
    },
    {
@@ -26671,6 +27198,12 @@
      "c_f7a6bbb56742acc3",
      "c_3ba3a875915ad01c",
      "c_16c39431016d732c"
+    ],
+    "draws": [
+     {
+      "label": "Vitamin C",
+      "n": 3
+     }
     ]
    },
    {
@@ -27269,7 +27802,17 @@
      "c_c31a88a21e7f647c",
      "c_94c63f594b133be2"
     ],
-    "reference": "Menopause"
+    "reference": "Menopause",
+    "draws": [
+     {
+      "label": "Fine Lines & Wrinkles",
+      "n": 2
+     },
+     {
+      "label": "Anti-Aging",
+      "n": 1
+     }
+    ]
    },
    {
     "sku": "vichy_neovadiol_meno5_biserum",
@@ -27330,7 +27873,13 @@
      "c_c31a88a21e7f647c",
      "c_94c63f594b133be2"
     ],
-    "reference": "AM/PM"
+    "reference": "AM/PM",
+    "draws": [
+     {
+      "label": "AM/PM",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_neovadiol_meno5_biserum",
@@ -27679,6 +28228,12 @@
     ],
     "reference": [
      "All Types"
+    ],
+    "draws": [
+     {
+      "label": "All Types",
+      "n": 3
+     }
     ]
    },
    {
@@ -27717,7 +28272,17 @@
      "c_959b8db590d9ed6d",
      "c_368485659b58b8a5"
     ],
-    "reference": "Anti-Aging"
+    "reference": "Anti-Aging",
+    "draws": [
+     {
+      "label": "Fine Lines & Wrinkles",
+      "n": 2
+     },
+     {
+      "label": "Anti-Aging",
+      "n": 1
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_collagen16_serum",
@@ -27778,7 +28343,13 @@
      "c_959b8db590d9ed6d",
      "c_368485659b58b8a5"
     ],
-    "reference": "AM/PM"
+    "reference": "AM/PM",
+    "draws": [
+     {
+      "label": "AM/PM",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_collagen16_serum",
@@ -28410,6 +28981,12 @@
      "c_c190a9b99d4c88fc",
      "c_3b3af6e006904108",
      "c_311f6396631f6e7c"
+    ],
+    "draws": [
+     {
+      "label": "Anti-Aging",
+      "n": 3
+     }
     ]
    },
    {
@@ -28469,6 +29046,12 @@
      "c_c190a9b99d4c88fc",
      "c_3b3af6e006904108",
      "c_311f6396631f6e7c"
+    ],
+    "draws": [
+     {
+      "label": "Morgens und abends",
+      "n": 3
+     }
     ]
    },
    {
@@ -28506,6 +29089,12 @@
      "c_c190a9b99d4c88fc",
      "c_3b3af6e006904108",
      "c_311f6396631f6e7c"
+    ],
+    "draws": [
+     {
+      "label": "Hyaluronsäure",
+      "n": 3
+     }
     ]
    },
    {
@@ -28840,6 +29429,12 @@
      "c_cc78de0613fb96d6",
      "c_30688bd385cb9a77",
      "c_f205c76521522eb0"
+    ],
+    "draws": [
+     {
+      "label": "Anti-Aging",
+      "n": 3
+     }
     ]
    },
    {
@@ -28899,6 +29494,12 @@
      "c_cc78de0613fb96d6",
      "c_30688bd385cb9a77",
      "c_f205c76521522eb0"
+    ],
+    "draws": [
+     {
+      "label": "Morgens und abends",
+      "n": 3
+     }
     ]
    },
    {
@@ -28936,6 +29537,12 @@
      "c_cc78de0613fb96d6",
      "c_30688bd385cb9a77",
      "c_f205c76521522eb0"
+    ],
+    "draws": [
+     {
+      "label": "Hyaluronsäure",
+      "n": 3
+     }
     ]
    },
    {
@@ -29251,7 +29858,13 @@
      "c_a33223f69be5257e",
      "c_5023856a07b087d2"
     ],
-    "reference": "Anti-Aging"
+    "reference": "Anti-Aging",
+    "draws": [
+     {
+      "label": "Abstention",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -29278,7 +29891,17 @@
      "c_a33223f69be5257e",
      "c_5023856a07b087d2"
     ],
-    "reference": "Leichte Textur"
+    "reference": "Leichte Textur",
+    "draws": [
+     {
+      "label": "Abstention",
+      "n": 2
+     },
+     {
+      "label": "Leichte Gel-Textur",
+      "n": 1
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -29316,7 +29939,13 @@
      "c_a33223f69be5257e",
      "c_5023856a07b087d2"
     ],
-    "reference": "Morgens und abends"
+    "reference": "Morgens und abends",
+    "draws": [
+     {
+      "label": "Morgens und abends",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -29354,7 +29983,13 @@
      "c_a33223f69be5257e",
      "c_5023856a07b087d2"
     ],
-    "reference": "Hyaluronsäure"
+    "reference": "Hyaluronsäure",
+    "draws": [
+     {
+      "label": "Hyaluronsäure",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -29691,7 +30326,13 @@
      "c_aa677ad451f925d2",
      "c_b9ee1815244459e8"
     ],
-    "reference": null
+    "reference": null,
+    "draws": [
+     {
+      "label": "Feuchtigkeitspflege",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_cicaplast_b5_serum",
@@ -29758,7 +30399,13 @@
      "c_aa677ad451f925d2",
      "c_b9ee1815244459e8"
     ],
-    "reference": "Morgens und/oder abends"
+    "reference": "Morgens und/oder abends",
+    "draws": [
+     {
+      "label": "Morgens und/oder abends",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_cicaplast_b5_serum",
@@ -29796,7 +30443,13 @@
      "c_aa677ad451f925d2",
      "c_b9ee1815244459e8"
     ],
-    "reference": "Vitamin B5"
+    "reference": "Vitamin B5",
+    "draws": [
+     {
+      "label": "Vitamin B5",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_cicaplast_b5_serum",
@@ -30139,7 +30792,13 @@
      "c_9afc12a2e5fe4f73",
      "c_96a8b4ea8d19af1d"
     ],
-    "reference": "Pigmentflecken"
+    "reference": "Pigmentflecken",
+    "draws": [
+     {
+      "label": "Pigmentflecken",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_mela_b3_serum",
@@ -30200,7 +30859,13 @@
      "c_9afc12a2e5fe4f73",
      "c_96a8b4ea8d19af1d"
     ],
-    "reference": "Morgens und/oder abends"
+    "reference": "Morgens und/oder abends",
+    "draws": [
+     {
+      "label": "Morgens und/oder abends",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_mela_b3_serum",
@@ -30238,7 +30903,13 @@
      "c_9afc12a2e5fe4f73",
      "c_96a8b4ea8d19af1d"
     ],
-    "reference": "MELASYL™"
+    "reference": "MELASYL™",
+    "draws": [
+     {
+      "label": "Niacinamid",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_mela_b3_serum",
@@ -30560,6 +31231,12 @@
      "c_7351846d4c536498",
      "c_96956b0e20894a18",
      "c_8c4b1e456b391780"
+    ],
+    "draws": [
+     {
+      "label": "Abstention",
+      "n": 3
+     }
     ]
    },
    {
@@ -30619,6 +31296,12 @@
      "c_7351846d4c536498",
      "c_96956b0e20894a18",
      "c_8c4b1e456b391780"
+    ],
+    "draws": [
+     {
+      "label": "Morgens und/oder abends",
+      "n": 3
+     }
     ]
    },
    {
@@ -30656,6 +31339,12 @@
      "c_7351846d4c536498",
      "c_96956b0e20894a18",
      "c_8c4b1e456b391780"
+    ],
+    "draws": [
+     {
+      "label": "Vitamin C",
+      "n": 3
+     }
     ]
    },
    {
@@ -30990,6 +31679,12 @@
      "c_13e045999c3b5d9d",
      "c_bb016611c3cbafea",
      "c_b983c67525555728"
+    ],
+    "draws": [
+     {
+      "label": "Unreinheiten",
+      "n": 3
+     }
     ]
    },
    {
@@ -31049,6 +31744,12 @@
      "c_13e045999c3b5d9d",
      "c_bb016611c3cbafea",
      "c_b983c67525555728"
+    ],
+    "draws": [
+     {
+      "label": "Abends",
+      "n": 3
+     }
     ]
    },
    {
@@ -31086,6 +31787,12 @@
      "c_13e045999c3b5d9d",
      "c_bb016611c3cbafea",
      "c_b983c67525555728"
+    ],
+    "draws": [
+     {
+      "label": "Salicylsäure",
+      "n": 3
+     }
     ]
    },
    {
@@ -31420,6 +32127,12 @@
      "c_13b20dc497cbcfc1",
      "c_ce45d4c5510b2e9b",
      "c_125ecceeb611867c"
+    ],
+    "draws": [
+     {
+      "label": "Falten",
+      "n": 3
+     }
     ]
    },
    {
@@ -31485,6 +32198,12 @@
      "c_13b20dc497cbcfc1",
      "c_ce45d4c5510b2e9b",
      "c_125ecceeb611867c"
+    ],
+    "draws": [
+     {
+      "label": "Morgens und/oder abends",
+      "n": 3
+     }
     ]
    },
    {
@@ -31522,6 +32241,12 @@
      "c_13b20dc497cbcfc1",
      "c_ce45d4c5510b2e9b",
      "c_125ecceeb611867c"
+    ],
+    "draws": [
+     {
+      "label": "Pures Retinol",
+      "n": 3
+     }
     ]
    },
    {
@@ -31856,6 +32581,12 @@
      "c_c91340e7d0261380",
      "c_6f80cb5922f7e251",
      "c_cd3cfcb59efc61cc"
+    ],
+    "draws": [
+     {
+      "label": "Feuchtigkeitspflege",
+      "n": 3
+     }
     ]
    },
    {
@@ -31893,6 +32624,12 @@
      "c_c91340e7d0261380",
      "c_6f80cb5922f7e251",
      "c_cd3cfcb59efc61cc"
+    ],
+    "draws": [
+     {
+      "label": "Leichte Gel-Textur",
+      "n": 3
+     }
     ]
    },
    {
@@ -31930,6 +32667,12 @@
      "c_c91340e7d0261380",
      "c_6f80cb5922f7e251",
      "c_cd3cfcb59efc61cc"
+    ],
+    "draws": [
+     {
+      "label": "Morgens und abends",
+      "n": 3
+     }
     ]
    },
    {
@@ -32274,6 +33017,12 @@
      "c_74b8da046f1fab6b",
      "c_16fec3eac02af635",
      "c_72e753bbb3458400"
+    ],
+    "draws": [
+     {
+      "label": "Feuchtigkeitspflege",
+      "n": 3
+     }
     ]
    },
    {
@@ -32311,6 +33060,12 @@
      "c_74b8da046f1fab6b",
      "c_16fec3eac02af635",
      "c_72e753bbb3458400"
+    ],
+    "draws": [
+     {
+      "label": "Leichte Gel-Textur",
+      "n": 3
+     }
     ]
    },
    {
@@ -32348,6 +33103,12 @@
      "c_74b8da046f1fab6b",
      "c_16fec3eac02af635",
      "c_72e753bbb3458400"
+    ],
+    "draws": [
+     {
+      "label": "Morgens und abends",
+      "n": 3
+     }
     ]
    },
    {
@@ -32701,7 +33462,13 @@
      "c_e7d3258c25978470",
      "c_6a3891487e27b722"
     ],
-    "reference": "Pigmentflecken"
+    "reference": "Pigmentflecken",
+    "draws": [
+     {
+      "label": "Pigmentflecken",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_b3_serum",
@@ -32762,7 +33529,13 @@
      "c_e7d3258c25978470",
      "c_6a3891487e27b722"
     ],
-    "reference": "Morgens und abends"
+    "reference": "Morgens und abends",
+    "draws": [
+     {
+      "label": "Morgens und abends",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_b3_serum",
@@ -32800,7 +33573,13 @@
      "c_e7d3258c25978470",
      "c_6a3891487e27b722"
     ],
-    "reference": "MELASYL™"
+    "reference": "MELASYL™",
+    "draws": [
+     {
+      "label": "Niacinamid",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_b3_serum",
@@ -33132,6 +33911,12 @@
      "c_c0330dbe834df55f",
      "c_d122e6ec3a49e603",
      "c_c906e931e01f7eed"
+    ],
+    "draws": [
+     {
+      "label": "Unreinheiten",
+      "n": 3
+     }
     ]
    },
    {
@@ -33213,6 +33998,12 @@
      "c_c0330dbe834df55f",
      "c_d122e6ec3a49e603",
      "c_c906e931e01f7eed"
+    ],
+    "draws": [
+     {
+      "label": "Salicylsäure",
+      "n": 3
+     }
     ]
    },
    {
@@ -33540,6 +34331,12 @@
      "c_f26550bb61973d03",
      "c_16061959b9113511",
      "c_e6825f63a54b53f4"
+    ],
+    "draws": [
+     {
+      "label": "Anti-Aging",
+      "n": 3
+     }
     ]
    },
    {
@@ -33605,6 +34402,12 @@
      "c_f26550bb61973d03",
      "c_16061959b9113511",
      "c_e6825f63a54b53f4"
+    ],
+    "draws": [
+     {
+      "label": "Morgens und abends",
+      "n": 3
+     }
     ]
    },
    {
@@ -33642,6 +34445,12 @@
      "c_f26550bb61973d03",
      "c_16061959b9113511",
      "c_e6825f63a54b53f4"
+    ],
+    "draws": [
+     {
+      "label": "Hyaluronsäure",
+      "n": 3
+     }
     ]
    },
    {
@@ -33940,6 +34749,16 @@
      "c_ee5b81ff1ac1c261",
      "c_07767da718496fd7",
      "c_0b5a4550a2ed6acb"
+    ],
+    "draws": [
+     {
+      "label": "Abstention",
+      "n": 2
+     },
+     {
+      "label": "Anti-Aging",
+      "n": 1
+     }
     ]
    },
    {
@@ -34033,6 +34852,12 @@
      "c_ee5b81ff1ac1c261",
      "c_07767da718496fd7",
      "c_0b5a4550a2ed6acb"
+    ],
+    "draws": [
+     {
+      "label": "Vitamin C",
+      "n": 3
+     }
     ]
    },
    {
@@ -34370,7 +35195,13 @@
      "c_60ef441d34a0475e",
      "c_b1c004728db7a08c"
     ],
-    "reference": "Anti-Aging"
+    "reference": "Anti-Aging",
+    "draws": [
+     {
+      "label": "Anti-Aging",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_creme_spf30",
@@ -34431,7 +35262,13 @@
      "c_60ef441d34a0475e",
      "c_b1c004728db7a08c"
     ],
-    "reference": "Morgens und abends"
+    "reference": "Morgens und abends",
+    "draws": [
+     {
+      "label": "Morgens und abends",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_creme_spf30",
@@ -34469,7 +35306,13 @@
      "c_60ef441d34a0475e",
      "c_b1c004728db7a08c"
     ],
-    "reference": "Hyaluronsäure"
+    "reference": "Hyaluronsäure",
+    "draws": [
+     {
+      "label": "Hyaluronsäure",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_creme_spf30",
@@ -34806,7 +35649,13 @@
      "c_45432df5f4e34aa9",
      "c_6d0dad35f101dad0"
     ],
-    "reference": "Anti-Aging"
+    "reference": "Anti-Aging",
+    "draws": [
+     {
+      "label": "Anti-Aging",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_neovadiol_meno5_biserum",
@@ -34867,7 +35716,13 @@
      "c_45432df5f4e34aa9",
      "c_6d0dad35f101dad0"
     ],
-    "reference": "Morgens und abends"
+    "reference": "Morgens und abends",
+    "draws": [
+     {
+      "label": "Morgens und abends",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_neovadiol_meno5_biserum",
@@ -35238,7 +36093,13 @@
      "c_a20ca42a4219656b",
      "c_7f8e9d19773a188e"
     ],
-    "reference": "Anti-Aging"
+    "reference": "Anti-Aging",
+    "draws": [
+     {
+      "label": "Anti-Aging",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_collagen16_serum",
@@ -35299,7 +36160,13 @@
      "c_a20ca42a4219656b",
      "c_7f8e9d19773a188e"
     ],
-    "reference": "Morgens und abends"
+    "reference": "Morgens und abends",
+    "draws": [
+     {
+      "label": "Morgens und abends",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_collagen16_serum",
@@ -35924,6 +36791,12 @@
      "c_0da5c6b3cb9cc3af",
      "c_920a5c83b7430aba",
      "c_a9e12e15cc4d73a0"
+    ],
+    "draws": [
+     {
+      "label": "Signos de envejecimiento",
+      "n": 3
+     }
     ]
    },
    {
@@ -35983,6 +36856,12 @@
      "c_0da5c6b3cb9cc3af",
      "c_920a5c83b7430aba",
      "c_a9e12e15cc4d73a0"
+    ],
+    "draws": [
+     {
+      "label": "Mañana y noche",
+      "n": 3
+     }
     ]
    },
    {
@@ -36020,6 +36899,12 @@
      "c_0da5c6b3cb9cc3af",
      "c_920a5c83b7430aba",
      "c_a9e12e15cc4d73a0"
+    ],
+    "draws": [
+     {
+      "label": "Ácido hialurónico",
+      "n": 3
+     }
     ]
    },
    {
@@ -36354,6 +37239,12 @@
      "c_de0ff978721de072",
      "c_cd2355cad4a98646",
      "c_2e33cd31493f0834"
+    ],
+    "draws": [
+     {
+      "label": "Signos de envejecimiento",
+      "n": 3
+     }
     ]
    },
    {
@@ -36413,6 +37304,12 @@
      "c_de0ff978721de072",
      "c_cd2355cad4a98646",
      "c_2e33cd31493f0834"
+    ],
+    "draws": [
+     {
+      "label": "Mañana y noche",
+      "n": 3
+     }
     ]
    },
    {
@@ -36450,6 +37347,12 @@
      "c_de0ff978721de072",
      "c_cd2355cad4a98646",
      "c_2e33cd31493f0834"
+    ],
+    "draws": [
+     {
+      "label": "Ácido hialurónico",
+      "n": 3
+     }
     ]
    },
    {
@@ -36763,7 +37666,13 @@
      "c_7227269733d503c3",
      "c_8a95c73e5bf173d2"
     ],
-    "reference": null
+    "reference": null,
+    "draws": [
+     {
+      "label": "Abstention",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -36790,7 +37699,13 @@
      "c_7227269733d503c3",
      "c_8a95c73e5bf173d2"
     ],
-    "reference": "Textura sérum-gel"
+    "reference": "Textura sérum-gel",
+    "draws": [
+     {
+      "label": "Abstention",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -36828,7 +37743,13 @@
      "c_7227269733d503c3",
      "c_8a95c73e5bf173d2"
     ],
-    "reference": "Mañana y noche"
+    "reference": "Mañana y noche",
+    "draws": [
+     {
+      "label": "Mañana y noche",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -36866,7 +37787,13 @@
      "c_7227269733d503c3",
      "c_8a95c73e5bf173d2"
     ],
-    "reference": "Ácido hialurónico"
+    "reference": "Ácido hialurónico",
+    "draws": [
+     {
+      "label": "Ácido hialurónico",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -37203,7 +38130,13 @@
      "c_ac24f0c855bfc13c",
      "c_8012b8f5eebf21bd"
     ],
-    "reference": "Hidratación"
+    "reference": "Hidratación",
+    "draws": [
+     {
+      "label": "Hidratación",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_cicaplast_b5_serum",
@@ -37270,7 +38203,13 @@
      "c_ac24f0c855bfc13c",
      "c_8012b8f5eebf21bd"
     ],
-    "reference": "Mañana y noche"
+    "reference": "Mañana y noche",
+    "draws": [
+     {
+      "label": "Mañana y noche",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_cicaplast_b5_serum",
@@ -37308,7 +38247,13 @@
      "c_ac24f0c855bfc13c",
      "c_8012b8f5eebf21bd"
     ],
-    "reference": "Vitamina B5"
+    "reference": "Vitamina B5",
+    "draws": [
+     {
+      "label": "Vitamina B5",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_cicaplast_b5_serum",
@@ -37651,7 +38596,13 @@
      "c_40d878d11e24adce",
      "c_78f5938cbcf18819"
     ],
-    "reference": "Hiperpigmentación"
+    "reference": "Hiperpigmentación",
+    "draws": [
+     {
+      "label": "Hiperpigmentación",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_mela_b3_serum",
@@ -37712,7 +38663,13 @@
      "c_40d878d11e24adce",
      "c_78f5938cbcf18819"
     ],
-    "reference": "Mañana y/o noche"
+    "reference": "Mañana y/o noche",
+    "draws": [
+     {
+      "label": "Mañana y/o noche",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_mela_b3_serum",
@@ -37750,7 +38707,13 @@
      "c_40d878d11e24adce",
      "c_78f5938cbcf18819"
     ],
-    "reference": "Melasyl"
+    "reference": "Melasyl",
+    "draws": [
+     {
+      "label": "Niacinamida",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_mela_b3_serum",
@@ -38072,6 +39035,12 @@
      "c_5cfcf275b1fbb394",
      "c_6f74353c3a13649d",
      "c_98d28131bebf04de"
+    ],
+    "draws": [
+     {
+      "label": "Abstention",
+      "n": 3
+     }
     ]
    },
    {
@@ -38131,6 +39100,16 @@
      "c_5cfcf275b1fbb394",
      "c_6f74353c3a13649d",
      "c_98d28131bebf04de"
+    ],
+    "draws": [
+     {
+      "label": "Mañana",
+      "n": 2
+     },
+     {
+      "label": "Mañana y/o noche",
+      "n": 1
+     }
     ]
    },
    {
@@ -38168,6 +39147,12 @@
      "c_5cfcf275b1fbb394",
      "c_6f74353c3a13649d",
      "c_98d28131bebf04de"
+    ],
+    "draws": [
+     {
+      "label": "Vitamina C",
+      "n": 3
+     }
     ]
    },
    {
@@ -38502,6 +39487,12 @@
      "c_1d83dd6850708823",
      "c_4d90f8069a77b0eb",
      "c_b0a4f8a8dec4c55d"
+    ],
+    "draws": [
+     {
+      "label": "Acné",
+      "n": 3
+     }
     ]
    },
    {
@@ -38561,6 +39552,12 @@
      "c_1d83dd6850708823",
      "c_4d90f8069a77b0eb",
      "c_b0a4f8a8dec4c55d"
+    ],
+    "draws": [
+     {
+      "label": "Noche",
+      "n": 3
+     }
     ]
    },
    {
@@ -38598,6 +39595,12 @@
      "c_1d83dd6850708823",
      "c_4d90f8069a77b0eb",
      "c_b0a4f8a8dec4c55d"
+    ],
+    "draws": [
+     {
+      "label": "Ácido salicílico",
+      "n": 3
+     }
     ]
    },
    {
@@ -38932,6 +39935,16 @@
      "c_b469e1d496b07a1a",
      "c_f8ee71feaa39f2d6",
      "c_3e00240552bba344"
+    ],
+    "draws": [
+     {
+      "label": "Antiedad",
+      "n": 2
+     },
+     {
+      "label": "Signos de envejecimiento",
+      "n": 1
+     }
     ]
    },
    {
@@ -38997,6 +40010,12 @@
      "c_b469e1d496b07a1a",
      "c_f8ee71feaa39f2d6",
      "c_3e00240552bba344"
+    ],
+    "draws": [
+     {
+      "label": "Noche",
+      "n": 3
+     }
     ]
    },
    {
@@ -39359,6 +40378,12 @@
      "c_5de36409c40f767d",
      "c_226f10dc6449338b",
      "c_9b1b178985fe72d2"
+    ],
+    "draws": [
+     {
+      "label": "Hidratación",
+      "n": 3
+     }
     ]
    },
    {
@@ -39396,6 +40421,12 @@
      "c_5de36409c40f767d",
      "c_226f10dc6449338b",
      "c_9b1b178985fe72d2"
+    ],
+    "draws": [
+     {
+      "label": "Textura ligera, fresca y acuosa",
+      "n": 3
+     }
     ]
    },
    {
@@ -39433,6 +40464,12 @@
      "c_5de36409c40f767d",
      "c_226f10dc6449338b",
      "c_9b1b178985fe72d2"
+    ],
+    "draws": [
+     {
+      "label": "Mañana y noche",
+      "n": 3
+     }
     ]
    },
    {
@@ -40049,7 +41086,13 @@
      "c_454a989cc961514e",
      "c_09b969b74512a2d6"
     ],
-    "reference": "Hiperpigmentación"
+    "reference": "Hiperpigmentación",
+    "draws": [
+     {
+      "label": "Hiperpigmentación",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_b3_serum",
@@ -40110,7 +41153,13 @@
      "c_454a989cc961514e",
      "c_09b969b74512a2d6"
     ],
-    "reference": "Mañana y noche"
+    "reference": "Mañana y noche",
+    "draws": [
+     {
+      "label": "Mañana y noche",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_b3_serum",
@@ -40148,7 +41197,13 @@
      "c_454a989cc961514e",
      "c_09b969b74512a2d6"
     ],
-    "reference": "Niacinamida"
+    "reference": "Niacinamida",
+    "draws": [
+     {
+      "label": "Niacinamida",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_b3_serum",
@@ -40487,6 +41542,12 @@
      "c_0ebbbde55408e0ee",
      "c_e50d125f2228daf2",
      "c_ed8136f7f3b1f949"
+    ],
+    "draws": [
+     {
+      "label": "Acné",
+      "n": 3
+     }
     ]
    },
    {
@@ -40568,6 +41629,12 @@
      "c_0ebbbde55408e0ee",
      "c_e50d125f2228daf2",
      "c_ed8136f7f3b1f949"
+    ],
+    "draws": [
+     {
+      "label": "Ácido salicílico",
+      "n": 3
+     }
     ]
    },
    {
@@ -40902,6 +41969,16 @@
      "c_bbc18c671ad7f6c9",
      "c_709ae96f33b1262f",
      "c_5f911ddb3f730218"
+    ],
+    "draws": [
+     {
+      "label": "Signos de envejecimiento",
+      "n": 2
+     },
+     {
+      "label": "Antiedad",
+      "n": 1
+     }
     ]
    },
    {
@@ -40967,6 +42044,12 @@
      "c_bbc18c671ad7f6c9",
      "c_709ae96f33b1262f",
      "c_5f911ddb3f730218"
+    ],
+    "draws": [
+     {
+      "label": "Mañana y noche",
+      "n": 3
+     }
     ]
    },
    {
@@ -41004,6 +42087,12 @@
      "c_bbc18c671ad7f6c9",
      "c_709ae96f33b1262f",
      "c_5f911ddb3f730218"
+    ],
+    "draws": [
+     {
+      "label": "Ácido hialurónico",
+      "n": 3
+     }
     ]
    },
    {
@@ -41320,6 +42409,16 @@
      "c_76a5d416929785e6",
      "c_e6482af6e111f56d",
      "c_7053a469addf3e12"
+    ],
+    "draws": [
+     {
+      "label": "Signos de envejecimiento",
+      "n": 2
+     },
+     {
+      "label": "Abstention",
+      "n": 1
+     }
     ]
    },
    {
@@ -41413,6 +42512,12 @@
      "c_76a5d416929785e6",
      "c_e6482af6e111f56d",
      "c_7053a469addf3e12"
+    ],
+    "draws": [
+     {
+      "label": "Vitamina C",
+      "n": 3
+     }
     ]
    },
    {
@@ -41751,7 +42856,13 @@
      "c_6a0cdc51454848df",
      "c_f86cce7750ece367"
     ],
-    "reference": "Signos de envejecimiento"
+    "reference": "Signos de envejecimiento",
+    "draws": [
+     {
+      "label": "Signos de envejecimiento",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_creme_spf30",
@@ -41812,7 +42923,13 @@
      "c_6a0cdc51454848df",
      "c_f86cce7750ece367"
     ],
-    "reference": "Mañana y noche"
+    "reference": "Mañana y noche",
+    "draws": [
+     {
+      "label": "Mañana y noche",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_creme_spf30",
@@ -41850,7 +42967,13 @@
      "c_6a0cdc51454848df",
      "c_f86cce7750ece367"
     ],
-    "reference": "Ácido hialurónico"
+    "reference": "Ácido hialurónico",
+    "draws": [
+     {
+      "label": "Ácido hialurónico",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_creme_spf30",
@@ -42187,7 +43310,17 @@
      "c_c44a57ff32b75a08",
      "c_42e75cbd811ff3dd"
     ],
-    "reference": "Antiedad"
+    "reference": "Antiedad",
+    "draws": [
+     {
+      "label": "Signos de envejecimiento",
+      "n": 2
+     },
+     {
+      "label": "Antiedad",
+      "n": 1
+     }
+    ]
    },
    {
     "sku": "vichy_neovadiol_meno5_biserum",
@@ -42248,7 +43381,13 @@
      "c_c44a57ff32b75a08",
      "c_42e75cbd811ff3dd"
     ],
-    "reference": "Mañana y noche"
+    "reference": "Mañana y noche",
+    "draws": [
+     {
+      "label": "Mañana y noche",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_neovadiol_meno5_biserum",
@@ -42626,7 +43765,13 @@
      "c_4be325eb7c2ce125",
      "c_e75bb025f0e96ec5"
     ],
-    "reference": "Signos de envejecimiento"
+    "reference": "Signos de envejecimiento",
+    "draws": [
+     {
+      "label": "Signos de envejecimiento",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_collagen16_serum",
@@ -42676,7 +43821,13 @@
      "c_4be325eb7c2ce125",
      "c_e75bb025f0e96ec5"
     ],
-    "reference": "Mañana y noche"
+    "reference": "Mañana y noche",
+    "draws": [
+     {
+      "label": "Abstention",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_collagen16_serum",
@@ -43352,6 +44503,12 @@
      "c_54ffda25f958e38f",
      "c_ea1b636a5f96d8a1",
      "c_33def97a6e7864d1"
+    ],
+    "draws": [
+     {
+      "label": "Pela manhã e/ou à noite",
+      "n": 3
+     }
     ]
    },
    {
@@ -43389,6 +44546,12 @@
      "c_54ffda25f958e38f",
      "c_ea1b636a5f96d8a1",
      "c_33def97a6e7864d1"
+    ],
+    "draws": [
+     {
+      "label": "Ácido hialurônico",
+      "n": 3
+     }
     ]
    },
    {
@@ -43773,6 +44936,12 @@
      "c_50fe946d6641c7f9",
      "c_d6c9fb6677545658",
      "c_caaca97194c6089a"
+    ],
+    "draws": [
+     {
+      "label": "Pela manhã e/ou à noite",
+      "n": 3
+     }
     ]
    },
    {
@@ -43810,6 +44979,12 @@
      "c_50fe946d6641c7f9",
      "c_d6c9fb6677545658",
      "c_caaca97194c6089a"
+    ],
+    "draws": [
+     {
+      "label": "Ácido hialurônico",
+      "n": 3
+     }
     ]
    },
    {
@@ -44136,7 +45311,13 @@
      "c_0f1f0d8437b6ab03",
      "c_3680e91b8f8367af"
     ],
-    "reference": "Rugas"
+    "reference": "Rugas",
+    "draws": [
+     {
+      "label": "Rugas",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -44174,7 +45355,13 @@
      "c_0f1f0d8437b6ab03",
      "c_3680e91b8f8367af"
     ],
-    "reference": "Textura sérum leve e não oleosa"
+    "reference": "Textura sérum leve e não oleosa",
+    "draws": [
+     {
+      "label": "Textura sérum leve e não oleosa",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -44212,7 +45399,13 @@
      "c_0f1f0d8437b6ab03",
      "c_3680e91b8f8367af"
     ],
-    "reference": "De manhã e à noite"
+    "reference": "De manhã e à noite",
+    "draws": [
+     {
+      "label": "De manhã e à noite",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -44250,7 +45443,13 @@
      "c_0f1f0d8437b6ab03",
      "c_3680e91b8f8367af"
     ],
-    "reference": "Ácido hialurônico"
+    "reference": "Ácido hialurônico",
+    "draws": [
+     {
+      "label": "Ácido hialurônico",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_hyalu_b5_serum_yeux",
@@ -44645,7 +45844,13 @@
      "c_2f1fda986859e565",
      "c_eecb23bf63e53119"
     ],
-    "reference": "De manhã e à noite"
+    "reference": "De manhã e à noite",
+    "draws": [
+     {
+      "label": "De manhã e à noite",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_cicaplast_b5_serum",
@@ -44683,7 +45888,13 @@
      "c_2f1fda986859e565",
      "c_eecb23bf63e53119"
     ],
-    "reference": "Vitamina B5"
+    "reference": "Vitamina B5",
+    "draws": [
+     {
+      "label": "Vitamina B5",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_cicaplast_b5_serum",
@@ -45026,7 +46237,13 @@
      "c_da27d2dec55d20ec",
      "c_671dc1f95d213451"
     ],
-    "reference": "Manchas"
+    "reference": "Manchas",
+    "draws": [
+     {
+      "label": "Manchas",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_mela_b3_serum",
@@ -45087,7 +46304,13 @@
      "c_da27d2dec55d20ec",
      "c_671dc1f95d213451"
     ],
-    "reference": "De manhã e à noite"
+    "reference": "De manhã e à noite",
+    "draws": [
+     {
+      "label": "De manhã e à noite",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_mela_b3_serum",
@@ -45125,7 +46348,13 @@
      "c_da27d2dec55d20ec",
      "c_671dc1f95d213451"
     ],
-    "reference": "Niacinamida"
+    "reference": "Niacinamida",
+    "draws": [
+     {
+      "label": "Niacinamida",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "lrp_mela_b3_serum",
@@ -45458,6 +46687,12 @@
      "c_6821dd6074ff5e1d",
      "c_fb5e8d4cdda6451d",
      "c_50c99170966a440d"
+    ],
+    "draws": [
+     {
+      "label": "Luminosidade",
+      "n": 3
+     }
     ]
    },
    {
@@ -45517,6 +46752,12 @@
      "c_6821dd6074ff5e1d",
      "c_fb5e8d4cdda6451d",
      "c_50c99170966a440d"
+    ],
+    "draws": [
+     {
+      "label": "Pela manhã e/ou à noite",
+      "n": 3
+     }
     ]
    },
    {
@@ -45554,6 +46795,12 @@
      "c_6821dd6074ff5e1d",
      "c_fb5e8d4cdda6451d",
      "c_50c99170966a440d"
+    ],
+    "draws": [
+     {
+      "label": "Vitamina C",
+      "n": 3
+     }
     ]
    },
    {
@@ -45888,6 +47135,12 @@
      "c_0d5e54adb4ec355d",
      "c_80a8a98bb7a9d20d",
      "c_b9e46982d4ebb657"
+    ],
+    "draws": [
+     {
+      "label": "Acne",
+      "n": 3
+     }
     ]
    },
    {
@@ -45947,6 +47200,12 @@
      "c_0d5e54adb4ec355d",
      "c_80a8a98bb7a9d20d",
      "c_b9e46982d4ebb657"
+    ],
+    "draws": [
+     {
+      "label": "À noite",
+      "n": 3
+     }
     ]
    },
    {
@@ -45984,6 +47243,12 @@
      "c_0d5e54adb4ec355d",
      "c_80a8a98bb7a9d20d",
      "c_b9e46982d4ebb657"
+    ],
+    "draws": [
+     {
+      "label": "Ácido salicílico",
+      "n": 3
+     }
     ]
    },
    {
@@ -46374,6 +47639,12 @@
      "c_7a85fd856ad65a6f",
      "c_54e031544167a5cb",
      "c_95d5b602bbf2101a"
+    ],
+    "draws": [
+     {
+      "label": "À noite",
+      "n": 3
+     }
     ]
    },
    {
@@ -46411,6 +47682,12 @@
      "c_7a85fd856ad65a6f",
      "c_54e031544167a5cb",
      "c_95d5b602bbf2101a"
+    ],
+    "draws": [
+     {
+      "label": "0,2% de Retinol Puro",
+      "n": 3
+     }
     ]
    },
    {
@@ -46773,6 +48050,12 @@
      "c_5a3fb4c2cfabc563",
      "c_a096bd3f968fc433",
      "c_79676bb769d4dfb2"
+    ],
+    "draws": [
+     {
+      "label": "Textura gel",
+      "n": 3
+     }
     ]
    },
    {
@@ -46804,6 +48087,16 @@
      "c_5a3fb4c2cfabc563",
      "c_a096bd3f968fc433",
      "c_79676bb769d4dfb2"
+    ],
+    "draws": [
+     {
+      "label": "De manhã e à noite",
+      "n": 2
+     },
+     {
+      "label": "Abstention",
+      "n": 1
+     }
     ]
    },
    {
@@ -47420,7 +48713,13 @@
      "c_b7a65fab02ad50f3",
      "c_6cb0124bd2e91750"
     ],
-    "reference": "Manchas"
+    "reference": "Manchas",
+    "draws": [
+     {
+      "label": "Manchas",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_b3_serum",
@@ -47470,7 +48769,13 @@
      "c_b7a65fab02ad50f3",
      "c_6cb0124bd2e91750"
     ],
-    "reference": "De manhã e à noite"
+    "reference": "De manhã e à noite",
+    "draws": [
+     {
+      "label": "Abstention",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_b3_serum",
@@ -47508,7 +48813,13 @@
      "c_b7a65fab02ad50f3",
      "c_6cb0124bd2e91750"
     ],
-    "reference": "Niacinamida"
+    "reference": "Niacinamida",
+    "draws": [
+     {
+      "label": "Niacinamida",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_b3_serum",
@@ -47847,6 +49158,12 @@
      "c_429295c6909afa52",
      "c_8c55fa974cf2db45",
      "c_27c09b14acd9302a"
+    ],
+    "draws": [
+     {
+      "label": "Acne",
+      "n": 3
+     }
     ]
    },
    {
@@ -47928,6 +49245,12 @@
      "c_429295c6909afa52",
      "c_8c55fa974cf2db45",
      "c_27c09b14acd9302a"
+    ],
+    "draws": [
+     {
+      "label": "Ácido salicílico",
+      "n": 3
+     }
     ]
    },
    {
@@ -48318,6 +49641,12 @@
      "c_b39e6794b513873c",
      "c_443e50a5beb040c5",
      "c_78d9f88619f3c26c"
+    ],
+    "draws": [
+     {
+      "label": "De manhã e à noite",
+      "n": 3
+     }
     ]
    },
    {
@@ -48355,6 +49684,12 @@
      "c_b39e6794b513873c",
      "c_443e50a5beb040c5",
      "c_78d9f88619f3c26c"
+    ],
+    "draws": [
+     {
+      "label": "Ácido hialurônico",
+      "n": 3
+     }
     ]
    },
    {
@@ -48671,6 +50006,12 @@
      "c_cb10953abd5c2e23",
      "c_ed4c6408cad5e04d",
      "c_586f9841b5165e96"
+    ],
+    "draws": [
+     {
+      "label": "Luminosidade",
+      "n": 3
+     }
     ]
    },
    {
@@ -48764,6 +50105,12 @@
      "c_cb10953abd5c2e23",
      "c_ed4c6408cad5e04d",
      "c_586f9841b5165e96"
+    ],
+    "draws": [
+     {
+      "label": "Vitamina C",
+      "n": 3
+     }
     ]
    },
    {
@@ -49406,7 +50753,13 @@
      "c_f77075d527646038",
      "c_198ca9443efa9c76"
     ],
-    "reference": "De manhã e à noite"
+    "reference": "De manhã e à noite",
+    "draws": [
+     {
+      "label": "De manhã e à noite",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_neovadiol_meno5_biserum",
@@ -49830,7 +51183,13 @@
      "c_ccdf53fff1a469ea",
      "c_a426037ba4ceea86"
     ],
-    "reference": "De manhã e à noite"
+    "reference": "De manhã e à noite",
+    "draws": [
+     {
+      "label": "De manhã e à noite",
+      "n": 3
+     }
+    ]
    },
    {
     "sku": "vichy_liftactiv_collagen16_serum",
